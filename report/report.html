@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>用户流失预测：方法说明</title>
+<style>
+@page {
+  size: A4;
+  margin: 18mm 18mm 17mm 18mm;
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "PingFang SC", sans-serif; font-size: 8pt; color: #8a8a8a; }
+  @top-right { content: "用户流失预测 · 方法说明"; font-family: "PingFang SC", sans-serif; font-size: 7.5pt; color: #9a9a9a; }
+}
+@page :first { @top-right { content: none; } }
+:root { --ink: #191919; --ink2: #5a5a5a; --line: #e3e3e3; --blue: #257de0; --orange: #f47230; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "PingFang SC", "Hiragino Sans GB", "Heiti SC", sans-serif; font-size: 10pt; line-height: 1.72; color: var(--ink); margin: 0; }
+h1 { font-size: 21pt; line-height: 1.3; margin: 0 0 4pt 0; font-weight: 600; letter-spacing: 0.5pt; }
+.sub { color: var(--ink2); font-size: 10pt; margin: 0 0 12pt 0; padding-bottom: 10pt; border-bottom: 1.5pt solid var(--blue); }
+h2 { font-size: 13.5pt; font-weight: 600; margin: 20pt 0 6pt 0; padding-bottom: 3pt; border-bottom: 0.75pt solid var(--line); break-after: avoid; }
+h2 .no { color: var(--blue); margin-right: 8pt; }
+h3 { font-size: 11pt; font-weight: 600; margin: 12pt 0 4pt 0; break-after: avoid; }
+p { margin: 0 0 6pt 0; text-align: justify; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 6pt 0; padding-left: 18pt; }
+li { margin-bottom: 2.5pt; }
+code { font-family: Menlo, monospace; font-size: 8.6pt; background: #f3f3f3; padding: 0.5pt 3pt; border-radius: 2pt; }
+b { font-weight: 600; }
+.box { padding: 8pt 12pt 6pt 12pt; margin: 8pt 0 10pt 0; border-radius: 3pt; break-inside: avoid; }
+.key { background: #f1f6fd; border-left: 3pt solid var(--blue); }
+.warn { background: #fff3ea; border-left: 3pt solid var(--orange); }
+.box-title { font-weight: 600; margin-bottom: 3pt; }
+.key ul, .warn ul { margin-bottom: 2pt; }
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 4pt 0; font-size: 9pt; line-height: 1.5; break-inside: avoid; }
+th { text-align: left; font-weight: 600; background: #f4f6f9; border-top: 0.75pt solid #c9ced6; border-bottom: 0.75pt solid #c9ced6; padding: 4pt 7pt; }
+td { padding: 3.5pt 7pt; border-bottom: 0.5pt solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0.75pt solid #c9ced6; }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+th.num { text-align: right; }
+tr.hl td { background: #f1f6fd; font-weight: 600; }
+.cap { font-size: 8.8pt; color: var(--ink2); margin: 3pt 0 10pt 0; text-align: left; }
+.cap b { color: var(--ink); }
+figure { margin: 8pt 0 4pt 0; break-inside: avoid; }
+figure img, figure svg { width: 100%; display: block; }
+.tblock { break-inside: avoid; margin-bottom: 6pt; }
+.note { font-size: 8.8pt; color: var(--ink2); }
+.appx table { break-inside: auto; table-layout: fixed; }
+.appx tr { break-inside: avoid; }
+.appx th:nth-child(1) { width: 20%; } .appx th:nth-child(2) { width: 40%; } .appx th:nth-child(3) { width: 40%; }
+.appx code { font-size: 7.8pt; background: none; padding: 0; white-space: nowrap; }
+.appx td { font-size: 8.6pt; padding: 2.2pt 7pt; line-height: 1.42; }
+.appx th { padding: 3pt 7pt; }
+ol.small { font-size: 8.6pt; line-height: 1.62; margin-top: 4pt; }
+.small { font-size: 9pt; }
+.small code { font-size: 8pt; }
+</style>
+</head>
+<body>
+
+<h1>用户流失预测：方法说明</h1>
+<p class="sub">Kaggle 课堂竞赛 churn-prediction-26-27 ｜ 最终公榜分数 0.723</p>
+
+<div class="box key">
+<div class="box-title">要点</div>
+<ul>
+<li><b>任务。</b>根据一个音乐 App 在 2018-10-01 至 11-20 的事件日志，判断测试集中 2,903 个用户会不会退订，提交 0/1 标签。</li>
+<li><b>训练样本。</b>测试用户在 11-20 时基本都还在使用，要预测的是 11-20 之后的退订。我们在训练期内取 30 个"截止日"，每个截止日只用之前的日志计算特征，用之后 14 天内是否退订作为标签。逻辑回归共用约 45 万行样本，LightGBM 多用 7 个截止日，约 56 万行。</li>
+<li><b>模型。</b>逻辑回归（45 个特征）和 LightGBM（61 个特征）按排名加权融合，权重为 0.7 和 0.3。</li>
+<li><b>最大的单项提升</b>来自数据构造留下的痕迹。原始行号 <code>__index_level_0__</code> 显示，数据由 4 次独立的模拟拼接而成，各批次的流失率在 6% 到 65% 之间。加入批次变量后，验证 AUC 从 0.760 升到 0.785。<b>这属于利用数据泄漏</b>，见第 4 节的声明。</li>
+<li><b>阈值。</b>结合数据和前两次的公榜分数反推：标签只算退订，测试集中约 25% 是流失用户，评价指标很可能是 balanced accuracy（流失用户被找出的比例与非流失用户被判对的比例的平均）。据此把分数最高的 38% 标为 1，再对批次 2 多标 30 人，最终共 1,133 人（39%）标为 1。</li>
+<li><b>结果。</b>三次提交的公榜分数依次为 0.69、0.70 和 0.723。</li>
+</ul>
+</div>
+
+<h2><span class="no">1</span>任务与数据</h2>
+<p>数据是一个模拟的音乐流媒体 App（Sparkify，由 eventsim 模拟器生成）的事件日志。每行记录一次页面事件，例如播放歌曲（NextSong）、点赞（Thumbs Up）、点踩（Thumbs Down）、播放广告（Roll Advert）、进入降级页面（Downgrade）、提交降级（Submit Downgrade）、退订确认（Cancellation Confirmation）。同时还记录用户 ID、时间、会话 ID、付费等级（free / paid）、注册时间、设备和地区。</p>
+
+<div class="tblock">
+<table>
+<tr><th></th><th>训练集</th><th>测试集</th></tr>
+<tr><td>用户数</td><td class="num" style="text-align:left">19,140</td><td>2,903（另有 1 个伪用户）</td></tr>
+<tr><td>事件行数</td><td class="num" style="text-align:left">17,499,636</td><td>4,393,179</td></tr>
+<tr><td>时间范围</td><td>2018-10-01 至 11-20</td><td>同左</td></tr>
+<tr><td>窗口内退订的用户</td><td>4,271（22.3%）</td><td>0</td></tr>
+<tr><td>需要提交</td><td>—</td><td>每个用户一个 0/1 标签（<code>id,target</code>）</td></tr>
+</table>
+<p class="cap"><b>表 1</b>　数据概况</p>
+</div>
+
+<ul>
+<li>测试集中的 <code>1261737</code> 不是真实用户，而是所有未登录和访客事件的合并（约 65 万行，分布在约 16 万个会话里）。它不可能退订，预测直接给 0。</li>
+<li>提交概率时 Kaggle 会报错 <code>Classification metrics can't handle a mix of binary and continuous targets</code>。这说明评分用的是分类指标，必须提交 0/1 标签。具体是哪种指标，官方页面没有说明。</li>
+</ul>
+
+<h2><span class="no">2</span>训练样本：把"预测未来"搬到训练期里</h2>
+<p>测试集的 2,903 个用户在日志里都没有退订记录。单看这一点，也可能是组织方把退订事件从测试日志里删掉了，标签仍是"窗口内是否退订"。但如果是那样，测试集里应有两成左右的用户在窗口内已经退订，其中多数人的日志很早就结束了：训练集的退订者中有 63% 在 10-30 之前就已退订，训练集用户中最后一次活动早于 10-30 的占 21%。而测试用户中这一比例只有 4.1%，甚至低于从未退订的训练用户（8.9%）。所以测试用户在 11-20 时基本都还在使用，测试标签只能是"11-20 之后的一段时间内会不会退订"。这是一个预测未来的问题，不能直接用训练集里"窗口内是否退订"当标签。</p>
+<p>我们的做法是在训练期内重现同样的场景（图 1）：</p>
+<ol>
+<li>取一系列截止日 T，从 10-08 到 11-06 每天一个，共 30 个。</li>
+<li>对每个 T，取在 T 之前有过活动、到 T 时还没有退订的全部用户，只用 T 之前的日志计算特征。</li>
+<li>标签 y14 表示该用户在 [T, T+14 天) 内是否退订。</li>
+</ol>
+<p>每个"用户 × 截止日"是一行样本，共 452,785 行。同一个用户会在多个截止日出现，相当于用他在不同时点的状态反复训练。LightGBM 另外用到 11-07 至 11-13 的 7 个截止日（共 37 个截止日、559,668 行），这些截止日的 14 天窗口超过了 11-20，标签只统计到 11-20。</p>
+<p>测试标签的窗口约为 11 天（第 6 节），训练却用 14 天标签：14 天窗口的正样本更多，而两者要学的排序几乎相同。我们也试过直接用 11 天标签训练，没有提升（第 9 节）。</p>
+
+<figure>
+<svg viewBox="0 0 680 262" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <!-- x(d) = 40 + d * 600 / 61, d = days since 10-01 -->
+  <g font-size="10.5" fill="#191919">
+    <rect x="452" y="4" width="12" height="9" rx="2" fill="#257de0"/><text x="469" y="12">计算特征所用的日志</text>
+    <rect x="574" y="4" width="12" height="9" rx="2" fill="#f47230"/><text x="591" y="12">标签窗口</text>
+  </g>
+  <!-- row A: logs -->
+  <text x="40" y="34" font-size="11" font-weight="600" fill="#191919">事件日志（训练集和测试集）</text>
+  <rect x="40" y="40" width="491.8" height="16" rx="3" fill="#d6d6d6"/>
+  <text x="285" y="52" font-size="10" fill="#191919" text-anchor="middle">10-01 至 11-20，组织方删去了 11-20 之后的记录</text>
+  <!-- row B: one training cut -->
+  <text x="40" y="84" font-size="11" font-weight="600" fill="#191919">训练样本：每个截止日 T 一组（图中以 T = 10-20 为例）</text>
+  <rect x="40" y="90" width="186.9" height="18" rx="3" fill="#257de0"/>
+  <text x="133" y="103" font-size="10" fill="#ffffff" text-anchor="middle">T 之前的日志 → 特征</text>
+  <rect x="226.9" y="90" width="137.7" height="18" rx="3" fill="#f47230"/>
+  <text x="295.7" y="103" font-size="10" fill="#191919" text-anchor="middle">14 天内是否退订</text>
+  <g stroke="#5a5a5a" stroke-width="1">
+    <line x1="108.9" y1="114" x2="394.1" y2="114"/>
+    <line x1="108.9" y1="111" x2="108.9" y2="117"/><line x1="118.7" y1="112" x2="118.7" y2="116"/><line x1="128.6" y1="112" x2="128.6" y2="116"/><line x1="138.4" y1="112" x2="138.4" y2="116"/><line x1="148.2" y1="112" x2="148.2" y2="116"/><line x1="158.1" y1="112" x2="158.1" y2="116"/><line x1="167.9" y1="112" x2="167.9" y2="116"/><line x1="177.7" y1="112" x2="177.7" y2="116"/><line x1="187.5" y1="112" x2="187.5" y2="116"/><line x1="197.4" y1="112" x2="197.4" y2="116"/><line x1="207.2" y1="112" x2="207.2" y2="116"/><line x1="217.0" y1="112" x2="217.0" y2="116"/><line x1="226.9" y1="112" x2="226.9" y2="116"/><line x1="236.7" y1="112" x2="236.7" y2="116"/><line x1="246.5" y1="112" x2="246.5" y2="116"/><line x1="256.4" y1="112" x2="256.4" y2="116"/><line x1="266.2" y1="112" x2="266.2" y2="116"/><line x1="276.0" y1="112" x2="276.0" y2="116"/><line x1="285.9" y1="112" x2="285.9" y2="116"/><line x1="295.7" y1="112" x2="295.7" y2="116"/><line x1="305.5" y1="112" x2="305.5" y2="116"/><line x1="315.4" y1="112" x2="315.4" y2="116"/><line x1="325.2" y1="112" x2="325.2" y2="116"/><line x1="335.0" y1="112" x2="335.0" y2="116"/><line x1="344.9" y1="112" x2="344.9" y2="116"/><line x1="354.7" y1="112" x2="354.7" y2="116"/><line x1="364.5" y1="112" x2="364.5" y2="116"/><line x1="374.4" y1="112" x2="374.4" y2="116"/><line x1="384.2" y1="112" x2="384.2" y2="116"/><line x1="394.1" y1="111" x2="394.1" y2="117"/>
+  </g>
+  <text x="400" y="118" font-size="9.5" fill="#5a5a5a">30 个截止日（10-08 至 11-06）</text>
+  <!-- row C: validation -->
+  <text x="40" y="146" font-size="11" font-weight="600" fill="#191919">验证：只看最后 7 个截止日，它们的 14 天窗口都在 11-20 之前结束</text>
+  <rect x="335.0" y="152" width="59.1" height="18" rx="3" fill="#ffffff" stroke="#5a5a5a" stroke-width="1"/>
+  <text x="364.5" y="165" font-size="9.5" fill="#191919" text-anchor="middle">7 个截止日</text>
+  <line x1="394.1" y1="161" x2="531.8" y2="161" stroke="#f47230" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="463" y="181" font-size="9.5" fill="#5a5a5a" text-anchor="middle">标签窗口最晚到 11-20</text>
+  <!-- row D: test -->
+  <text x="40" y="208" font-size="11" font-weight="600" fill="#191919">测试：特征用到 11-20，预测之后约 10.5 天内是否退订（第 6 节的推断）</text>
+  <rect x="40" y="214" width="491.8" height="18" rx="3" fill="#257de0"/>
+  <text x="285" y="227" font-size="10" fill="#ffffff" text-anchor="middle">11-20 之前的全部日志 → 特征</text>
+  <rect x="531.8" y="214" width="103.3" height="18" rx="3" fill="#f47230"/>
+  <text x="583.5" y="227" font-size="9.5" fill="#191919" text-anchor="middle">至约 12-01</text>
+  <!-- axis -->
+  <line x1="40" y1="240" x2="640" y2="240" stroke="#bdbdbd" stroke-width="1"/>
+  <g font-size="9.5" fill="#5a5a5a" text-anchor="middle">
+    <line x1="40" y1="237" x2="40" y2="243" stroke="#bdbdbd"/><text x="40" y="254">10-01</text>
+    <line x1="108.9" y1="237" x2="108.9" y2="243" stroke="#bdbdbd"/><text x="108.9" y="254">10-08</text>
+    <line x1="226.9" y1="237" x2="226.9" y2="243" stroke="#bdbdbd"/><text x="226.9" y="254">10-20</text>
+    <line x1="335.0" y1="237" x2="335.0" y2="243" stroke="#bdbdbd"/><text x="330" y="254">10-31</text>
+    <line x1="394.1" y1="237" x2="394.1" y2="243" stroke="#bdbdbd"/><text x="399" y="254">11-06</text>
+    <line x1="531.8" y1="237" x2="531.8" y2="243" stroke="#bdbdbd"/><text x="531.8" y="254">11-20</text>
+    <line x1="640" y1="237" x2="640" y2="243" stroke="#bdbdbd"/><text x="640" y="254">12-01</text>
+  </g>
+</svg>
+</figure>
+<p class="cap"><b>图 1</b>　训练样本、验证和测试在时间轴上的位置</p>
+
+<p><b>验证方式。</b>按 userId 除以 5 的余数分成 5 折，同一个用户只会出现在其中一折，保证验证用户都是模型没见过的；测试用户也都不在训练集中。打分只看最后 7 个截止日（10-31 至 11-06），它们的 14 天标签窗口都在 11-20 之前结束。验证人群按第 6 节推断的测试集构成来取：窗口内退订的用户，加上窗口内仍有活动、没有退订的用户，共 91,737 行，其中正样本 7,125 行。窗口内既没有退订、也没有任何活动的用户不计入：第 6 节的推断表明测试集里没有这类用户，而他们很容易判为 0，留在验证集里会让分数虚高。</p>
+<p><b>验证指标。</b>一是 AUC，只看排序，与阈值无关。二是 balanced accuracy：先把验证集的正负样本重新加权到测试集的比例（流失用户占 25%），再把分数最高的 q 比例标为 1 后计算。下文的"验证分数"都是这 7 个截止日的平均值。</p>
+<p><b>验证分数略偏乐观。</b>特征排序、退订触发率的常数、各付费等级的基准率和潜在类型的 EM 模型，都是在全部训练用户上一次拟合的，验证折的用户也参与了。标注比例 q、LightGBM 的轮数和融合权重，也是在同样这 7 个截止日上选的。所以验证分数会比真正的样本外分数略高。</p>
+
+<h2><span class="no">3</span>特征</h2>
+<p>先把事件按"用户 × 天"聚合，再在每个截止日汇总成用户特征。候选特征共 328 个，按 LightGBM 的增益重要性排序后，逻辑回归用前 30 个，LightGBM 用前 60 个。特征主要分为以下几组：</p>
+<ul>
+<li><b>活跃度与会话。</b>每天的会话数、有活动的天数占比、每次会话的事件数和时长、会话间隔、平均活动时段等。</li>
+<li><b>页面相对频率。</b>每个页面（点赞、点踩、广告、降级页面等）的访问次数除以播放的歌曲数，再和同一付费等级用户的平均水平比较，得到"实际 / 期望"的比值和标准化差值。免费用户本来就会看到广告，所以必须按等级分开比较，否则"广告多"只说明他是免费用户。这一组也包括点踩的原始次数（最近 28 天）和全期比率。</li>
+<li><b>退订触发率。</b>在模拟器里，退订几乎总是紧跟在降级页面、广告、设置、点踩这几类页面之后。我们在训练集上估计每类页面"访问一次后紧接着退订"的概率（付费和免费分开），乘以用户的访问次数，得到他预期的退订速率，分别按全期、最近 14 天、最近 28 天和每 100 首歌计算。这一组还包括不加权的风险页面次数（最近 28 天的次数和全期的日均次数）。</li>
+<li><b>潜在用户类型。</b>用 EM 算法拟合泊松混合模型，可以找出几类"性格"不同的用户：happy 类点赞是常人的 1.8 倍，进入降级页面的次数只有一半左右，流失率约为其他人的 1/4；angry 类点踩是 2.75 倍，ad-heavy 类广告是 2.1 倍，这两类的流失率都很高。每个用户属于各类的后验概率和对数似然比作为特征，前 30 个特征里有 6 个属于这一组。之后又扩展为按付费等级拆分页面的 4 类联合模型，加入 9 个特征：3 个类别的后验概率、3 个对数似然比，以及 3 个"后验概率 × 付费"。</li>
+<li><b>付费状态。</b>截止日当天是否为付费用户。</li>
+<li><b>模拟批次。</b>见第 4 节。</li>
+</ul>
+
+<div class="tblock">
+<table>
+<tr><th>特征组</th><th class="num">个数</th><th class="num">只用这一组</th><th class="num">去掉这一组</th><th class="num">变化</th></tr>
+<tr><td>活跃度与会话</td><td class="num">7</td><td class="num">0.6696</td><td class="num">0.7767</td><td class="num">−0.0081</td></tr>
+<tr><td>页面相对频率</td><td class="num">10</td><td class="num">0.7256</td><td class="num">0.7847</td><td class="num">−0.0001</td></tr>
+<tr><td>退订触发率</td><td class="num">6</td><td class="num">0.7145</td><td class="num">0.7846</td><td class="num">−0.0002</td></tr>
+<tr><td>潜在用户类型</td><td class="num">15</td><td class="num">0.7374</td><td class="num">0.7852</td><td class="num">+0.0004</td></tr>
+<tr><td>付费状态</td><td class="num">1</td><td class="num">0.5679</td><td class="num">0.7801</td><td class="num">−0.0047</td></tr>
+<tr><td>模拟批次（含批次 × 付费）</td><td class="num">6</td><td class="num">0.6528</td><td class="num">0.7605</td><td class="num">−0.0243</td></tr>
+<tr class="hl"><td>全部</td><td class="num">45</td><td class="num">0.7848</td><td class="num">—</td><td class="num">—</td></tr>
+</table>
+<p class="cap"><b>表 2</b>　各组特征的作用：最终逻辑回归的验证 AUC。"去掉这一组"是用其余特征重新训练的结果。</p>
+</div>
+<p>行为类特征单独使用时都有不错的区分度（AUC 在 0.67 到 0.74 之间），但彼此高度重叠：去掉页面频率、退订触发率或潜在类型中的任何一组，AUC 几乎不变。不可替代的是活跃度、付费状态和模拟批次三组。潜在类型在加入批次后不再起作用，是因为它们基本就是在识别批次：在后验概率超过一半的测试用户中，happy 类的 92% 属于批次 3（流失率最低），angry 类的 90% 属于批次 2，ad-heavy 类的 91% 属于批次 1（流失率最高）。</p>
+
+<h2><span class="no">4</span>关键发现：数据由 4 次模拟拼接而成</h2>
+<p>原始文件保留了一列 <code>__index_level_0__</code>，它是组织方完整事件表的行号。按行号排序后，时间戳会在 3 个位置重新从 10-01 开始，把整张表分成 4 段，起点分别是第 0、19,878,692、21,111,305 和 22,859,862 行。每一段都覆盖 10-01 至 11-20，会话 ID 也各自重新计数，并且每个真实用户只出现在其中一段（伪用户 1261737 四段都有）。这说明数据是 eventsim 分别运行 4 次后拼接起来的，而且每次运行的设置不同。</p>
+
+<figure><img src="fig_runs.svg" alt="各模拟批次的退订比例"></figure>
+<p class="cap"><b>图 2</b>　训练集用户中，各模拟批次在窗口内退订的比例。用户属于哪个批次可以直接从行号得到，训练集和测试集都带有这一列。</p>
+
+<p>四个批次的流失率差别极大，训练集用户在窗口内的退订比例依次为 16.3%、65.0%、33.5% 和 6.1%（图 2）。在逻辑回归中加入 3 个批次哑变量和"批次 × 付费"交互项后，验证 AUC 从 0.7605 升到 0.7848，balanced accuracy 从 0.695 升到 0.712。自助法给出的 AUC 提升的 95% 区间为 [+0.018, +0.031]，7 个验证截止日和 5 折上全部提升。为了排除时间上的穿越，我们又只用 10-16 之前的截止日训练（这些样本的标签窗口在 10-30 之前结束，与验证期不重叠）：批次仍把 AUC 从 0.758 提高到 0.784，balanced accuracy 从 0.692 提高到 0.711。只用批次和付费状态两项，AUC 就能达到 0.714。</p>
+
+<div class="box warn">
+<div class="box-title">数据泄漏声明</div>
+<p>批次是数据构造留下的痕迹，不是用户行为。这一列在测试文件里本来就有，使用它不涉及外部数据，但按 Kaggle 的惯例属于利用数据泄漏（leak），真实业务中也不会有这样的变量。</p>
+<ul>
+<li><b>用在哪里：</b>一是模型特征（逻辑回归和 LightGBM）；二是第 6.1 节推断测试集构成时的分格；三是第 7 节对批次 2 的阈值调整。</li>
+<li><b>作用多大：</b>最终逻辑回归去掉批次后，验证 balanced accuracy 从 0.712 降到 0.695。不含批次特征的第二版提交，公榜为 0.70。</li>
+<li><b>间接作用：</b>即使不用批次特征，行为特征也会间接反映批次。不含批次特征的备选文件仍把批次 1 的 83% 用户标为 1，批次 3 只标了 6%。</li>
+<li><b>备选文件：</b>如果课程规则不允许，应改交 <code>scratch/r5_fallback_no_run_feature_q38.csv</code>。它的验证 balanced accuracy 约为 0.698，最终版是 0.714。</li>
+<li><b>外部数字：</b>第 6.1 节的旁证还用到一个外部汇总数字（公开完整数据集的退订总数），出处未能确认，详见该节。</li>
+</ul>
+</div>
+
+<h2><span class="no">5</span>模型与融合</h2>
+<p>最终模型由逻辑回归和 LightGBM 两部分组成。表 3 列出了从前两版模型到最终模型每一步的验证结果，各部分的细节见 5.1 至 5.3。</p>
+<div class="tblock">
+<table>
+<tr><th>模型</th><th class="num">验证 AUC</th><th class="num">balanced accuracy（前 38%）</th></tr>
+<tr><td>第一版模型（三模型融合，只用之后仍有活动的用户训练）</td><td class="num">0.7567</td><td class="num">0.6949</td></tr>
+<tr><td>第二版模型（五模型融合，用全部未退订用户训练）</td><td class="num">0.7585</td><td class="num">0.6978</td></tr>
+<tr><td>逻辑回归，前 30 个特征</td><td class="num">0.7562</td><td class="num">0.6930</td></tr>
+<tr><td>　＋ 潜在类型（4 类模型）</td><td class="num">0.7605</td><td class="num">0.6949</td></tr>
+<tr><td>　＋ 批次哑变量</td><td class="num">0.7842</td><td class="num">0.7117</td></tr>
+<tr><td>　＋ 批次 × 付费</td><td class="num">0.7848</td><td class="num">0.7122</td></tr>
+<tr><td>LightGBM，前 60 个特征 ＋ 批次</td><td class="num">0.7796</td><td class="num">0.7130</td></tr>
+<tr class="hl"><td>最终：0.7 × 逻辑回归 ＋ 0.3 × LightGBM</td><td class="num">0.7848</td><td class="num">0.7137</td></tr>
+<tr><td>备选（不含批次）：潜在类型逻辑回归与第二版模型各占一半</td><td class="num">0.7609</td><td class="num">0.6983</td></tr>
+</table>
+<p class="cap"><b>表 3</b>　逐步改进。两列都是 7 个验证截止日的平均；balanced accuracy 按流失用户占 25%、把前 38% 标为 1、14 天标签计算。四位小数只是为了显示差别的方向，相差千分之一二的结果不应视为有区别。第一版是逻辑回归 0.7 ＋ LightGBM（前 30 个特征）0.1 ＋ CatBoost（前 60 个特征）0.2，只用截止日之后 7 天内仍有活动的用户训练；第二版是逻辑回归 0.2 ＋ 样条逻辑回归 0.3 ＋ LightGBM 0.2 ＋ LightGBM（31 片叶子）0.15 ＋ CatBoost 0.15，用全部未退订用户训练。这两版当时都用 7 天标签，表中按统一口径重新计算。</p>
+</div>
+<h3>5.1　逻辑回归（权重 0.7）</h3>
+<ul>
+<li><b>特征：</b>排名前 30 的特征、9 个潜在类型特征（4 类模型）、3 个批次哑变量和 3 个"批次 × 付费"交互项，共 45 个。</li>
+<li><b>预处理：</b>后验概率、对数似然比和标准化差值不做变换，只截断到 ±30；其余特征做带符号的 log(1+|x|) 变换。缺失值用训练折的中位数填补，标准化后再截断到 ±5。</li>
+<li><b>训练：</b>L2 正则，C = 0.01，用 30 个截止日的全部样本和标签 y14 训练。</li>
+</ul>
+<h3>5.2　LightGBM（权重 0.3）</h3>
+<ul>
+<li><b>特征：</b>排名前 60 的特征，加上批次（作为类别变量）。</li>
+<li><b>参数：</b>学习率 0.03，15 片叶子，每片叶子至少 200 个样本，特征抽样 0.5，样本抽样 0.8，L2 = 10，在 300、450、600 轮中按验证 AUC 选择。</li>
+<li><b>训练：</b>使用 10-08 至 11-13 的全部 37 个截止日（559,668 行）。最后几个截止日的 14 天窗口超过了 11-20，这些样本的标签只统计到 11-20。</li>
+</ul>
+<h3>5.3　融合</h3>
+<p>两个模型的分数先在每个截止日内转成排名（测试集在全体测试用户内排名），再按 0.7 和 0.3 加权平均。测试集分数是 5 折模型预测的平均。</p>
+<p>逻辑回归的 AUC 比 LightGBM 略高（0.7848 对 0.7796），balanced accuracy 却是 LightGBM 稍高（0.7130 对 0.7122），而且两者用的特征不完全相同，所以不能据此判断哪类模型更适合这份数据。融合后 AUC 与逻辑回归持平，balanced accuracy 高 0.0015，这在噪声范围之内。采用融合主要是为了不依赖单个模型。</p>
+
+<h2><span class="no">6</span>反推测试集的构成和评价指标</h2>
+<p>提交的是 0/1 标签，所以除了排序，还要决定把多少人标为 1。最优比例取决于两件事：测试集里流失用户占多少，以及用什么指标评分。官方对这两点都没有说明，我们用数据和公榜分数来反推。</p>
+
+<h3>6.1　测试集是怎么抽的</h3>
+<p>做法如下（<code>scratch/r5_cellfit.py</code>）：</p>
+<ol>
+<li>把 11-20 时仍在订阅的所有用户（训练集中尚未退订的用户，加上全部测试用户）按"批次 × 是否付费 × 之前 11 天的事件数（分 5 档）"分成 40 格。</li>
+<li>用 11-09 这个模拟截止日估计每一格的去向：取 11-09 时仍在订阅的所有用户（同样包括训练和测试用户），统计他们在之后 11 天里退订、只降级不退订、其余仍有活动、其余不再活动的比例。</li>
+<li>假设这些比例在 11-20 之后不变，算出每一格在 11-20 之后四类用户的期望人数。</li>
+<li>假设组织方按用户之后的结局抽样，每类结局有各自的抽样比例。用泊松似然拟合这四个比例，使各格的期望测试人数与实际测试人数最吻合。</li>
+</ol>
+
+<div class="tblock">
+<table>
+<tr><th>11-20 之后的情况</th><th class="num">进入测试集的比例（拟合值）</th></tr>
+<tr><td>约 11 天内会退订</td><td class="num">≈ 100%（拟合值 1.13）</td></tr>
+<tr><td>只降级（Submit Downgrade），不退订</td><td class="num">约 14%</td></tr>
+<tr><td>不退订、不降级，之后仍活跃</td><td class="num">约 16%</td></tr>
+<tr><td>不退订、不降级，之后不再活跃</td><td class="num">≈ 0</td></tr>
+</table>
+<p class="cap"><b>表 4</b>　测试集的抽样方式（四类结局各自的抽样比例）。退订者的拟合值略高于 1，说明分格估计的退订率偏低一些，可以理解为几乎全部进入了测试集。</p>
+</div>
+<p>拟合的 χ² 为 59.5（40 格、4 个参数，自由度 36），约为纯泊松波动的 1.65 倍，说明分格模型只是近似。两个关键结论在按这个倍数放宽后依然显著：强制"之后不再活跃"与"之后仍活跃"的抽样比例相同，偏差增加 42.6；强制"只降级"与"退订"的抽样比例相同（相当于把降级也算作流失），偏差增加 22.7。两者都是 1 个自由度，除以 1.65 后约为 26 和 14，仍远超 5% 水平的临界值 3.84。由此得到三点结论：</p>
+<ul>
+<li><b>标签只算退订。</b>会降级的用户没有被多抽（14% 对 16%）。</li>
+<li><b>负样本只来自之后仍活跃的用户。</b>之后不再活跃的用户几乎没有进入测试集。</li>
+<li><b>流失用户约占 25%。</b>表 4 的模型拟合出测试集里约有 756 个退订者（26%），几种简化模型给出 734 到 744 个；考虑到过度离散，合理范围大约是 600 到 900 人。还有一个旁证：据公开分析（未找到权威出处），公开的 Sparkify 完整数据集共有 5,003 次退订。如果比赛数据就是这份数据截到 11-20 的版本，训练窗口内已有 4,271 次，11-20 之后只剩 732 次，其中还有几次属于 11-20 之后才出现的新用户。所以测试集中的退订者最多约 725 到 732 人，约占 25%。我们只用了这一个汇总数字，没有使用外部数据的任何记录。</li>
+</ul>
+<p>另外，组织方删去的 11-20 之后的行数，在批次 0、1、2 中分别约等于 10.6、9.8 和 10.7 天的数据量（批次 3 之后删去了多少无法从数据中直接测量），所以测试标签的窗口大约是 11-20 至 12-01。这些推断后来又用 60 多种变体复核过，包括换模拟截止日、换窗口长度（7、10.5、11、14 天）、换格子划分和加漂移修正，结论都不变。</p>
+
+<h3>6.2　评价指标是什么</h3>
+<p>知道了测试集的构成，就可以在验证集上模拟测试集（流失用户占 25%），计算每份已提交的文件在不同指标下应得多少分，再和公榜的实际分数对比（表 5、图 3）。</p>
+
+<div class="tblock">
+<table>
+<tr><th>指标</th><th class="num">第一版（前 50%）</th><th class="num">第二版（前 42%）</th><th class="num">最终版（前 38%）</th></tr>
+<tr class="hl"><td>公榜实际分数</td><td class="num">0.69</td><td class="num">0.70</td><td class="num">0.723</td></tr>
+<tr><td>balanced accuracy</td><td class="num">0.685</td><td class="num">0.696</td><td class="num">0.714</td></tr>
+<tr><td>accuracy</td><td class="num">0.639</td><td class="num">0.687</td><td class="num">0.720</td></tr>
+<tr><td>macro-F1</td><td class="num">0.615</td><td class="num">0.649</td><td class="num">0.676</td></tr>
+<tr><td>F1（流失类）</td><td class="num">0.519</td><td class="num">0.533</td><td class="num">0.556</td></tr>
+<tr><td>MCC</td><td class="num">0.321</td><td class="num">0.344</td><td class="num">0.381</td></tr>
+</table>
+<p class="cap"><b>表 5</b>　三份提交文件在不同指标下的验证预测分数（流失用户占 25%、14 天标签）与公榜实际分数。最终版的预测按前 38% 计算，没有包含第 7 节对批次 2 的调整。</p>
+</div>
+
+<figure><img src="fig_metric.svg" alt="公榜分数与两种指标假设下的预测"></figure>
+<p class="cap"><b>图 3</b>　公榜实际分数（黑线）与验证集预测（蓝点：balanced accuracy，橙点：accuracy）</p>
+
+<p>在流失用户约占 25% 的前提下，只有 balanced accuracy 能同时解释三个分数：三份文件的预测值都比实际低 0.004 到 0.009（改用更接近真实窗口的 11 天标签时，低 0.009 到 0.015），在公榜的抽样波动之内（第 8 节）。accuracy 对第一版的预测是 0.639，比实际低 0.05；F1、macro-F1 和 MCC 差得更远。另外，如果指标是 accuracy，而流失用户只占 25%，那么全部填 0 就能得到 0.75，比排行榜第一名还高，这也不合常理。</p>
+<p>需要强调，单靠公榜分数并不能确定指标：如果流失用户占 40% 到 42%，accuracy 的预测（三份文件依次约为 0.68 到 0.69、0.70、0.72 到 0.73）同样吻合。排除 accuracy 靠的是 6.1 对测试集构成的推断。前两个公榜分数只显示到两位小数，也限制了比较的精度。所以我们的结论是：在 6.1 推断的构成下，指标很可能是 balanced accuracy（两类召回率的平均），或与它等价的指标。</p>
+<p class="note">说明：第一版的 50% 是在当时考虑的 24 种设定（流失比例 40%、45%、50% × 标签窗口 7、14 天 × 4 种指标）中，取最坏情况损失最小的比例；第二版的 42% 是假设流失用户约占 40%、指标多半是 accuracy 时选的。这两个假设后来都被 6.1 的推断更正。</p>
+
+<h2><span class="no">7</span>阈值：把多少人标为 1</h2>
+<p>balanced accuracy 是"流失用户被找出来的比例"和"非流失用户被判对的比例"的平均。在阈值固定时，它不受类别比例影响；但我们是按比例 q 标注的，同样的 q 对应的阈值会随测试集构成变化，所以最优 q 仍取决于流失用户占多少。图 4 是在验证集上（流失用户占 25%）balanced accuracy 随 q 的变化。</p>
+
+<figure><img src="fig_qcurve.svg" alt="balanced accuracy 与标为 1 的比例"></figure>
+<p class="cap"><b>图 4</b>　balanced accuracy 与标为 1 的用户比例 q 的关系（验证集，流失用户占 25%，14 天标签）。圆点是各版本实际采用的比例：最终模型 38%（0.714），第二版模型 42%（0.696），第一版模型 50%（0.685）。</p>
+
+<p>最终模型的曲线在 q = 0.34 到 0.42 之间很平，高低相差约 0.003（11 天标签时约 0.005）；最高点在 0.35 左右，改用 11 天标签时在 0.37。按推断的各批次流失比例重新加权后，最高点在 0.37；对验证用户做自助抽样，最优 q 的平均值为 0.383。我们取 q = 0.38，即把分数最高的 1,103 人标为 1。它比 14 天和 11 天标签下的曲线最高点低约 0.002，自助抽样下的期望损失约 0.0008。</p>
+
+<h3>批次 2 的小调整</h3>
+<p>按批次看，测试集中批次 2 的流失比例估计在 0.34 到 0.44 之间，在这个水平上，批次 2 多标一些人对 balanced accuracy 更有利。因此对批次 2 单独多标：取该批次分数最高的 75%（225 人），比统一取前 38% 时多出 30 人。这项调整的期望收益约为 0 到 +0.0015，在不同假设下起正作用的概率只有 50% 到 70%，远小于公榜的抽样波动，不应视为可测量的提升。对其他批次做类似调整，在样本外检验中没有收益，所以没有采用。这项调整本身也用到了批次信息。</p>
+
+<div class="tblock">
+<table>
+<tr><th>批次</th><th class="num">测试用户</th><th class="num">标为 1</th><th class="num">比例</th></tr>
+<tr><td>0</td><td class="num">2,077</td><td class="num">651</td><td class="num">31%</td></tr>
+<tr><td>1</td><td class="num">243</td><td class="num">243</td><td class="num">100%</td></tr>
+<tr><td>2</td><td class="num">300</td><td class="num">225</td><td class="num">75%</td></tr>
+<tr><td>3</td><td class="num">283</td><td class="num">14</td><td class="num">5%</td></tr>
+<tr class="hl"><td>合计</td><td class="num">2,903</td><td class="num">1,133</td><td class="num">39%</td></tr>
+</table>
+<p class="cap"><b>表 6</b>　最终提交文件中各批次的标注情况（伪用户 1261737 标为 0，未计入）</p>
+</div>
+<p>批次 1 的用户全部被标为 1，批次 3 只标了 5%。行为相近的用户，只因为属于不同的模拟批次，判断结果就截然不同：这正是第 4 节所说的数据泄漏在提交文件中的直接体现。</p>
+
+<h2><span class="no">8</span>结果</h2>
+<div class="tblock">
+<table>
+<tr><th>版本</th><th>模型</th><th class="num">标为 1 的比例</th><th class="num">验证预测</th><th class="num">公榜</th></tr>
+<tr><td>第一版</td><td>三模型融合，只用之后仍有活动的用户训练</td><td class="num">50%</td><td class="num">0.685</td><td class="num">0.69</td></tr>
+<tr><td>第二版</td><td>五模型融合，用全部未退订用户训练</td><td class="num">42%</td><td class="num">0.696</td><td class="num">0.70</td></tr>
+<tr class="hl"><td>最终版</td><td>逻辑回归 ＋ LightGBM，含批次特征</td><td class="num">38%，批次 2 为 75%</td><td class="num">0.714</td><td class="num">0.723</td></tr>
+</table>
+<p class="cap"><b>表 7</b>　三次提交。验证预测按 balanced accuracy、流失用户占 25%、14 天标签计算。最终版的 0.714 按前 38% 计算，没有包含批次 2 的调整；实际文件共标 1,133 人（39%）。</p>
+</div>
+<p>验证预测和公榜分数的走势一致，最终版的公榜分数比验证预测高约 0.009。但要注意两点。第一，公榜只用测试集中的一部分用户评分，比例没有公布。按 balanced accuracy 的抽样误差估算，若公榜占测试集的 30% 到 50%，单次分数的标准差约为 0.014 到 0.018（95% 区间约 ±0.03），公榜和私榜分数之差的标准差约为 0.02。第二，一次公榜分数不能证明验证集上的提升完整地转移到了测试集上。</p>
+
+<h2><span class="no">9</span>试过但没有用的方法</h2>
+<ul>
+<li>更多的时间类特征和行为特征、调参、更大的模型融合：提升都在噪声范围内。</li>
+<li>改用 11 天标签训练、只用"之后仍活跃"的人群训练、"退订"与"之后活跃"分开建模的双模型等 15 种变体：最好的一个只高 0.0005（11 天标签、前 38% 的 balanced accuracy），置信区间跨过 0。</li>
+<li>潜在类型的对数似然比会随播放量增长，而测试用户在 11-20 时历史更长。为此尝试了按播放量调整的特征表示：AUC 稍稳，但分类得分没有提升。</li>
+<li>把降级也当作流失来训练：在验证集上变差。不过验证标签本身只算退订，这个结果有循环论证的成分；支持"标签只算退订"的证据来自 6.1 的拟合。</li>
+<li>把含批次和不含批次的模型平均：变差约 0.01。</li>
+<li>普遍地按批次分别调整阈值：样本外没有收益，只保留了批次 2 的调整。</li>
+</ul>
+
+<h2><span class="no">10</span>局限</h2>
+<ul>
+<li><b>批次特征属于利用数据泄漏。</b>不用它时，验证 balanced accuracy 约为 0.698。真实数据中没有这样的变量，所以最终分数里有一部分来自数据构造方式，而不是对用户行为的建模。</li>
+<li><b>测试集构成和评价指标都是推断出来的，</b>官方没有确认。推断依赖一个分格模型（拟合存在过度离散）；旁证用到的公开数据退订总数 5,003，也没有找到权威出处。</li>
+<li><b>验证分数略偏乐观。</b>特征排序、触发率常数、基准率和潜在类型模型是在全部训练用户上拟合的；q、LightGBM 的轮数和融合权重也是在同一批验证截止日上选的。</li>
+<li><b>验证和测试的分布不完全相同。</b>验证用的是训练期内的截止日（10-31 至 11-06），而测试用户在 11-20 时的历史更长。我们原本预计验证上的提升在测试集上只能保留一半到三分之二，实际的公榜分数比预期好，但这只是一次观测。</li>
+</ul>
+
+<h2 style="break-before: page;"><span class="no">附录</span>代码地图</h2>
+<p class="small">下表按运行顺序列出各步骤的脚本和输出。整个流程可以用 <code>uv run python reproduce.py</code> 从原始数据一键重跑：它把脚本复制到 <code>repro_run/</code> 文件夹里依次运行（不改动项目目录里的文件），最后把重建的中间结果和提交文件与已保存的逐一比对，结果写在 <code>repro_run/compare.txt</code>。2026-12-08 在本机（8 核）上完整跑了一遍，用时 1 小时 23 分钟（不含报告约 1 小时 11 分钟）。<code>submission_final.csv</code>、备选文件和第二版提交文件的标签都与保存的完全相同，本文用到的数据也完全相同；少数中间结果只在最后几位小数上不同（线程数不同，浮点求和的顺序就不同，差别最大约为数值量级的 5×10<sup>−9</sup>），融合后的分数与保存的逐位相同。加 <code>--with-report</code> 还会重建本文的图表数据和 PDF。在项目目录下单独运行某个脚本时，需要加上 <code>PYTHONPATH=.</code>。</p>
+<div class="appx">
+<table>
+<thead><tr><th>步骤</th><th>脚本</th><th>输出</th></tr></thead>
+<tr><td>原始日志缓存</td><td><code>scratch/make_cache.py</code></td><td><code>scratch/cache_*_train.parquet</code> 等</td></tr>
+<tr><td>按天聚合、计算特征</td><td><code>feats.py</code><br><code>build2.py</code><br><code>build.py</code></td><td><code>train_feats_s1.parquet</code><br><code>test_feats.parquet</code></td></tr>
+<tr><td>模拟批次</td><td><code>r4_audit_chunks.py</code></td><td><code>scratch/s4/audit_user_chunk.parquet</code></td></tr>
+<tr><td>特征排序、第二版模型</td><td><code>run_v1cols.py cv2.py</code><br><code>run_v1cols.py cv3.py</code>（见说明 1）<br><code>cv4.py</code>、<code>cv5.py</code>、<code>cv6.py</code></td><td><code>scratch/feat_rank_s1.json</code><br><code>scratch/oof*.npy</code></td></tr>
+<tr><td>第二版提交文件</td><td><code>predict4.py 0.42</code></td><td><code>scratch/final_scores.csv</code><br><code>old_submissions/</code><br><code>submission_final_v2_top42_r2blend.csv</code></td></tr>
+<tr><td>第二版模型的分数</td><td><code>save_base_r2blend.py</code>（见说明 3）</td><td><code>scratch/s3/base_r2blend_*.npy</code></td></tr>
+<tr><td>潜在类型特征</td><td><code>r3_latent_build.py</code><br><code>r3_latent_build2.py</code>（运行两次，见说明 2）<br><code>r3_latent_merge.py</code><br><code>r3_latent_jm.py</code></td><td><code>scratch/s3/latent_feats_*.parquet</code><br><code>scratch/s3/latent4_feats_*.parquet</code></td></tr>
+<tr><td>逻辑回归</td><td><code>r3_latent_lr.py l4x 0.01 30</code><br><code>r4_audit_lr.py base,l4,ch,l4ch,l4chxp</code></td><td><code>scratch/s3/latent_lr30_l4x_*.npy</code><br><code>scratch/s3/audit_lr30_ch_*.npy</code><br><code>scratch/s3/audit_lr30_l4chxp_*.npy</code></td></tr>
+<tr><td>LightGBM</td><td><code>r3_models_cache.py</code><br><code>r4_audit_lgb.py 60</code></td><td><code>scratch/s3/audit_lgb60_chunk_*.npy</code></td></tr>
+<tr><td>融合</td><td><code>r4_audit_blend.py audit_blend_lr7_lgb3</code></td><td><code>scratch/s3/audit_blend_lr7_lgb3_*.npy</code></td></tr>
+<tr><td>备选文件（不含批次）</td><td><code>predict5.py</code>（参数见说明 4）</td><td><code>scratch/</code><br><code>r5_fallback_no_run_feature_q38.csv</code></td></tr>
+<tr><td>最终提交文件</td><td><code>predict6.py</code></td><td><code>submission_final.csv</code></td></tr>
+<tr><td>验证框架、11 天标签</td><td><code>s3kit.py</code><br><code>r5_s3m_labels.py</code></td><td><code>scratch/s5/s3m_labels.parquet</code></td></tr>
+<tr><td>第一版模型的分数</td><td><code>r5_skeptic_oofA.py</code><br><code>r5_skeptic_saveA.py</code></td><td><code>scratch/s3/r5_skeptic_fileA_*.npy</code></td></tr>
+<tr><td>本文的图表数据</td><td><code>report/make_data.py</code><br><code>report/feature_groups.py</code><br><code>report/time_check.py</code><br><code>report/checks.py</code><br><code>report/make_figs.py</code></td><td><code>report/</code></td></tr>
+<tr><td>测试集构成与指标推断</td><td><code>scratch/r5_cellfit.py</code><br>其余 <code>r5_skeptic_*.py</code><br>（不在一键复现内）</td><td>—</td></tr>
+<tr><td>一键复现</td><td><code>reproduce.py</code></td><td><code>repro_run/</code><br><code>repro_run/compare.txt</code></td></tr>
+</table>
+</div>
+<ol class="small">
+<li>特征排序 <code>scratch/feat_rank_s1.json</code> 是在 328 列的特征表上做的。后来 <code>feats.py</code> 又加了 5 个衡量“该来却没来”的列（<code>overdue_med</code>、<code>missed_sess</code> 等），现在的 <code>build2.py</code> 会生成 333 列，直接重跑 <code>cv3.py</code> 会得到不同的排序。所以复现时用 <code>run_v1cols.py</code> 先去掉这 5 列，再运行 <code>cv2.py</code> 和 <code>cv3.py</code>。这样得到的排序与保存的文件逐字节相同；<code>reproduce.py</code> 会检查这一点，不同就停下。</li>
+<li><code>r3_latent_build2.py</code> 先不带参数运行一次，再带参数 <code>l4,l3,l5,l6,l8 latent3</code> 运行一次，然后用 <code>r3_latent_merge.py</code> 合并。合并会原地改写 <code>latent_feats_*</code>，所以这四条命令要一起重跑。</li>
+<li>第二版融合当时是在交互环境里直接算的，后来补写成了 <code>save_base_r2blend.py</code>，它的结果与当时保存的分数逐位相同。做法：把 <code>scratch/</code> 下的 <code>oof3_lr20</code>、<code>oof6_spline_0.01</code>、<code>oof4_lgb7</code>、<code>oof5_lgb31</code>、<code>oof5_cat60</code> 在每个截止日内转成排名，按 0.2、0.3、0.2、0.15、0.15 加权平均；测试集分数取自 <code>predict4.py</code> 写出的 <code>scratch/final_scores.csv</code>。</li>
+<li>备选文件由 <code>predict5.py 0.38 latent_lr30_l4x:0.5 base_r2blend:0.5</code> 生成。它和 <code>predict4.py</code> 一样会覆盖 <code>submission_final.csv</code>，<code>reproduce.py</code> 会把它们移到上表的位置，保证 <code>submission_final.csv</code> 最后由 <code>predict6.py</code> 写出。</li>
+</ol>
+
+</body>
+</html>

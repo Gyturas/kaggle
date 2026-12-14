@@ -1,0 +1,4 @@
+lgb alll4                                AUC S3 0.7535 S1 0.7777 | acc S3 (pi=q=.35/.40/.45) 0.7140 0.7042 0.6949 mean 0.7044
+  0.5 rk + 0.5 base blend                AUC S3 0.7572 S1 0.7811 | acc S3 (pi=q=.35/.40/.45) 0.7168 0.7056 0.7003 mean 0.7075
+  top gain: ['hz_all', 'llr_l4_3', 'sess_per_day', 'risk_per_day', 'hz_28', 'llr_l4_1', 'z_ad', 'active_frac', 'pp_adh', 'oep_up', 'llr_happy', 'llr_l4_2', 'hz_14', 'pp_happy', 'llr_adh', 'oef_down', 'oef_ad', 's_gap_mean', 'oef_playlist', 'r_down_all', 'llr_angry', 's_gap_med', 'oep_ad', 'oe_down', 'oef_up', 'oef_home', 'oef_logout', 'hz_per100', 's_n_max', 'pp_angry']
+425 s

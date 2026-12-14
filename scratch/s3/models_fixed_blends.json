@@ -1,0 +1,11 @@
+{
+  "r2": {"r2_lr": 0.2, "r2_spline": 0.3, "r2_lgb": 0.2, "r2_lgb31": 0.15, "r2_cat": 0.15},
+  "r2_morecat": {"r2_lr": 0.2, "r2_spline": 0.25, "r2_lgb": 0.15, "r2_lgb31": 0.1, "r2_cat": 0.3},
+  "r2_plus_lin": {"r2_lr": 0.12, "r2_spline": 0.18, "r2_lgb": 0.12, "r2_lgb31": 0.09, "r2_cat": 0.09,
+                  "models_lr20_ym14": 0.1, "models_spline20_C0.01": 0.1, "models_lrint20": 0.1, "models_lrint12": 0.1},
+  "mix": {"r2_spline": 0.2, "r2_lgb": 0.15, "r2_cat": 0.2, "models_lr20_ym14": 0.15, "models_lrint20": 0.15, "models_spline20_C0.01": 0.15},
+  "eq_all": {"r2_lr": 1, "r2_spline": 1, "r2_lgb": 1, "r2_lgb31": 1, "r2_cat": 1, "models_lr20_ym14": 1,
+             "models_spline20_C0.01": 1, "models_lrint20": 1, "models_lrint12": 1, "models_hybrid": 1},
+  "half_r2_half_new": {"r2_lr": 0.1, "r2_spline": 0.15, "r2_lgb": 0.1, "r2_lgb31": 0.075, "r2_cat": 0.075,
+                       "models_lrint20": 0.2, "models_spline20_C0.01": 0.15, "models_lrint12": 0.15}
+}

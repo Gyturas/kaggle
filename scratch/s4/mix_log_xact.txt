@@ -1,0 +1,4 @@
+lr30 + mixsid3 + class x activity        AUC S3 0.7806 S1 0.7996 | acc S3 (pi=q=.35/.40/.45) 0.7319 0.7196 0.7136 mean 0.7217
+   + 0.5 base blend                      AUC S3 0.7739 S1 0.7960 | acc S3 (pi=q=.35/.40/.45) 0.7254 0.7121 0.7063 mean 0.7146
+   13s
+   bootstrap vs mixsid3k4: AUC S3 +0.0002 (boot mean +0.0003, 95% CI [-0.0004, +0.0010], P>0 0.76) | AUC S1 +0.0009 (boot mean +0.0009, 95% CI [+0.0003, +0.0016], P>0 1.00) | acc S3 -0.0010 (boot mean -0.0009, 95% CI [-0.0025, +0.0005], P>0 0.17)

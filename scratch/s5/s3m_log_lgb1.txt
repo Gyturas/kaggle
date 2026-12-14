@@ -1,0 +1,19 @@
+ref fold 0 done, train rows 447751 27s
+ref fold 1 done, train rows 449349 54s
+ref fold 2 done, train rows 447730 80s
+ref fold 3 done, train rows 445384 107s
+ref fold 4 done, train rows 448458 133s
+   ref rounds 300: max |oof - saved audit_lgb60_chunk| 0.00e+00, test 1.11e-16
+   ref rounds 450: max |oof - saved audit_lgb60_chunk| 1.20e-01, test 5.75e-02
+   ref rounds 600: max |oof - saved audit_lgb60_chunk| 1.69e-01, test 9.23e-02
+lgb ref 300 rounds                 S3-11 eval: AUC 0.7733 bacc@.38 0.7075 best 0.7075 (q 0.38) | held-out: AUC 0.7672 bacc@.38 0.7010 best 0.7042 (q 0.46) | S3-14: AUC 0.7796 bacc@.38 0.7131 | 133s
+lgb ref 450 rounds                 S3-11 eval: AUC 0.7726 bacc@.38 0.7080 best 0.7080 (q 0.38) | held-out: AUC 0.7657 bacc@.38 0.7039 best 0.7063 (q 0.39) | S3-14: AUC 0.7787 bacc@.38 0.7129 | 133s
+lgb ref 600 rounds                 S3-11 eval: AUC 0.7716 bacc@.38 0.7068 best 0.7070 (q 0.39) | held-out: AUC 0.7647 bacc@.38 0.7051 best 0.7057 (q 0.39) | S3-14: AUC 0.7776 bacc@.38 0.7127 | 133s
+ym11 fold 0 done, train rows 447751 160s
+ym11 fold 1 done, train rows 449349 189s
+ym11 fold 2 done, train rows 447730 216s
+ym11 fold 3 done, train rows 445384 244s
+ym11 fold 4 done, train rows 448458 271s
+lgb ym11 300 rounds                S3-11 eval: AUC 0.7723 bacc@.38 0.7087 best 0.7087 (q 0.38) | held-out: AUC 0.7683 bacc@.38 0.7063 best 0.7079 (q 0.39) | S3-14: AUC 0.7789 bacc@.38 0.7141 | 271s
+lgb ym11 450 rounds                S3-11 eval: AUC 0.7711 bacc@.38 0.7076 best 0.7076 (q 0.38) | held-out: AUC 0.7666 bacc@.38 0.7033 best 0.7082 (q 0.42) | S3-14: AUC 0.7777 bacc@.38 0.7139 | 271s
+lgb ym11 600 rounds                S3-11 eval: AUC 0.7699 bacc@.38 0.7039 best 0.7054 (q 0.39) | held-out: AUC 0.7648 bacc@.38 0.7000 best 0.7053 (q 0.44) | S3-14: AUC 0.7763 bacc@.38 0.7111 | 271s

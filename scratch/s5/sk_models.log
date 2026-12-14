@@ -1,0 +1,8 @@
+predicted real-test make-up (block x paid): positives 78 386 60 79 66 64 2 21 | negatives 660 902 43 52 127 66 19 278
+audit_blend_lr7_lgb3     plain: best q 0.36 0.7108 (q.38 0.7095) | matched: best q 0.37 0.7062 (q.38 0.7056)
+audit_lr30_l4chxp        plain: best q 0.35 0.7092 (q.38 0.7080) | matched: best q 0.37 0.7039 (q.38 0.7034)
+audit_lgb60_chunk        plain: best q 0.38 0.7087 (q.38 0.7087) | matched: best q 0.38 0.7044 (q.38 0.7044)
+audit_hedge_blend        plain: best q 0.36 0.7081 (q.38 0.7080) | matched: best q 0.38 0.7028 (q.38 0.7028)
+ens_blend                plain: best q 0.36 0.6939 (q.38 0.6928) | matched: best q 0.37 0.6910 (q.38 0.6906)
+base_r2blend             plain: best q 0.40 0.6922 (q.38 0.6912) | matched: best q 0.42 0.6891 (q.38 0.6867)
+mixsid3k4                plain: best q 0.36 0.7067 (q.38 0.7058) | matched: best q 0.36 0.7020 (q.38 0.7018)

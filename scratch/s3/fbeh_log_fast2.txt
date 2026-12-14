@@ -1,0 +1,20 @@
+X (559668, 125) train rows 225654 1 s
+fold 0 20 s
+fold 1 39 s
+fold 2 59 s
+fold 3 79 s
+fold 4 92 s
+new feats by gain rank: [('b_hzs_paid', 25), ('b_ud_all', 29), ('b_srisk_mean_all', 31), ('b_hzs_free', 33), ('b_hzs_cur', 39), ('b_hz_song_all', 44), ('b_frac_end_logout', 45), ('b_srisk_max_all', 77), ('b_oe14_ad', 86), ('b_adf_all', 87), ('b_shz_max_14', 91), ('b_paid_frac_14', 94), ('b_oe14_down', 100), ('b_ud_14', 107), ('b_l2_song', 108), ('b_rr7_ad', 111), ('b_ehz_all', 114), ('b_adf_14', 115), ('b_hz_song_14', 116), ('b_ehz_14', 118), ('b_dg_nosub_14', 120), ('b_ad_ad_14', 121), ('b_oe7_friend', 122), ('b_ud_7', 123), ('b_ls_risk', 124)]
+fbeh_fast_y14_sel_100                    AUC S3 0.7518 S1 0.7759 | acc S3 (pi=q=.35/.40/.45) 0.7104 0.6987 0.6925 mean 0.7005
+  0.5 rk(that) + 0.5 rk(base blend)      AUC S3 0.7564 S1 0.7804 | acc S3 (pi=q=.35/.40/.45) 0.7144 0.7045 0.6966 mean 0.7052
+done 93 s
+X (559668, 105) train rows 225654 1 s
+fold 0 18 s
+fold 1 32 s
+fold 2 46 s
+fold 3 60 s
+fold 4 70 s
+new feats by gain rank: [('b_hzs_cur', 24), ('b_hzs_free', 28), ('b_ud_all', 45), ('b_frac_end_logout', 52), ('b_adf_all', 74)]
+fbeh_fast_y14_x5_100                     AUC S3 0.7503 S1 0.7746 | acc S3 (pi=q=.35/.40/.45) 0.7084 0.6960 0.6903 mean 0.6982
+  0.5 rk(that) + 0.5 rk(base blend)      AUC S3 0.7557 S1 0.7797 | acc S3 (pi=q=.35/.40/.45) 0.7122 0.7018 0.6954 mean 0.7031
+done 71 s

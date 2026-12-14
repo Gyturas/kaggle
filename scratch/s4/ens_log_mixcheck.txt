@@ -1,0 +1,12 @@
+base                                     AUC S3 0.7585 S1 0.7822 | acc S3 (pi=q=.35/.40/.45) 0.7145 0.7044 0.7008 mean 0.7066
+                                         E acc q=.40 0.7134 | best 0.7139 at q=0.42
+ens_blend                                AUC S3 0.7616 S1 0.7845 | acc S3 (pi=q=.35/.40/.45) 0.7200 0.7094 0.7003 mean 0.7099
+                                         E acc q=.40 0.7176 | best 0.7176 at q=0.40
+mixsid3k4                                AUC S3 0.7804 S1 0.7987 | acc S3 (pi=q=.35/.40/.45) 0.7326 0.7221 0.7133 mean 0.7226
+                                         E acc q=.40 0.7276 | best 0.7276 at q=0.39
+0.5 mix + 0.5 ens                        AUC S3 0.7749 S1 0.7963 | acc S3 (pi=q=.35/.40/.45) 0.7267 0.7143 0.7062 mean 0.7157
+                                         E acc q=.40 0.7224 | best 0.7231 at q=0.37
+0.75 mix + 0.25 ens                      AUC S3 0.7787 S1 0.7988 | acc S3 (pi=q=.35/.40/.45) 0.7306 0.7184 0.7101 mean 0.7197
+                                         E acc q=.40 0.7259 | best 0.7267 at q=0.38
+test Spearman: ens vs mix 0.9504 | mix vs base 0.9369 | ens vs base 0.9888
+0.5 mix + 0.5 ens minus mix alone (100 user-bootstrap reps): AUC S3 mean -0.0057 [-0.0094, -0.0026], AUC S1 mean -0.0026 [-0.0063, +0.0005]

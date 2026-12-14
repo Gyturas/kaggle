@@ -1,0 +1,12 @@
+$ python r5_skeptic_oofA.py
+fold 0 done 108s
+fold 1 done 215s
+fold 2 done 329s
+fold 3 done 435s
+fold 4 done 545s
+file-A model (faithful OOF)              AUC S3 0.7567 S1 0.7747 | acc S3 (pi=q=.35/.40/.45) 0.7128 0.7039 0.6979 mean 0.7049
+oof2_old proxy                           AUC S3 0.7492 S1 0.7663 | acc S3 (pi=q=.35/.40/.45) 0.7103 0.6975 0.6890 mean 0.6989
+base_r2blend (file B)                    AUC S3 0.7585 S1 0.7822 | acc S3 (pi=q=.35/.40/.45) 0.7145 0.7044 0.7008 mean 0.7066
+545s
+$ python r5_skeptic_saveA.py
+r5_skeptic_fileA (faithful file-A OOF)   AUC S3 0.7567 S1 0.7747 | acc S3 (pi=q=.35/.40/.45) 0.7128 0.7039 0.6979 mean 0.7049

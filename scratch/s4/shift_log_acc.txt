@@ -1,0 +1,4 @@
+[N] acc song vs raw: eval 0.7088 vs 0.7091 | eval tw 0.6965 vs 0.6957 | late 0.6897 vs 0.6905 | late tw 0.6824 vs 0.6825
+[N] boot acc diff: eval -0.0002 [-0.0017, +0.0014] | eval tw +0.0010 [-0.0007, +0.0028] | late -0.0007 [-0.0030, +0.0015] | late tw +0.0009 [-0.0019, +0.0037]
+[T] acc song vs raw: eval 0.7078 vs 0.7061 | eval tw 0.6981 vs 0.6962 | late 0.6917 vs 0.6891 | late tw 0.6844 vs 0.6806
+[T] boot acc diff: eval +0.0018 [-0.0003, +0.0033] | eval tw +0.0016 [-0.0008, +0.0044] | late +0.0026 [-0.0005, +0.0055] | late tw +0.0044 [+0.0012, +0.0085]

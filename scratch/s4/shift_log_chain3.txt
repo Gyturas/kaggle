@@ -1,0 +1,3 @@
+start moeB 13:10:05 load { 10.67 10.64 12.27 }
+start lgbC 13:12:25 load { 12.38 11.09 12.17 }
+chain3 done 13:13:52

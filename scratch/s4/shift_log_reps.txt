@@ -1,0 +1,36 @@
+pp [N] (33)                        eval AUC S3 0.7606 S1 0.7825 acc 0.7093 tw 0.7528 | late(y7) S3 0.7387 S1 0.7830 tw 0.7334 | 62s
+pp [T] (33)                        eval AUC S3 0.7595 S1 0.7804 acc 0.7077 tw 0.7523 | late(y7) S3 0.7402 S1 0.7824 tw 0.7346 | 63s
+                                   loss N->T: eval S3 +0.0011  tw +0.0005  late S3 -0.0015
+r2pp [N] (36)                      eval AUC S3 0.7604 S1 0.7822 acc 0.7089 tw 0.7524 | late(y7) S3 0.7387 S1 0.7828 tw 0.7331 | 132s
+r2pp [T] (36)                      eval AUC S3 0.7597 S1 0.7805 acc 0.7079 tw 0.7526 | late(y7) S3 0.7403 S1 0.7824 tw 0.7348 | 133s
+                                   loss N->T: eval S3 +0.0007  tw -0.0002  late S3 -0.0015
+noz [N] (37)                       eval AUC S3 0.7605 S1 0.7823 acc 0.7089 tw 0.7522 | late(y7) S3 0.7388 S1 0.7830 tw 0.7326 | 185s
+noz [T] (37)                       eval AUC S3 0.7585 S1 0.7797 acc 0.7058 tw 0.7507 | late(y7) S3 0.7379 S1 0.7810 tw 0.7305 | 186s
+                                   loss N->T: eval S3 +0.0019  tw +0.0015  late S3 +0.0009
+clipq [N] (39)                     eval AUC S3 0.7605 S1 0.7824 acc 0.7087 tw 0.7524 | late(y7) S3 0.7386 S1 0.7830 tw 0.7331 | 224s
+clipq [T] (39)                     eval AUC S3 0.7589 S1 0.7800 acc 0.7059 tw 0.7516 | late(y7) S3 0.7391 S1 0.7820 tw 0.7333 | 224s
+                                   loss N->T: eval S3 +0.0017  tw +0.0008  late S3 -0.0004
+clipqz [N] (39)                    eval AUC S3 0.7604 S1 0.7823 acc 0.7086 tw 0.7523 | late(y7) S3 0.7385 S1 0.7829 tw 0.7328 | 259s
+clipqz [T] (39)                    eval AUC S3 0.7581 S1 0.7793 acc 0.7059 tw 0.7496 | late(y7) S3 0.7375 S1 0.7808 tw 0.7304 | 259s
+                                   loss N->T: eval S3 +0.0023  tw +0.0027  late S3 +0.0010
+cap [N] (39)                       eval AUC S3 0.7604 S1 0.7823 acc 0.7084 tw 0.7526 | late(y7) S3 0.7389 S1 0.7831 tw 0.7336 | 297s
+cap [T] (39)                       eval AUC S3 0.7595 S1 0.7804 acc 0.7069 tw 0.7522 | late(y7) S3 0.7406 S1 0.7829 tw 0.7350 | 297s
+                                   loss N->T: eval S3 +0.0009  tw +0.0003  late S3 -0.0017
+sqrt [N] (39)                      eval AUC S3 0.7604 S1 0.7823 acc 0.7086 tw 0.7525 | late(y7) S3 0.7386 S1 0.7831 tw 0.7333 | 345s
+sqrt [T] (39)                      eval AUC S3 0.7586 S1 0.7798 acc 0.7069 tw 0.7511 | late(y7) S3 0.7380 S1 0.7813 tw 0.7320 | 346s
+                                   loss N->T: eval S3 +0.0018  tw +0.0014  late S3 +0.0006
+song [N] (39)                      eval AUC S3 0.7611 S1 0.7830 acc 0.7088 tw 0.7531 | late(y7) S3 0.7396 S1 0.7839 tw 0.7339 | 376s
+song [T] (39)                      eval AUC S3 0.7599 S1 0.7808 acc 0.7078 tw 0.7525 | late(y7) S3 0.7410 S1 0.7833 tw 0.7352 | 376s
+                                   loss N->T: eval S3 +0.0012  tw +0.0006  late S3 -0.0014
+temp150 [N] (39)                   eval AUC S3 0.7563 S1 0.7788 acc 0.7060 tw 0.7475 | late(y7) S3 0.7324 S1 0.7788 tw 0.7259 | 400s
+temp150 [T] (39)                   eval AUC S3 0.7551 S1 0.7766 acc 0.7049 tw 0.7469 | late(y7) S3 0.7333 S1 0.7777 tw 0.7268 | 400s
+                                   loss N->T: eval S3 +0.0012  tw +0.0006  late S3 -0.0009
+temp300 [N] (39)                   eval AUC S3 0.7599 S1 0.7819 acc 0.7088 tw 0.7516 | late(y7) S3 0.7370 S1 0.7819 tw 0.7312 | 424s
+temp300 [T] (39)                   eval AUC S3 0.7593 S1 0.7803 acc 0.7071 tw 0.7517 | late(y7) S3 0.7388 S1 0.7816 tw 0.7329 | 424s
+                                   loss N->T: eval S3 +0.0006  tw -0.0001  late S3 -0.0018
+temp600 [N] (39)                   eval AUC S3 0.7601 S1 0.7820 acc 0.7087 tw 0.7518 | late(y7) S3 0.7381 S1 0.7825 tw 0.7322 | 452s
+temp600 [T] (39)                   eval AUC S3 0.7578 S1 0.7788 acc 0.7061 tw 0.7502 | late(y7) S3 0.7380 S1 0.7804 tw 0.7324 | 452s
+                                   loss N->T: eval S3 +0.0023  tw +0.0016  late S3 +0.0001
+win [N] (39)                       eval AUC S3 0.7605 S1 0.7825 acc 0.7085 tw 0.7528 | late(y7) S3 0.7379 S1 0.7826 tw 0.7327 | 501s
+win [T] (39)                       eval AUC S3 0.7582 S1 0.7792 acc 0.7044 tw 0.7506 | late(y7) S3 0.7370 S1 0.7803 tw 0.7300 | 501s
+                                   loss N->T: eval S3 +0.0023  tw +0.0022  late S3 +0.0009

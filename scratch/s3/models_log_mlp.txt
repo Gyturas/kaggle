@@ -1,0 +1,10 @@
+<项目目录>/.venv/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (25) reached and the optimization hasn't converged yet.
+  warnings.warn(
+fold 0 done
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+mlp (32, 16) alpha 0.001                 AUC S3 0.7398 S1 0.7612 | acc S3 (pi=q=.35/.40/.45) 0.7065 0.6957 0.6908 mean 0.6976
+   + 0.5 base blend                      AUC S3 0.7537 S1 0.7767 | acc S3 (pi=q=.35/.40/.45) 0.7153 0.7048 0.6971 mean 0.7057
+                                         wins vs ref on 0/7 cuts | 87s

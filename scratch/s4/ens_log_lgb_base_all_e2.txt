@@ -1,0 +1,11 @@
+13:07:26 start r4_ens_lgb.py base all m_s1 2
+dataset built 339 features 20 s
+fold 0 99 s
+fold 1 202 s
+fold 2 314 s
+fold 3 410 s
+fold 4 511 s
+ens_lgbbaseall300_m_s1_e2                AUC S3 0.7556 S1 0.7799 | acc S3 (pi=q=.35/.40/.45) 0.7153 0.7059 0.6991 mean 0.7067
+   + 0.5 base blend                      AUC S3 0.7581 S1 0.7821 | acc S3 (pi=q=.35/.40/.45) 0.7160 0.7064 0.7003 mean 0.7076
+                                         wins vs ref on 0/7 cuts | 512s
+13:16:10 end r4_ens_lgb.py base all m_s1 2 (exit 0)

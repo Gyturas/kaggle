@@ -1,0 +1,19 @@
+$ python predict4.py 0.42
+train rows 559668 churn rate 0.0363 | test users 2903
+lr done
+spline lr done
+lgb done
+lgb31 done
+cat done
+lr      mean prob 0.0488
+spline  mean prob 0.0499
+lgb     mean prob 0.0521
+lgb31   mean prob 0.0543
+cat     mean prob 0.0561
+rank correlation between models:
+[[1.    0.963 0.961 0.941 0.944]
+ [0.963 1.    0.956 0.939 0.937]
+ [0.961 0.956 1.    0.988 0.963]
+ [0.941 0.939 0.988 1.    0.954]
+ [0.944 0.937 0.963 0.954 1.   ]]
+submission_final.csv: 1219 of 2904 labelled 1

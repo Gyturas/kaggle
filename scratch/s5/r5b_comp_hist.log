@@ -1,0 +1,26 @@
+(a) within-block AUC by cut, 11-day blend (S3-11)
+  block 0: AUC at 14-20 d 0.717 | 21-29 d 0.722 | 30-36 d 0.736 | 37-39 d 0.734 | trend +0.10 per 100 days... per 10 days +0.0098 -> at 50 d 0.749
+  block 1: AUC at 14-20 d 0.611 | 21-29 d 0.664 | 30-36 d 0.667 | 37-39 d 0.660 | trend +0.26 per 100 days... per 10 days +0.0263 -> at 50 d 0.712
+  block 2: AUC at 14-20 d 0.683 | 21-29 d 0.681 | 30-36 d 0.707 | 37-39 d 0.693 | trend +0.12 per 100 days... per 10 days +0.0118 -> at 50 d 0.718
+  block 3: AUC at 14-20 d 0.718 | 21-29 d 0.736 | 30-36 d 0.686 | 37-39 d 0.676 | trend -0.21 per 100 days... per 10 days -0.0213 -> at 50 d 0.661
+
+(b) binormal fits (held-out 11-07..11-09): b0 A 0.899 B 1.042 AUC 0.733 | b1 A 0.567 B 0.881 AUC 0.665 | b2 A 0.675 B 0.892 AUC 0.693 | b3 A 0.581 B 0.867 AUC 0.670
+    binormal fits (eval 10-31..11-06):     b0 A 0.896 B 1.008 AUC 0.736 | b1 A 0.623 B 0.977 AUC 0.672 | b2 A 0.765 B 0.973 AUC 0.708 | b3 A 0.619 B 0.889 AUC 0.678
+  candidate - current (BA points), held-out fit; rows pi_2, cols: within-block AUC shift (all blocks) 0 / +0.01 / +0.02 / +0.03 / +0.04
+    pi_2 0.32: -0.0010 -0.0011 -0.0013 -0.0014 -0.0015
+    pi_2 0.35: -0.0004 -0.0005 -0.0006 -0.0007 -0.0009
+    pi_2 0.38: +0.0003 +0.0002 +0.0001 -0.0001 -0.0002
+    pi_2 0.41: +0.0010 +0.0009 +0.0008 +0.0006 +0.0005
+    pi_2 0.44: +0.0018 +0.0016 +0.0015 +0.0014 +0.0012
+    posterior-mean pi, AUC shift +0.00: per block b1 -0.0005 b2 +0.0005 b3 +0.0003 | optimal shares b1 1.000 b2 0.756 b3 0.020
+    posterior-mean pi, AUC shift +0.02: per block b1 -0.0003 b2 +0.0002 b3 +0.0002 | optimal shares b1 1.000 b2 0.717 b3 0.025
+  candidate - current (BA points), eval fit; rows pi_2, cols: within-block AUC shift (all blocks) 0 / +0.01 / +0.02 / +0.03 / +0.04
+    pi_2 0.32: -0.0005 -0.0007 -0.0009 -0.0010 -0.0012
+    pi_2 0.35: +0.0001 -0.0000 -0.0002 -0.0004 -0.0006
+    pi_2 0.38: +0.0008 +0.0007 +0.0005 +0.0003 +0.0001
+    pi_2 0.41: +0.0016 +0.0014 +0.0012 +0.0010 +0.0009
+    pi_2 0.44: +0.0023 +0.0022 +0.0020 +0.0018 +0.0016
+    posterior-mean pi, AUC shift +0.00: per block b1 +0.0001 b2 +0.0005 b3 +0.0003 | optimal shares b1 0.988 b2 0.740 b3 0.021
+    posterior-mean pi, AUC shift +0.02: per block b1 +0.0002 b2 +0.0001 b3 +0.0002 | optimal shares b1 0.975 b2 0.708 b3 0.026
+
+(c) first appearances/day, last 14 days mean 36.3 -> ~399 new users in 11-20..12-01 (external 22,278 - 22,044 = 234); share cancelling within 11 days of first appearance (10-20..11-08 arrivals): 49/1631 = 0.030; half-window exposure -> ~4-7 of the 732 are not test users

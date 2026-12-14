@@ -1,0 +1,3 @@
+gated LR B C=0.01 [N]              eval AUC S3 0.7590 S1 0.7807 acc 0.7065 tw 0.7520 | late(y7) S3 0.7371 S1 0.7816 tw 0.7314 | 41s
+gated LR B C=0.01 [T]              eval AUC S3 0.7587 S1 0.7793 acc 0.7063 tw 0.7519 | late(y7) S3 0.7384 S1 0.7806 tw 0.7321 | 42s
+                                   loss N->T: eval S3 +0.0003  tw +0.0001  late S3 -0.0013

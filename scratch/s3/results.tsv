@@ -1,0 +1,123 @@
+base_r2blend	auc_s3=0.7585	auc_s1=0.7822	acc_s3_35=0.7145	acc_s3_40=0.7044	acc_s3_45=0.7008	acc_s3=0.7066
+fbeh_lr30_base	auc_s3=0.7562	auc_s1=0.7790	acc_s3_35=0.7146	acc_s3_40=0.7021	acc_s3_45=0.6953	acc_s3=0.7040
+latent_lr30_base	auc_s3=0.7562	auc_s1=0.7790	acc_s3_35=0.7146	acc_s3_40=0.7021	acc_s3_45=0.6953	acc_s3=0.7040
+latent_lr30_j4	auc_s3=0.7571	auc_s1=0.7797	acc_s3_35=0.7170	acc_s3_40=0.7052	acc_s3_45=0.6935	acc_s3=0.7053
+latent_lr30_j6	auc_s3=0.7567	auc_s1=0.7793	acc_s3_35=0.7150	acc_s3_40=0.7043	acc_s3_45=0.6958	acc_s3=0.7050
+fbeh_lr30_new	auc_s3=0.7520	auc_s1=0.7747	acc_s3_35=0.7119	acc_s3_40=0.6997	acc_s3_45=0.6912	acc_s3=0.7010
+latent_lr30_j8	auc_s3=0.7557	auc_s1=0.7784	acc_s3_35=0.7151	acc_s3_40=0.7021	acc_s3_45=0.6912	acc_s3=0.7028
+models_mlp32	auc_s3=0.7398	auc_s1=0.7612	acc_s3_35=0.7065	acc_s3_40=0.6957	acc_s3_45=0.6908	acc_s3=0.6976	blend_auc_s3=0.7537	blend_acc_s3=0.7057
+latent_lr30_hz	auc_s3=0.7558	auc_s1=0.7788	acc_s3_35=0.7145	acc_s3_40=0.7010	acc_s3_45=0.6955	acc_s3=0.7037
+latent_lr30_eb	auc_s3=0.7550	auc_s1=0.7779	acc_s3_35=0.7148	acc_s3_40=0.7019	acc_s3_45=0.6970	acc_s3=0.7046
+latent_lr30_j4w	auc_s3=0.7552	auc_s1=0.7782	acc_s3_35=0.7155	acc_s3_40=0.7030	acc_s3_45=0.6942	acc_s3=0.7042
+latent_lr30_jm	auc_s3=0.7576	auc_s1=0.7801	acc_s3_35=0.7153	acc_s3_40=0.7049	acc_s3_45=0.6951	acc_s3=0.7051
+latent_lr30_ebw	auc_s3=0.7553	auc_s1=0.7782	acc_s3_35=0.7156	acc_s3_40=0.7016	acc_s3_45=0.6964	acc_s3=0.7046
+latent_lr30_j4+eb+hz	auc_s3=0.7565	auc_s1=0.7790	acc_s3_35=0.7161	acc_s3_40=0.7041	acc_s3_45=0.6986	acc_s3=0.7063
+models_lr20_ym14	auc_s3=0.7567	auc_s1=0.7790	acc_s3_35=0.7144	acc_s3_40=0.7025	acc_s3_45=0.6974	acc_s3=0.7048	blend_auc_s3=0.7589	blend_acc_s3=0.7072
+models_hybrid	auc_s3=0.7565	auc_s1=0.7801	acc_s3_35=0.7149	acc_s3_40=0.7028	acc_s3_45=0.6969	acc_s3=0.7049	blend_auc_s3=0.7583	blend_acc_s3=0.7069
+latent_lr30_all	auc_s3=0.7547	auc_s1=0.7771	acc_s3_35=0.7113	acc_s3_40=0.7033	acc_s3_45=0.6957	acc_s3=0.7034
+models_spline30_C0.01	auc_s3=0.7555	auc_s1=0.7795	acc_s3_35=0.7120	acc_s3_40=0.7007	acc_s3_45=0.6945	acc_s3=0.7024	blend_auc_s3=0.7581	blend_acc_s3=0.7051
+models_spline45_C0.003	auc_s3=0.7558	auc_s1=0.7796	acc_s3_35=0.7123	acc_s3_40=0.6994	acc_s3_45=0.6925	acc_s3=0.7014	blend_auc_s3=0.7584	blend_acc_s3=0.7051
+fbeh_expolr_a0.0001	auc_s3=0.7156	auc_s1=0.7487	acc_s3_35=0.6800	acc_s3_40=0.6652	acc_s3_45=0.6603	acc_s3=0.6685
+models_spline20_C0.01	auc_s3=0.7564	auc_s1=0.7802	acc_s3_35=0.7159	acc_s3_40=0.7051	acc_s3_45=0.6980	acc_s3=0.7063	blend_auc_s3=0.7585	blend_acc_s3=0.7066
+latent_lr30_l4	auc_s3=0.7596	auc_s1=0.7820	acc_s3_35=0.7206	acc_s3_40=0.7049	acc_s3_45=0.6958	acc_s3=0.7071
+fbeh_lr30_x8	auc_s3=0.7557	auc_s1=0.7784	acc_s3_35=0.7130	acc_s3_40=0.7034	acc_s3_45=0.6949	acc_s3=0.7038
+latent_lr30_ls4	auc_s3=0.7592	auc_s1=0.7816	acc_s3_35=0.7203	acc_s3_40=0.7046	acc_s3_45=0.6967	acc_s3=0.7072
+models_lrint8	auc_s3=0.7554	auc_s1=0.7787	acc_s3_35=0.7159	acc_s3_40=0.7034	acc_s3_45=0.6964	acc_s3=0.7052	blend_auc_s3=0.7581	blend_acc_s3=0.7071
+models_lrint8	auc_s3=0.7554	auc_s1=0.7787	acc_s3_35=0.7159	acc_s3_40=0.7034	acc_s3_45=0.6964	acc_s3=0.7052	blend_auc_s3=0.7581	blend_acc_s3=0.7071
+latent_lr30_s4	auc_s3=0.7568	auc_s1=0.7795	acc_s3_35=0.7167	acc_s3_40=0.7046	acc_s3_45=0.6939	acc_s3=0.7051
+fbeh_lr30_x3	auc_s3=0.7565	auc_s1=0.7792	acc_s3_35=0.7141	acc_s3_40=0.7035	acc_s3_45=0.6959	acc_s3=0.7045
+latent_lr30_j4+jm	auc_s3=0.7574	auc_s1=0.7799	acc_s3_35=0.7162	acc_s3_40=0.7052	acc_s3_45=0.6937	acc_s3=0.7050
+models_lrint12	auc_s3=0.7557	auc_s1=0.7786	acc_s3_35=0.7159	acc_s3_40=0.7055	acc_s3_45=0.6983	acc_s3=0.7065	blend_auc_s3=0.7584	blend_acc_s3=0.7077
+models_lrint12	auc_s3=0.7557	auc_s1=0.7786	acc_s3_35=0.7159	acc_s3_40=0.7055	acc_s3_45=0.6983	acc_s3=0.7065	blend_auc_s3=0.7584	blend_acc_s3=0.7077
+fbeh_lr30_x25	auc_s3=0.7556	auc_s1=0.7785	acc_s3_35=0.7123	acc_s3_40=0.7033	acc_s3_45=0.6962	acc_s3=0.7039
+latent_lr30_ls4+jm	auc_s3=0.7595	auc_s1=0.7819	acc_s3_35=0.7200	acc_s3_40=0.7051	acc_s3_45=0.6967	acc_s3=0.7072
+fbeh_fast_y14_base_100	auc_s3=0.7524	auc_s1=0.7765	acc_s3_35=0.7108	acc_s3_40=0.6985	acc_s3_45=0.6924	acc_s3=0.7006
+models_lrint20	auc_s3=0.7567	auc_s1=0.7786	acc_s3_35=0.7138	acc_s3_40=0.7037	acc_s3_45=0.6991	acc_s3=0.7056	blend_auc_s3=0.7592	blend_acc_s3=0.7072
+models_lrint20	auc_s3=0.7567	auc_s1=0.7786	acc_s3_35=0.7138	acc_s3_40=0.7037	acc_s3_45=0.6991	acc_s3=0.7056	blend_auc_s3=0.7592	blend_acc_s3=0.7072
+latent_lr30_l3	auc_s3=0.7574	auc_s1=0.7800	acc_s3_35=0.7141	acc_s3_40=0.7027	acc_s3_45=0.6962	acc_s3=0.7043
+fbeh_fast_y14_new_100	auc_s3=0.7493	auc_s1=0.7736	acc_s3_35=0.7069	acc_s3_40=0.6965	acc_s3_45=0.6898	acc_s3=0.6977
+latent_lr30_l5	auc_s3=0.7588	auc_s1=0.7812	acc_s3_35=0.7198	acc_s3_40=0.7042	acc_s3_45=0.6948	acc_s3=0.7062
+latent_lr30_l6	auc_s3=0.7582	auc_s1=0.7806	acc_s3_35=0.7179	acc_s3_40=0.7041	acc_s3_45=0.6951	acc_s3=0.7057
+latent_lr30_l8	auc_s3=0.7579	auc_s1=0.7803	acc_s3_35=0.7190	acc_s3_40=0.7053	acc_s3_45=0.6951	acc_s3=0.7065
+latent_lr30_l4+l6	auc_s3=0.7587	auc_s1=0.7809	acc_s3_35=0.7194	acc_s3_40=0.7053	acc_s3_45=0.6961	acc_s3=0.7069
+fbeh_fast_y14_sel_100	auc_s3=0.7518	auc_s1=0.7759	acc_s3_35=0.7104	acc_s3_40=0.6987	acc_s3_45=0.6925	acc_s3=0.7005
+ftime_lr30_s3	auc_s3=0.7564	auc_s1=0.7772	acc_s3_35=0.7148	acc_s3_40=0.7042	acc_s3_45=0.6996	acc_s3=0.7062
+ftime_lr30sel_s3	auc_s3=0.7564	auc_s1=0.7772	acc_s3_35=0.7145	acc_s3_40=0.7041	acc_s3_45=0.6991	acc_s3=0.7059
+ftime_lr30odds_s3	auc_s3=0.7567	auc_s1=0.7779	acc_s3_35=0.7154	acc_s3_40=0.7052	acc_s3_45=0.6994	acc_s3=0.7067
+latent_lr30_l4+j4	auc_s3=0.7593	auc_s1=0.7816	acc_s3_35=0.7217	acc_s3_40=0.7048	acc_s3_45=0.6962	acc_s3=0.7075
+latent_lr30_l4+hz	auc_s3=0.7591	auc_s1=0.7815	acc_s3_35=0.7190	acc_s3_40=0.7052	acc_s3_45=0.6966	acc_s3=0.7069
+models_blend	auc_s3=0.7592	auc_s1=0.7826	acc_s3_35=0.7163	acc_s3_40=0.7061	acc_s3_45=0.7010	acc_s3=0.7078	blend_auc_s3=0.7590	blend_acc_s3=0.7075
+fbeh_fast_y14_x5_100	auc_s3=0.7503	auc_s1=0.7746	acc_s3_35=0.7084	acc_s3_40=0.6960	acc_s3_45=0.6903	acc_s3=0.6982
+latent_lr30_l4x	auc_s3=0.7605	auc_s1=0.7823	acc_s3_35=0.7212	acc_s3_40=0.7081	acc_s3_45=0.6979	acc_s3=0.7091
+latent_lgb_r60l4	auc_s3=0.7552	auc_s1=0.7789	acc_s3_35=0.7167	acc_s3_40=0.7049	acc_s3_45=0.6960	acc_s3=0.7059
+latent_lr30_l4	auc_s3=0.7597	auc_s1=0.7819	acc_s3_35=0.7210	acc_s3_40=0.7052	acc_s3_45=0.6957	acc_s3=0.7073
+fbeh_lr30_x4	auc_s3=0.7555	auc_s1=0.7784	acc_s3_35=0.7140	acc_s3_40=0.7012	acc_s3_45=0.6943	acc_s3=0.7032
+latent_lr45_l4x	auc_s3=0.7601	auc_s1=0.7819	acc_s3_35=0.7184	acc_s3_40=0.7073	acc_s3_45=0.6986	acc_s3=0.7081
+fbeh_lr30_x7	auc_s3=0.7557	auc_s1=0.7785	acc_s3_35=0.7137	acc_s3_40=0.7031	acc_s3_45=0.6959	acc_s3=0.7042
+latent_lgb_r60	auc_s3=0.7538	auc_s1=0.7779	acc_s3_35=0.7115	acc_s3_40=0.7021	acc_s3_45=0.6966	acc_s3=0.7034
+latent_lr20_l4x	auc_s3=0.7611	auc_s1=0.7825	acc_s3_35=0.7219	acc_s3_40=0.7068	acc_s3_45=0.6970	acc_s3=0.7086
+latent_lr30_l4xa	auc_s3=0.7605	auc_s1=0.7827	acc_s3_35=0.7214	acc_s3_40=0.7072	acc_s3_45=0.6990	acc_s3=0.7092
+latent_lr30_l4x	auc_s3=0.7605	auc_s1=0.7823	acc_s3_35=0.7212	acc_s3_40=0.7081	acc_s3_45=0.6979	acc_s3=0.7091
+latent_lr30spl_l4x	auc_s3=0.7561	auc_s1=0.7798	acc_s3_35=0.7132	acc_s3_40=0.7019	acc_s3_45=0.6964	acc_s3=0.7038
+latent_lr30_l4xm	auc_s3=0.7608	auc_s1=0.7822	acc_s3_35=0.7225	acc_s3_40=0.7069	acc_s3_45=0.6970	acc_s3=0.7088
+latent_lr30y7_l4x	auc_s3=0.7603	auc_s1=0.7821	acc_s3_35=0.7206	acc_s3_40=0.7078	acc_s3_45=0.6991	acc_s3=0.7091
+models_lgb_smooth	auc_s3=0.7513	auc_s1=0.7760	acc_s3_35=0.7090	acc_s3_40=0.6973	acc_s3_45=0.6918	acc_s3=0.6994	blend_auc_s3=0.7558	blend_acc_s3=0.7039
+latent_lgb_alll4	auc_s3=0.7535	auc_s1=0.7777	acc_s3_35=0.7140	acc_s3_40=0.7042	acc_s3_45=0.6949	acc_s3=0.7044
+ens_lr20_k_s1	auc_s3=0.7611	auc_s1=0.7825	acc_s3_35=0.7219	acc_s3_40=0.7068	acc_s3_45=0.6970	acc_s3=0.7086	blend_auc_s3=0.7613	blend_acc_s3=0.7099
+ens_lr20_k_s3	auc_s3=0.7612	auc_s1=0.7812	acc_s3_35=0.7225	acc_s3_40=0.7071	acc_s3_45=0.6981	acc_s3=0.7092	blend_auc_s3=0.7618	blend_acc_s3=0.7105
+ens_lr20_m_s1	auc_s3=0.7611	auc_s1=0.7824	acc_s3_35=0.7203	acc_s3_40=0.7078	acc_s3_45=0.6991	acc_s3=0.7090	blend_auc_s3=0.7614	blend_acc_s3=0.7103
+ens_lr20_m_s3	auc_s3=0.7609	auc_s1=0.7804	acc_s3_35=0.7193	acc_s3_40=0.7058	acc_s3_45=0.6995	acc_s3=0.7082	blend_auc_s3=0.7618	blend_acc_s3=0.7107
+ens_lr30_k_s1	auc_s3=0.7605	auc_s1=0.7823	acc_s3_35=0.7212	acc_s3_40=0.7081	acc_s3_45=0.6979	acc_s3=0.7091	blend_auc_s3=0.7609	blend_acc_s3=0.7097
+ens_lr30_k_s3	auc_s3=0.7602	auc_s1=0.7801	acc_s3_35=0.7221	acc_s3_40=0.7073	acc_s3_45=0.6979	acc_s3=0.7091	blend_auc_s3=0.7612	blend_acc_s3=0.7101
+ens_lr30_m_s1	auc_s3=0.7601	auc_s1=0.7820	acc_s3_35=0.7197	acc_s3_40=0.7079	acc_s3_45=0.6982	acc_s3=0.7086	blend_auc_s3=0.7608	blend_acc_s3=0.7098
+ens_lr30_m_s3	auc_s3=0.7599	auc_s1=0.7795	acc_s3_35=0.7192	acc_s3_40=0.7073	acc_s3_45=0.6982	acc_s3=0.7082	blend_auc_s3=0.7612	blend_acc_s3=0.7105
+mixl4	auc_s3=0.7605	auc_s1=0.7823	acc_s3_35=0.7212	acc_s3_40=0.7081	acc_s3_45=0.6979	acc_s3=0.7091	blend_auc_s3=0.7609	blend_acc_s3=0.7097
+audit_lr30_base	auc_s3=0.7562	auc_s1=0.7790	acc_s3_35=0.7146	acc_s3_40=0.7021	acc_s3_45=0.6953	acc_s3=0.7040	blend_auc_s3=0.7585	blend_acc_s3=0.7064
+mixtd	auc_s3=0.7604	auc_s1=0.7823	acc_s3_35=0.7213	acc_s3_40=0.7079	acc_s3_45=0.6973	acc_s3=0.7088	blend_auc_s3=0.7609	blend_acc_s3=0.7098
+audit_lr30_l4	auc_s3=0.7605	auc_s1=0.7823	acc_s3_35=0.7212	acc_s3_40=0.7081	acc_s3_45=0.6979	acc_s3=0.7091	blend_auc_s3=0.7609	blend_acc_s3=0.7097
+audit_lr30_ch	auc_s3=0.7833	auc_s1=0.8026	acc_s3_35=0.7332	acc_s3_40=0.7227	acc_s3_45=0.7146	acc_s3=0.7235	blend_auc_s3=0.7760	blend_acc_s3=0.7169
+audit_lr30_l4ch	auc_s3=0.7842	auc_s1=0.8031	acc_s3_35=0.7357	acc_s3_40=0.7246	acc_s3_45=0.7148	acc_s3=0.7251	blend_auc_s3=0.7763	blend_acc_s3=0.7174
+mixsv	auc_s3=0.7603	auc_s1=0.7823	acc_s3_35=0.7213	acc_s3_40=0.7071	acc_s3_45=0.6983	acc_s3=0.7089	blend_auc_s3=0.7608	blend_acc_s3=0.7096
+audit_lr30_l4chxp	auc_s3=0.7848	auc_s1=0.8034	acc_s3_35=0.7351	acc_s3_40=0.7245	acc_s3_45=0.7157	acc_s3=0.7251	blend_auc_s3=0.7767	blend_acc_s3=0.7171
+audit_lr30_sep	auc_s3=0.7822	auc_s1=0.8009	acc_s3_35=0.7328	acc_s3_40=0.7200	acc_s3_45=0.7131	acc_s3=0.7220	blend_auc_s3=0.7760	blend_acc_s3=0.7163
+mixss	auc_s3=0.7604	auc_s1=0.7823	acc_s3_35=0.7212	acc_s3_40=0.7079	acc_s3_45=0.6974	acc_s3=0.7088	blend_auc_s3=0.7609	blend_acc_s3=0.7096
+audit_lr30_sepl4	auc_s3=0.7817	auc_s1=0.8004	acc_s3_35=0.7326	acc_s3_40=0.7206	acc_s3_45=0.7122	acc_s3=0.7218	blend_auc_s3=0.7758	blend_acc_s3=0.7159
+mixfx	auc_s3=0.7605	auc_s1=0.7824	acc_s3_35=0.7211	acc_s3_40=0.7076	acc_s3_45=0.6976	acc_s3=0.7088	blend_auc_s3=0.7609	blend_acc_s3=0.7097
+ens_spll20_m_s1	auc_s3=0.7592	auc_s1=0.7825	acc_s3_35=0.7171	acc_s3_40=0.7060	acc_s3_45=0.7001	acc_s3=0.7077	blend_auc_s3=0.7602	blend_acc_s3=0.7089
+mixl4fx	auc_s3=0.7605	auc_s1=0.7823	acc_s3_35=0.7206	acc_s3_40=0.7082	acc_s3_45=0.6981	acc_s3=0.7090	blend_auc_s3=0.7610	blend_acc_s3=0.7099
+shift_song	auc_s3=0.7611	auc_s1=0.7830	acc_s3_35=0.7197	acc_s3_40=0.7073	acc_s3_45=0.6992	acc_s3=0.7088	blend_auc_s3=0.7612	blend_acc_s3=0.7096	auc_s3_tw=0.7531	late_s3=0.7396	late_s3_tw=0.7339
+shift_pp	auc_s3=0.7606	auc_s1=0.7825	acc_s3_35=0.7215	acc_s3_40=0.7088	acc_s3_45=0.6977	acc_s3=0.7093	blend_auc_s3=0.7610	blend_acc_s3=0.7095	auc_s3_tw=0.7528	late_s3=0.7387	late_s3_tw=0.7334
+ens_spll30_m_s1	auc_s3=0.7582	auc_s1=0.7816	acc_s3_35=0.7149	acc_s3_40=0.7050	acc_s3_45=0.6992	acc_s3=0.7063	blend_auc_s3=0.7597	blend_acc_s3=0.7071
+mixtr4	auc_s3=0.7600	auc_s1=0.7819	acc_s3_35=0.7196	acc_s3_40=0.7066	acc_s3_45=0.6973	acc_s3=0.7078	blend_auc_s3=0.7607	blend_acc_s3=0.7093
+mixl4tr4	auc_s3=0.7599	auc_s1=0.7817	acc_s3_35=0.7209	acc_s3_40=0.7081	acc_s3_45=0.6973	acc_s3=0.7088	blend_auc_s3=0.7607	blend_acc_s3=0.7094
+ens_lgbbaser60300_m_s1	auc_s3=0.7551	auc_s1=0.7792	acc_s3_35=0.7168	acc_s3_40=0.7066	acc_s3_45=0.6965	acc_s3=0.7066	blend_auc_s3=0.7578	blend_acc_s3=0.7079
+mixhr4	auc_s3=0.7616	auc_s1=0.7834	acc_s3_35=0.7218	acc_s3_40=0.7091	acc_s3_45=0.6983	acc_s3=0.7097	blend_auc_s3=0.7616	blend_acc_s3=0.7098
+audit_lgb60_chunk	auc_s3=0.7796	auc_s1=0.8008	acc_s3_35=0.7313	acc_s3_40=0.7233	acc_s3_45=0.7163	acc_s3=0.7237	blend_auc_s3=0.7726	blend_acc_s3=0.7160
+mixb24	auc_s3=0.7616	auc_s1=0.7834	acc_s3_35=0.7215	acc_s3_40=0.7089	acc_s3_45=0.6983	acc_s3=0.7095	blend_auc_s3=0.7616	blend_acc_s3=0.7096
+audit_blend_lr7_lgb3	auc_s3=0.7848	auc_s1=0.8043	acc_s3_35=0.7362	acc_s3_40=0.7250	acc_s3_45=0.7179	acc_s3=0.7264
+audit_lr30_chxp_either	auc_s3=0.7768	auc_s1=0.7983	acc_s3_35=0.7256	acc_s3_40=0.7158	acc_s3_45=0.7106	acc_s3=0.7173
+mixb12	auc_s3=0.7617	auc_s1=0.7835	acc_s3_35=0.7216	acc_s3_40=0.7086	acc_s3_45=0.6981	acc_s3=0.7094	blend_auc_s3=0.7616	blend_acc_s3=0.7096
+audit_hedge_cancel_either	auc_s3=0.7826	auc_s1=0.8032	acc_s3_35=0.7329	acc_s3_40=0.7223	acc_s3_45=0.7149	acc_s3=0.7233
+mixsidk4	auc_s3=0.7784	auc_s1=0.7967	acc_s3_35=0.7313	acc_s3_40=0.7197	acc_s3_45=0.7116	acc_s3=0.7208	blend_auc_s3=0.7729	blend_acc_s3=0.7149
+ens_cat_m_s1	auc_s3=0.7525	auc_s1=0.7757	acc_s3_35=0.7126	acc_s3_40=0.6986	acc_s3_45=0.6914	acc_s3=0.7008	blend_auc_s3=0.7579	blend_acc_s3=0.7067
+mixsidb8k4	auc_s3=0.7785	auc_s1=0.7968	acc_s3_35=0.7312	acc_s3_40=0.7198	acc_s3_45=0.7119	acc_s3=0.7210	blend_auc_s3=0.7730	blend_acc_s3=0.7148
+mixsidk5	auc_s3=0.7789	auc_s1=0.7975	acc_s3_35=0.7306	acc_s3_40=0.7181	acc_s3_45=0.7112	acc_s3=0.7200	blend_auc_s3=0.7732	blend_acc_s3=0.7151
+shift_moeB	auc_s3=0.7593	auc_s1=0.7812	acc_s3_35=0.7193	acc_s3_40=0.7040	acc_s3_45=0.6966	acc_s3=0.7066	blend_auc_s3=0.7603	blend_acc_s3=0.7085
+mixsidlq	auc_s3=0.7780	auc_s1=0.7963	acc_s3_35=0.7310	acc_s3_40=0.7197	acc_s3_45=0.7113	acc_s3=0.7206	blend_auc_s3=0.7728	blend_acc_s3=0.7146
+audit_either_lr30_l4chxp	auc_s3=0.7765	auc_s1=0.7980	acc_s3_35=0.7258	acc_s3_40=0.7150	acc_s3_45=0.7102	acc_s3=0.7170
+mixsid2k4	auc_s3=0.7800	auc_s1=0.7982	acc_s3_35=0.7322	acc_s3_40=0.7221	acc_s3_45=0.7133	acc_s3=0.7225	blend_auc_s3=0.7739	blend_acc_s3=0.7150
+audit_either_lgb60_chunk	auc_s3=0.7728	auc_s1=0.7960	acc_s3_35=0.7238	acc_s3_40=0.7132	acc_s3_45=0.7081	acc_s3=0.7151
+audit_either_blend	auc_s3=0.7763	auc_s1=0.7983	acc_s3_35=0.7263	acc_s3_40=0.7157	acc_s3_45=0.7096	acc_s3=0.7172
+audit_hedge_blend	auc_s3=0.7823	auc_s1=0.8032	acc_s3_35=0.7338	acc_s3_40=0.7218	acc_s3_45=0.7157	acc_s3=0.7237
+ens_lgbbaseall300_m_s1_e2	auc_s3=0.7556	auc_s1=0.7799	acc_s3_35=0.7153	acc_s3_40=0.7059	acc_s3_45=0.6991	acc_s3=0.7067	blend_auc_s3=0.7581	blend_acc_s3=0.7076
+mixsid3k4	auc_s3=0.7804	auc_s1=0.7987	acc_s3_35=0.7326	acc_s3_40=0.7221	acc_s3_45=0.7133	acc_s3=0.7226	blend_auc_s3=0.7741	blend_acc_s3=0.7149
+mixsid3k4_C0.03	auc_s3=0.7804	auc_s1=0.7987	acc_s3_35=0.7315	acc_s3_40=0.7231	acc_s3_45=0.7136	acc_s3=0.7227	blend_auc_s3=0.7742	blend_acc_s3=0.7153
+mixsid3xa	auc_s3=0.7806	auc_s1=0.7996	acc_s3_35=0.7319	acc_s3_40=0.7196	acc_s3_45=0.7136	acc_s3=0.7217	blend_auc_s3=0.7739	blend_acc_s3=0.7146
+ens_blend	auc_s3=0.7616	auc_s1=0.7845	acc_s3_35=0.7200	acc_s3_40=0.7094	acc_s3_45=0.7003	acc_s3=0.7099	blend_auc_s3=0.7608	blend_acc_s3=0.7096
+mixsid3_lgb300	auc_s3=0.7750	auc_s1=0.7966	acc_s3_35=0.7271	acc_s3_40=0.7170	acc_s3_45=0.7107	acc_s3=0.7182
+mixsid3_lgb500	auc_s3=0.7735	auc_s1=0.7952	acc_s3_35=0.7247	acc_s3_40=0.7144	acc_s3_45=0.7096	acc_s3=0.7163
+r5_s3m_blend_b11_lgbym11	auc_s3=0.7845	auc_s1=0.8039	acc_s3_35=0.7355	acc_s3_40=0.7250	acc_s3_45=0.7182	acc_s3=0.7262	s3_11_ev_auc=0.7775	s3_11_ev_bacc38=0.7088	s3_11_ev_bacc_best=0.7089	s3_11_ev_q_best=0.3700	s3_11_ho_auc=0.7765	s3_11_ho_bacc38=0.7109	s3_11_ho_bacc_best=0.7110	s3_11_ho_q_best=0.3700	boot_ev_bacc38_diff=-0.0004	boot_ev_bacc38_lo=-0.0020	boot_ev_bacc38_hi=0.0017	boot_ev_auc_diff=-0.0004
+r5_s3m_blend_b11_lgbym11_ns	auc_s3=0.7846	auc_s1=0.8039	acc_s3_35=0.7354	acc_s3_40=0.7252	acc_s3_45=0.7190	acc_s3=0.7265	s3_11_ev_auc=0.7776	s3_11_ev_bacc38=0.7096	s3_11_ev_bacc_best=0.7096	s3_11_ev_q_best=0.3800	s3_11_ho_auc=0.7767	s3_11_ho_bacc38=0.7112	s3_11_ho_bacc_best=0.7112	s3_11_ho_q_best=0.3800	boot_ev_bacc38_diff=0.0005	boot_ev_bacc38_lo=-0.0015	boot_ev_bacc38_hi=0.0020	boot_ev_auc_diff=-0.0004
+r5_s3m_lr_b11	auc_s3=0.7846	auc_s1=0.8032	acc_s3_35=0.7355	acc_s3_40=0.7247	acc_s3_45=0.7158	acc_s3=0.7253	s3_11_ev_auc=0.7775	s3_11_ev_bacc38=0.7072	s3_11_ev_bacc_best=0.7085	s3_11_ev_q_best=0.3600	s3_11_ho_auc=0.7775	s3_11_ho_bacc38=0.7104	s3_11_ho_bacc_best=0.7114	s3_11_ho_q_best=0.4000	boot_ev_bacc38_diff=-0.0020	boot_ev_bacc38_lo=-0.0057	boot_ev_bacc38_hi=0.0019	boot_ev_auc_diff=-0.0004
+r5_s3m_lgb_ym11	auc_s3=0.7789	auc_s1=0.8002	acc_s3_35=0.7307	acc_s3_40=0.7218	acc_s3_45=0.7175	acc_s3=0.7234	s3_11_ev_auc=0.7723	s3_11_ev_bacc38=0.7087	s3_11_ev_bacc_best=0.7087	s3_11_ev_q_best=0.3800	s3_11_ho_auc=0.7683	s3_11_ho_bacc38=0.7063	s3_11_ho_bacc_best=0.7079	s3_11_ho_q_best=0.3900	boot_ev_bacc38_diff=-0.0005	boot_ev_bacc38_lo=-0.0063	boot_ev_bacc38_hi=0.0051	boot_ev_auc_diff=-0.0056
+r5_skeptic_fileA	auc_s3=0.7567	auc_s1=0.7747	acc_s3_35=0.7128	acc_s3_40=0.7039	acc_s3_45=0.6979	acc_s3=0.7049

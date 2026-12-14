@@ -1,0 +1,28 @@
+per-day log-trend of component shares (block x paid; C D A I):
+  block 0 paid 0: -1.46% -2.01% -0.30% +1.27%
+  block 0 paid 1: -0.55% -0.99% +0.02% +0.94%
+  block 1 paid 0: -1.31% -2.17% -0.32% +1.67%
+  block 1 paid 1: -1.68% -0.86% +0.39% +1.39%
+  block 2 paid 0: -0.74% -1.56% -0.29% +1.36%
+  block 2 paid 1: +0.16% -0.96% +0.14% +0.40%
+  block 3 paid 0: +3.74% +0.74% -0.96% +1.95%
+  block 3 paid 1: -1.40% -1.10% -0.15% +1.14%
+lead 11-09 W11 drift +0d                     sC 1.13 sD 0.144 sA 0.164 sI 0.000 | chi2   59.5 dev   61.3 cells 40 | piC 0.260 | dDev D=C   22.7 D=A   0.0 I=A   42.6 I=C   89.6 C=A   64.0 S3(I=0,D=A)   0.0
+lead 11-09 W11 drift +11d                    sC 1.30 sD 0.006 sA 0.176 sI 0.000 | chi2   62.1 dev   62.9 cells 40 | piC 0.275 | dDev D=C   27.3 D=A   1.8 I=A   46.4 I=C   88.0 C=A   67.8 S3(I=0,D=A)   2.1
+lead 11-09 W11 drift +16d                    sC 1.33 sD 0.000 sA 0.176 sI 0.011 | chi2   65.2 dev   65.5 cells 40 | piC 0.272 | dDev D=C   27.6 D=A   2.1 I=A   46.6 I=C   85.8 C=A   67.9 S3(I=0,D=A)   4.6
+rec_act 11-09 W11 drift +0d                  sC 1.03 sD 0.222 sA 0.162 sI 0.000 | chi2  140.6 dev  143.2 cells 135 | piC 0.241 | dDev D=C   18.1 D=A   0.4 I=A   58.7 I=C   93.5 C=A   62.2 S3(I=0,D=A)   0.4
+rec_act 11-09 W11 drift +11d                 sC 1.16 sD 0.118 sA 0.174 sI 0.000 | chi2  145.9 dev  145.7 cells 135 | piC 0.249 | dDev D=C   22.6 D=A   0.3 I=A   62.9 I=C   89.7 C=A   64.5 S3(I=0,D=A)   0.3
+rec_act 11-09 W11 drift +16d                 sC 1.20 sD 0.099 sA 0.174 sI 0.011 | chi2  149.7 dev  148.9 cells 135 | piC 0.250 | dDev D=C   22.8 D=A   0.4 I=A   63.1 I=C   86.5 C=A   64.4 S3(I=0,D=A)   1.9
+beh 11-09 W11 drift +0d                      sC 1.10 sD 0.136 sA 0.164 sI 0.000 | chi2  129.3 dev  131.4 cells 119 | piC 0.259 | dDev D=C   24.5 D=A   0.1 I=A   43.8 I=C   93.8 C=A   68.8 S3(I=0,D=A)   0.1
+beh 11-09 W11 drift +11d                     sC 1.26 sD 0.003 sA 0.177 sI 0.000 | chi2  133.0 dev  132.9 cells 119 | piC 0.273 | dDev D=C   28.6 D=A   1.8 I=A   47.4 I=C   92.3 C=A   72.8 S3(I=0,D=A)   2.5
+beh 11-09 W11 drift +16d                     sC 1.30 sD 0.000 sA 0.176 sI 0.013 | chi2  136.4 dev  135.3 cells 119 | piC 0.270 | dDev D=C   28.9 D=A   2.1 I=A   47.8 I=C   90.3 C=A   72.9 S3(I=0,D=A)   5.3
+
+profile: number of cancellers in the test (C rate fixed), lead cells / rec_act cells
+  lead: free fit nC 744 (pi 0.256), dispersion 1.61 | dDev at nC = 450:   22.8, 550:    9.7, 650:    2.2, 700:    0.5, 728:    0.1, 760:    0.1, 800:    0.8, 900:    5.8, 1000:   15.2, 1161:   38.6
+  rec_act: free fit nC 734 (pi 0.253), dispersion 1.06 | dDev at nC = 450:   22.9, 550:    9.4, 650:    1.9, 700:    0.3, 728:    0.0, 760:    0.2, 800:    1.1, 900:    7.0, 1000:   17.6, 1161:   44.0
+
+paid vs free (11-09 W11 emulation, block x paid cells): expected test counts
+  label cancel all positives in test: paid=0: observed 1102 expected 1057 (N 7548) | chi2 total 29.8 pi 0.241 sDA 0.165 sI 0.000
+  label cancel all positives in test: paid=1: observed 1801 expected 1837 (N 10224) | chi2 total 29.8 pi 0.241 sDA 0.165 sI 0.000
+  label either all positives in test: paid=0: observed 1102 expected 936 (N 7548) | chi2 total 130.3 pi 0.535 sDA 0.092 sI 0.079
+  label either all positives in test: paid=1: observed 1801 expected 2146 (N 10224) | chi2 total 130.3 pi 0.535 sDA 0.092 sI 0.079

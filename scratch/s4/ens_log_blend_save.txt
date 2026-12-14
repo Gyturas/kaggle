@@ -1,0 +1,97 @@
+family r2: r2_lr 0.2, r2_spline 0.3, r2_lgb 0.2, r2_lgb31 0.15, r2_cat 0.15
+family lrl_s1: ens_lr20_k_s1 1, ens_lr30_k_s1 1, ens_lr20_m_s1 1, ens_lr30_m_s1 1
+family lrl_s3: ens_lr20_k_s3 1, ens_lr30_k_s3 1, ens_lr20_m_s3 1, ens_lr30_m_s3 1
+family spl: ens_spll20_m_s1 1, ens_spll30_m_s1 1
+family gbm: ens_lgbbaser60300_m_s1 1, ens_cat_m_s1 1, ens_lgbbaseall300_m_s1_e2 1
+family r3lin: models_lr20_ym14 1, models_spline20_C0.01 1, models_lrint20 1, models_lrint12 1
+family r3best: latent_lr30_l4x 0.5, base_r2blend 0.5
+family lrl: ens_lr20_k_s1 1, ens_lr30_k_s1 1, ens_lr20_m_s1 1, ens_lr30_m_s1 1, ens_lr20_k_s3 1, ens_lr30_k_s3 1, ens_lr20_m_s3 1, ens_lr30_m_s3 1
+
+== single parts
+ens_lr20_k_s1                            AUC S3 0.7611 S1 0.7825 | acc S3 (pi=q=.35/.40/.45) 0.7219 0.7068 0.6970 mean 0.7086
+ens_lr30_k_s1                            AUC S3 0.7605 S1 0.7823 | acc S3 (pi=q=.35/.40/.45) 0.7212 0.7081 0.6979 mean 0.7091
+ens_lr20_m_s1                            AUC S3 0.7611 S1 0.7824 | acc S3 (pi=q=.35/.40/.45) 0.7203 0.7078 0.6991 mean 0.7090
+ens_lr30_m_s1                            AUC S3 0.7601 S1 0.7820 | acc S3 (pi=q=.35/.40/.45) 0.7197 0.7079 0.6982 mean 0.7086
+ens_lr20_k_s3                            AUC S3 0.7612 S1 0.7812 | acc S3 (pi=q=.35/.40/.45) 0.7225 0.7071 0.6981 mean 0.7092
+ens_lr30_k_s3                            AUC S3 0.7602 S1 0.7801 | acc S3 (pi=q=.35/.40/.45) 0.7221 0.7073 0.6979 mean 0.7091
+ens_lr20_m_s3                            AUC S3 0.7609 S1 0.7804 | acc S3 (pi=q=.35/.40/.45) 0.7193 0.7058 0.6995 mean 0.7082
+ens_lr30_m_s3                            AUC S3 0.7599 S1 0.7795 | acc S3 (pi=q=.35/.40/.45) 0.7192 0.7073 0.6982 mean 0.7082
+ens_spll20_m_s1                          AUC S3 0.7592 S1 0.7825 | acc S3 (pi=q=.35/.40/.45) 0.7171 0.7060 0.7001 mean 0.7077
+ens_spll30_m_s1                          AUC S3 0.7582 S1 0.7816 | acc S3 (pi=q=.35/.40/.45) 0.7149 0.7050 0.6992 mean 0.7063
+ens_lgbbaser60300_m_s1                   AUC S3 0.7551 S1 0.7792 | acc S3 (pi=q=.35/.40/.45) 0.7168 0.7066 0.6965 mean 0.7066
+ens_cat_m_s1                             AUC S3 0.7525 S1 0.7757 | acc S3 (pi=q=.35/.40/.45) 0.7126 0.6986 0.6914 mean 0.7008
+ens_lgbbaseall300_m_s1_e2                AUC S3 0.7556 S1 0.7799 | acc S3 (pi=q=.35/.40/.45) 0.7153 0.7059 0.6991 mean 0.7067
+
+== blends   (E acc: expected accuracy under the design posterior at q = .40 / best q)
+base                                     AUC S3 0.7585 S1 0.7822 | acc S3 (pi=q=.35/.40/.45) 0.7145 0.7044 0.7008 mean 0.7066
+                                         E acc q=.40 0.7134 | best 0.7139 at q=0.42 | E mixed-metric q=.40 0.7044
+r3best                                   AUC S3 0.7609 S1 0.7838 | acc S3 (pi=q=.35/.40/.45) 0.7201 0.7086 0.7004 mean 0.7097
+                                         E acc q=.40 0.7167 | best 0.7167 at q=0.40 | E mixed-metric q=.40 0.7076
+lrl_s1                                   AUC S3 0.7610 S1 0.7827 | acc S3 (pi=q=.35/.40/.45) 0.7214 0.7076 0.6973 mean 0.7088
+                                         E acc q=.40 0.7164 | best 0.7178 at q=0.38 | E mixed-metric q=.40 0.7072
+lrl_s3                                   AUC S3 0.7608 S1 0.7805 | acc S3 (pi=q=.35/.40/.45) 0.7212 0.7070 0.6982 mean 0.7088
+                                         E acc q=.40 0.7153 | best 0.7173 at q=0.37 | E mixed-metric q=.40 0.7062
+lrl                                      AUC S3 0.7611 S1 0.7818 | acc S3 (pi=q=.35/.40/.45) 0.7219 0.7080 0.6979 mean 0.7093
+                                         E acc q=.40 0.7163 | best 0.7180 at q=0.37 | E mixed-metric q=.40 0.7071
+lrl_s1+r2                                AUC S3 0.7612 S1 0.7839 | acc S3 (pi=q=.35/.40/.45) 0.7199 0.7089 0.7009 mean 0.7099
+                                         E acc q=.40 0.7170 | best 0.7171 at q=0.39 | E mixed-metric q=.40 0.7078
+lrl+r2                                   AUC S3 0.7614 S1 0.7837 | acc S3 (pi=q=.35/.40/.45) 0.7204 0.7089 0.7009 mean 0.7101
+                                         E acc q=.40 0.7173 | best 0.7176 at q=0.39 | E mixed-metric q=.40 0.7081
+lrl_s1+gbm                               AUC S3 0.7609 S1 0.7838 | acc S3 (pi=q=.35/.40/.45) 0.7203 0.7099 0.6994 mean 0.7099
+                                         E acc q=.40 0.7178 | best 0.7182 at q=0.39 | E mixed-metric q=.40 0.7086
+lrl_s1+spl+gbm                           AUC S3 0.7613 S1 0.7845 | acc S3 (pi=q=.35/.40/.45) 0.7197 0.7080 0.7008 mean 0.7095
+                                         E acc q=.40 0.7169 | best 0.7171 at q=0.36 | E mixed-metric q=.40 0.7078
+lrl_s1+spl+gbm+r2                        AUC S3 0.7611 S1 0.7844 | acc S3 (pi=q=.35/.40/.45) 0.7197 0.7085 0.7011 mean 0.7097
+                                         E acc q=.40 0.7169 | best 0.7170 at q=0.39 | E mixed-metric q=.40 0.7078
+lin_heavy                                AUC S3 0.7616 S1 0.7845 | acc S3 (pi=q=.35/.40/.45) 0.7200 0.7094 0.7003 mean 0.7099
+                                         E acc q=.40 0.7176 | best 0.7176 at q=0.40 | E mixed-metric q=.40 0.7085
+r2_struct_new                            AUC S3 0.7605 S1 0.7840 | acc S3 (pi=q=.35/.40/.45) 0.7204 0.7084 0.7004 mean 0.7097
+                                         E acc q=.40 0.7169 | best 0.7173 at q=0.38 | E mixed-metric q=.40 0.7077
+lrl_s1+r2+r3lin                          AUC S3 0.7608 S1 0.7836 | acc S3 (pi=q=.35/.40/.45) 0.7187 0.7082 0.7018 mean 0.7096
+                                         E acc q=.40 0.7164 | best 0.7164 at q=0.41 | E mixed-metric q=.40 0.7074
+
+== per-cut AUC differences vs base, test labels changed vs base at q = .40
+r3best           S3 wins 7/7 [0.0023 0.0022 0.003  0.0029 0.0023 0.0022 0.0018] | S1 wins 7/7 | test top-40% changed 41 of 1161 | test Spearman 0.9942
+lrl_s1           S3 wins 7/7 [0.0032 0.0026 0.0038 0.0034 0.0021 0.0015 0.0007] | S1 wins 5/7 | test top-40% changed 79 of 1161 | test Spearman 0.9761
+lrl_s3           S3 wins 7/7 [0.0032 0.0027 0.0039 0.0031 0.0016 0.001  0.0003] | S1 wins 1/7 | test top-40% changed 87 of 1161 | test Spearman 0.9674
+lrl              S3 wins 7/7 [0.0034 0.0029 0.0041 0.0035 0.002  0.0015 0.0007] | S1 wins 4/7 | test top-40% changed 81 of 1161 | test Spearman 0.9725
+lrl_s1+r2        S3 wins 7/7 [0.0029 0.0027 0.0034 0.0031 0.0025 0.0022 0.0018] | S1 wins 7/7 | test top-40% changed 40 of 1161 | test Spearman 0.9939
+lrl+r2           S3 wins 7/7 [0.0032 0.003  0.0037 0.0034 0.0027 0.0024 0.002 ] | S1 wins 7/7 | test top-40% changed 41 of 1161 | test Spearman 0.9930
+lrl_s1+gbm       S3 wins 7/7 [0.0033 0.0033 0.0038 0.0028 0.0014 0.0013 0.0005] | S1 wins 6/7 | test top-40% changed 50 of 1161 | test Spearman 0.9899
+lrl_s1+spl+gbm   S3 wins 7/7 [0.0039 0.0038 0.0038 0.0032 0.002  0.0017 0.0009] | S1 wins 7/7 | test top-40% changed 50 of 1161 | test Spearman 0.9908
+lrl_s1+spl+gbm+r2 S3 wins 7/7 [0.0034 0.0033 0.0033 0.0029 0.002  0.0017 0.0011] | S1 wins 7/7 | test top-40% changed 38 of 1161 | test Spearman 0.9948
+lin_heavy        S3 wins 7/7 [0.0041 0.0039 0.0043 0.0037 0.0025 0.0021 0.0013] | S1 wins 7/7 | test top-40% changed 54 of 1161 | test Spearman 0.9889
+r2_struct_new    S3 wins 7/7 [0.0032 0.0033 0.0031 0.0023 0.001  0.0009 0.0001] | S1 wins 6/7 | test top-40% changed 48 of 1161 | test Spearman 0.9922
+lrl_s1+r2+r3lin  S3 wins 7/7 [0.0027 0.0023 0.003  0.0028 0.002  0.0016 0.0013] | S1 wins 7/7 | test top-40% changed 39 of 1161 | test Spearman 0.9931
+
+check: base unweighted AUC S3 0.7585 S1 0.7822 acc S3 0.7066
+
+== user-cluster bootstrap vs base (5 reps): full-sample diff [2.5%, 97.5%] P(<=0)   (77s)
+r3best           AUC S3 +0.0024 [+0.0016, +0.0031] P 0.00 | AUC S1 +0.0016 [+0.0007, +0.0022] P 0.00 | acc S3 +0.0031 [+0.0033, +0.0059] P 0.00
+lrl_s1           AUC S3 +0.0025 [+0.0008, +0.0041] P 0.00 | AUC S1 +0.0005 [-0.0014, +0.0019] P 0.40 | acc S3 +0.0022 [+0.0025, +0.0067] P 0.00
+lrl_s3           AUC S3 +0.0023 [+0.0002, +0.0039] P 0.00 | AUC S1 -0.0016 [-0.0039, -0.0001] P 1.00 | acc S3 +0.0022 [+0.0027, +0.0068] P 0.00
+lrl              AUC S3 +0.0026 [+0.0007, +0.0042] P 0.00 | AUC S1 -0.0004 [-0.0024, +0.0011] P 0.60 | acc S3 +0.0027 [+0.0032, +0.0070] P 0.00
+lrl_s1+r2        AUC S3 +0.0027 [+0.0017, +0.0035] P 0.00 | AUC S1 +0.0018 [+0.0008, +0.0024] P 0.00 | acc S3 +0.0033 [+0.0034, +0.0065] P 0.00
+lrl+r2           AUC S3 +0.0029 [+0.0019, +0.0037] P 0.00 | AUC S1 +0.0016 [+0.0005, +0.0022] P 0.00 | acc S3 +0.0035 [+0.0041, +0.0070] P 0.00
+lrl_s1+gbm       AUC S3 +0.0023 [+0.0011, +0.0033] P 0.00 | AUC S1 +0.0016 [+0.0005, +0.0025] P 0.00 | acc S3 +0.0033 [+0.0038, +0.0056] P 0.00
+lrl_s1+spl+gbm   AUC S3 +0.0028 [+0.0018, +0.0039] P 0.00 | AUC S1 +0.0023 [+0.0013, +0.0033] P 0.00 | acc S3 +0.0029 [+0.0037, +0.0055] P 0.00
+lrl_s1+spl+gbm+r2 AUC S3 +0.0025 [+0.0018, +0.0034] P 0.00 | AUC S1 +0.0022 [+0.0014, +0.0029] P 0.00 | acc S3 +0.0032 [+0.0036, +0.0058] P 0.00
+lin_heavy        AUC S3 +0.0031 [+0.0020, +0.0043] P 0.00 | AUC S1 +0.0023 [+0.0012, +0.0033] P 0.00 | acc S3 +0.0033 [+0.0032, +0.0058] P 0.00
+r2_struct_new    AUC S3 +0.0020 [+0.0010, +0.0030] P 0.00 | AUC S1 +0.0018 [+0.0009, +0.0027] P 0.00 | acc S3 +0.0031 [+0.0035, +0.0054] P 0.00
+lrl_s1+r2+r3lin  AUC S3 +0.0022 [+0.0011, +0.0028] P 0.00 | AUC S1 +0.0014 [+0.0003, +0.0020] P 0.00 | acc S3 +0.0030 [+0.0029, +0.0051] P 0.00
+
+== user-cluster bootstrap vs r3best (5 reps): full-sample diff [2.5%, 97.5%] P(<=0)   (77s)
+lrl_s1           AUC S3 +0.0001 [-0.0008, +0.0010] P 0.60 | AUC S1 -0.0011 [-0.0021, -0.0003] P 1.00 | acc S3 -0.0009 [-0.0007, +0.0008] P 0.80
+lrl_s3           AUC S3 -0.0001 [-0.0014, +0.0008] P 0.80 | AUC S1 -0.0032 [-0.0047, -0.0024] P 1.00 | acc S3 -0.0009 [-0.0010, +0.0009] P 0.60
+lrl              AUC S3 +0.0002 [-0.0009, +0.0011] P 0.60 | AUC S1 -0.0019 [-0.0032, -0.0011] P 1.00 | acc S3 -0.0005 [-0.0007, +0.0011] P 0.80
+lrl_s1+r2        AUC S3 +0.0003 [+0.0002, +0.0004] P 0.00 | AUC S1 +0.0002 [+0.0001, +0.0003] P 0.00 | acc S3 +0.0002 [-0.0001, +0.0006] P 0.20
+lrl+r2           AUC S3 +0.0005 [+0.0003, +0.0007] P 0.00 | AUC S1 -0.0000 [-0.0003, +0.0001] P 0.40 | acc S3 +0.0003 [+0.0002, +0.0011] P 0.00
+lrl_s1+gbm       AUC S3 -0.0000 [-0.0005, +0.0006] P 0.60 | AUC S1 +0.0000 [-0.0004, +0.0006] P 0.60 | acc S3 +0.0002 [-0.0005, +0.0013] P 0.40
+lrl_s1+spl+gbm   AUC S3 +0.0004 [-0.0004, +0.0016] P 0.40 | AUC S1 +0.0007 [-0.0000, +0.0019] P 0.20 | acc S3 -0.0002 [-0.0004, +0.0006] P 0.40
+lrl_s1+spl+gbm+r2 AUC S3 +0.0002 [-0.0005, +0.0012] P 0.40 | AUC S1 +0.0006 [+0.0000, +0.0017] P 0.20 | acc S3 +0.0000 [-0.0003, +0.0007] P 0.40
+lin_heavy        AUC S3 +0.0007 [+0.0002, +0.0015] P 0.00 | AUC S1 +0.0007 [+0.0002, +0.0014] P 0.00 | acc S3 +0.0002 [-0.0008, +0.0010] P 0.40
+r2_struct_new    AUC S3 -0.0004 [-0.0014, +0.0011] P 0.80 | AUC S1 +0.0003 [-0.0007, +0.0018] P 0.40 | acc S3 -0.0000 [-0.0008, +0.0010] P 0.60
+lrl_s1+r2+r3lin  AUC S3 -0.0001 [-0.0006, +0.0001] P 0.60 | AUC S1 -0.0002 [-0.0006, +0.0001] P 0.60 | acc S3 -0.0002 [-0.0008, +0.0002] P 0.60
+ens_blend = lin_heavy                    AUC S3 0.7616 S1 0.7845 | acc S3 (pi=q=.35/.40/.45) 0.7200 0.7094 0.7003 mean 0.7099
+  0.5 rk(ens_blend) + 0.5 round-2 blend  AUC S3 0.7608 S1 0.7841 | acc S3 (pi=q=.35/.40/.45) 0.7188 0.7085 0.7016 mean 0.7096
+saved ens_blend = lin_heavy | part weights: {'ens_lr20_k_s1': 0.125, 'ens_lr30_k_s1': 0.125, 'ens_lr20_m_s1': 0.125, 'ens_lr30_m_s1': 0.125, 'ens_spll20_m_s1': 0.125, 'ens_spll30_m_s1': 0.125, 'ens_lgbbaser60300_m_s1': 0.0833, 'ens_cat_m_s1': 0.0833, 'ens_lgbbaseall300_m_s1_e2': 0.0833}

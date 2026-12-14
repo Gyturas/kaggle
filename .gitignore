@@ -1,0 +1,11 @@
+# Data and large intermediate files are not in the repo
+*.parquet
+*.npy
+*.npz
+*.pkl
+example_submission.csv
+.venv/
+repro_run/
+__pycache__/
+catboost_info/
+.DS_Store

@@ -1,0 +1,21 @@
+combo prior (happy, angry, adheavy):
+   [0 0 0] share 0.670 churn 0.185
+   [0 0 1] share 0.099 churn 0.571
+   [0 1 0] share 0.113 churn 0.293
+   [0 1 1] share 0.000 churn 0.732
+   [1 0 0] share 0.117 churn 0.081
+   [1 0 1] share 0.000 churn 0.302
+   [1 1 0] share 0.000 churn 0.230
+   [1 1 1] share 0.000 churn 0.715
+  happy: up_px1.81 up_fx1.77 downgrade_px0.49 upgrade_fx2.36 sub_up_fx3.14 sub_down_px0.46
+  angry: down_px2.97 down_fx2.95 downgrade_px1.66 upgrade_fx0.68 sub_up_fx0.52 sub_down_px4.02
+  adheavy: up_px0.80 down_fx1.99 ad_px10.13 ad_fx1.97 downgrade_px1.60 sub_down_px4.93
+loglik factorial -3160568.9 | l4 -3160568.9
+lr30 + factorial traits (fx)             AUC S3 0.7605 S1 0.7824 | acc S3 (pi=q=.35/.40/.45) 0.7211 0.7076 0.6976 mean 0.7088
+   + 0.5 base blend                      AUC S3 0.7609 S1 0.7838 | acc S3 (pi=q=.35/.40/.45) 0.7201 0.7085 0.7005 mean 0.7097
+   45s
+   bootstrap vs l4x: AUC S3 +0.0000 (boot mean +0.0000, 95% CI [-0.0002, +0.0003], P>0 0.65) | AUC S1 +0.0001 (boot mean +0.0001, 95% CI [-0.0002, +0.0003], P>0 0.69) | acc S3 -0.0003 (boot mean -0.0001, 95% CI [-0.0007, +0.0006], P>0 0.38)
+lr30 + l4x + fx                          AUC S3 0.7605 S1 0.7823 | acc S3 (pi=q=.35/.40/.45) 0.7206 0.7082 0.6981 mean 0.7090
+   + 0.5 base blend                      AUC S3 0.7610 S1 0.7838 | acc S3 (pi=q=.35/.40/.45) 0.7202 0.7090 0.7006 mean 0.7099
+   88s
+   bootstrap vs l4x: AUC S3 +0.0000 (boot mean +0.0000, 95% CI [-0.0002, +0.0003], P>0 0.55) | AUC S1 -0.0000 (boot mean -0.0000, 95% CI [-0.0003, +0.0003], P>0 0.46) | acc S3 -0.0001 (boot mean +0.0001, 95% CI [-0.0005, +0.0009], P>0 0.65)

@@ -1,0 +1,8 @@
+audit_blend_lr7_lgb3     S3-14 bacc@.38 pi .26: lead 0.71319 mine 0.71319 | AUC s3kit 0.78481 mine 0.78481
+audit_blend_lr7_lgb3               S3-11 eval: AUC 0.7779 bacc@.38 0.7092 best 0.7098 (q 0.37) | S3-14: AUC 0.7848 bacc@.38 0.7132 | 0s
+audit_lr30_l4chxp        S3-14 bacc@.38 pi .26: lead 0.71250 mine 0.71250 | AUC s3kit 0.78480 mine 0.78480
+audit_lr30_l4chxp                  S3-11 eval: AUC 0.7777 bacc@.38 0.7065 best 0.7083 (q 0.36) | S3-14: AUC 0.7848 bacc@.38 0.7125 | 0s
+audit_lgb60_chunk        S3-14 bacc@.38 pi .26: lead 0.71308 mine 0.71308 | AUC s3kit 0.77957 mine 0.77957
+audit_lgb60_chunk                  S3-11 eval: AUC 0.7733 bacc@.38 0.7075 best 0.7075 (q 0.38) | S3-14: AUC 0.7796 bacc@.38 0.7131 | 1s
+base_r2blend             S3-14 bacc@.38 pi .26: lead 0.69793 mine 0.69793 | AUC s3kit 0.75852 mine 0.75852
+base_r2blend                       S3-11 eval: AUC 0.7526 bacc@.38 0.6892 best 0.6908 (q 0.42) | S3-14: AUC 0.7585 bacc@.38 0.6979 | 1s

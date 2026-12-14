@@ -1,0 +1,17 @@
+fold 0 done
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+LR20 alone (same folds)                  AUC S3 0.7567 S1 0.7790 | acc S3 (pi=q=.35/.40/.45) 0.7143 0.7029 0.6974 mean 0.7049
+   + 0.5 base blend                      AUC S3 0.7588 S1 0.7819 | acc S3 (pi=q=.35/.40/.45) 0.7153 0.7058 0.7005 mean 0.7072
+                                         wins vs ref on 0/7 cuts | 250s
+hybrid LR20 + lgb60 100 rounds           AUC S3 0.7571 S1 0.7804 | acc S3 (pi=q=.35/.40/.45) 0.7135 0.7020 0.6973 mean 0.7042
+   + 0.5 base blend                      AUC S3 0.7587 S1 0.7822 | acc S3 (pi=q=.35/.40/.45) 0.7160 0.7050 0.7000 mean 0.7070
+                                         wins vs ref on 5/7 cuts | 253s
+hybrid LR20 + lgb60 200 rounds           AUC S3 0.7565 S1 0.7801 | acc S3 (pi=q=.35/.40/.45) 0.7149 0.7028 0.6969 mean 0.7049
+   + 0.5 base blend                      AUC S3 0.7583 S1 0.7819 | acc S3 (pi=q=.35/.40/.45) 0.7160 0.7046 0.7000 mean 0.7069
+                                         wins vs ref on 3/7 cuts | 254s
+hybrid LR20 + lgb60 300 rounds           AUC S3 0.7561 S1 0.7797 | acc S3 (pi=q=.35/.40/.45) 0.7135 0.7031 0.6979 mean 0.7048
+   + 0.5 base blend                      AUC S3 0.7580 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7157 0.7044 0.7007 mean 0.7069
+                                         wins vs ref on 2/7 cuts | 256s

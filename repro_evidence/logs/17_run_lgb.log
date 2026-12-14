@@ -1,0 +1,15 @@
+$ python r4_audit_lgb.py 60
+fold 0 done
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+lgb top60+chunk ym14 300 rounds          AUC S3 0.7796 S1 0.8008 | acc S3 (pi=q=.35/.40/.45) 0.7313 0.7233 0.7163 mean 0.7237
+   + 0.5 base blend                      AUC S3 0.7726 S1 0.7958 | acc S3 (pi=q=.35/.40/.45) 0.7261 0.7132 0.7087 mean 0.7160
+                                         wins vs ref on 7/7 cuts | 168s
+lgb top60+chunk ym14 450 rounds          AUC S3 0.7787 S1 0.8000 | acc S3 (pi=q=.35/.40/.45) 0.7298 0.7227 0.7157 mean 0.7228
+   + 0.5 base blend                      AUC S3 0.7725 S1 0.7956 | acc S3 (pi=q=.35/.40/.45) 0.7260 0.7129 0.7093 mean 0.7161
+                                         wins vs ref on 7/7 cuts | 169s
+lgb top60+chunk ym14 600 rounds          AUC S3 0.7776 S1 0.7990 | acc S3 (pi=q=.35/.40/.45) 0.7306 0.7225 0.7150 mean 0.7227
+   + 0.5 base blend                      AUC S3 0.7722 S1 0.7953 | acc S3 (pi=q=.35/.40/.45) 0.7252 0.7138 0.7096 mean 0.7162
+                                         wins vs ref on 7/7 cuts | 170s

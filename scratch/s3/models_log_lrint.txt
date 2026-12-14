@@ -1,0 +1,9 @@
+LR20 + pairs of top 8 C0.01              AUC S3 0.7554 S1 0.7787 | acc S3 (pi=q=.35/.40/.45) 0.7159 0.7034 0.6964 mean 0.7052
+   + 0.5 base blend                      AUC S3 0.7581 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7154 0.7059 0.7001 mean 0.7071
+                                         wins vs ref on 0/7 cuts | 51s
+LR20 + pairs of top 12 C0.003            AUC S3 0.7557 S1 0.7786 | acc S3 (pi=q=.35/.40/.45) 0.7159 0.7055 0.6983 mean 0.7065
+   + 0.5 base blend                      AUC S3 0.7584 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7162 0.7063 0.7005 mean 0.7077
+                                         wins vs ref on 0/7 cuts | 144s
+LR20 + pairs of top 20 C0.003            AUC S3 0.7567 S1 0.7786 | acc S3 (pi=q=.35/.40/.45) 0.7138 0.7037 0.6991 mean 0.7056
+   + 0.5 base blend                      AUC S3 0.7592 S1 0.7821 | acc S3 (pi=q=.35/.40/.45) 0.7152 0.7055 0.7010 mean 0.7072
+                                         wins vs ref on 1/7 cuts | 432s

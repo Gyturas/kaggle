@@ -1,0 +1,279 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[compact]{titlesec}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+
+\title{\vspace{-1.2cm}Churn Prediction 26--27: Our Approach and Results}
+\author{Xiaoyu ZHAO \and Yilin ZHOU}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.6cm}
+
+\section{The problem and the data}
+
+We worked with event logs from a music-streaming service between 1 October and 20 November 2018. Each
+row records one page view: a song play, a thumbs up or down, an advert, a settings-page visit, and so on.
+The task is to give one 0/1 prediction for each of the 2,904 test user ids. The competition does not state
+the evaluation metric, which made validation and the share of users labelled 1 especially important.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+ & Training file & Test file \\
+\midrule
+Users & 19,140 & 2,903 \\
+Page views & 17.5 million & 3.7 million \\
+Page views per user (median) & 537 & 835 \\
+Days with activity per user (median) & 8 & 12 \\
+Users on the paid plan at their last event & 59\% & 62\% \\
+Users who cancel during the log & 4,271 (22\%) & 0 \\
+\bottomrule
+\end{tabular}
+\caption{The two files after cleaning.}
+\label{tab:data}
+\end{table}
+
+\textbf{Cleaning.} The first issue we found was that one of the 2,904 test ids is not a real user: it
+contains all logged-out and guest page views (0.65 million rows). It cannot cancel, so we label it 0 and
+predict the remaining 2,903 users. We use ``Cancellation Confirmation'' as the cancellation event. We
+remove that event, together with the preceding ``Cancel'' page, from the feature inputs. Finally, we
+aggregate page views by user, day and session; splitting sessions at midnight makes a training cut-off and
+the test cut-off comparable.
+
+\textbf{Why this is a forecasting problem.} No test user has a cancellation event. If the organisers had
+only removed those events, the logs of churners would still end early: 14\% of training users cancel before
+30 October and 21\% have their last event before then. Only 4\% of test users do, compared with 9\% of
+training users who never cancel. The test users therefore appear to still be subscribed on 20 November and
+are more active than the training users (Table~\ref{tab:data}). Our target must describe what happens
+\emph{after} the log ends.
+
+This changed how we framed the task. A conventional one-row-per-user model, with features from the whole
+log and the label ``cancelled during the log'', mostly learns that an early-stopping log belongs to a
+churner. With our features that set-up reaches a cross-validated AUC of 0.91 on its own label (0.87 from
+time since the last event alone), but only 0.64 when used as a forecast (Table~\ref{tab:steps}).
+
+\section{Approach}
+
+\subsection{Training examples: cut-off dates}
+
+Rather than give each user one permanent row, we recreated the prediction moment inside the training
+period. At each cut-off date $T$, we take users who are still subscribed, build features from events before
+$T$ only, and label a user 1 if they cancel in the following 14 days. We repeat this for 30 daily cut-offs
+from 8 October to 6 November, the last date with a complete 14-day outcome window. This produces 452,785
+training rows, of which 7.2\% are positive. We process the test users in the same way with $T =$ 20 November.
+The real label window is unknown. A 7-day version had the same AUC (0.760) and 0.003 more balanced
+accuracy, so the final blend uses both horizons.
+
+\subsection{Features}
+
+We began with about 330 features per row, ranked them by LightGBM gain and kept the leading 30. They fall
+into five groups.
+
+\begin{itemize}\setlength{\itemsep}{0.1em}
+\item \textbf{Activity}: sessions per day, share of days with activity, time between sessions, session length.
+\item \textbf{Plan}: paid or free at $T$. Paid users cancel more often: 9.2\% within 14 days, against 5.3\%.
+\item \textbf{Page mix}: how often the user sees adverts or gives a thumbs up or down, compared with
+what is expected from the number of songs played on each plan (mostly observed/expected ratios and z-scores).
+\item \textbf{Risk pages}: the page seen just before ``Cancel'' is always Downgrade, Roll Advert, Settings or Thumbs Down. We count the visits to these pages, unweighted and weighted by how often such a
+visit is followed by a cancellation (2.1\% for an advert shown to a paid user, 0.4\% for a free user).
+\item \textbf{Behavioural types}: class probabilities from mixture models of the page counts (below).
+\end{itemize}
+
+\textbf{Behavioural types.} We also wanted to capture broad patterns that individual page counts can miss.
+For example, some users see many more adverts or give many more thumbs down than their listening volume
+would suggest. We fitted a four-class Poisson mixture to page counts. Expected counts are proportional to
+songs played on each plan, and each class has its own multipliers. The mixture does not use churn labels.
+Four classes gave the best validation AUC among the models with three, four, five, six and eight classes.
+It finds one large ordinary group and three smaller groups (Table~\ref{tab:types}) with 14-day cancellation
+rates from 2\% to 23\%. The three non-ordinary posterior probabilities (from the counts before $T$), their log-odds and their interactions
+with plan provide nine additional features. Six simpler two-class mixture features are already among the
+30 selected features.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{llrr}
+\toprule
+Type & Distinctive behaviour (rate relative to expected) & Share & Cancel in 14 days \\
+\midrule
+Ordinary & --- & 76\% & 5.6\% \\
+Satisfied & thumbs up $\times$1.6 to $\times$1.7, upgrades $\times$2.3 & 11\% & 2.1\% \\
+Dissatisfied & thumbs down $\times$2.1 to $\times$2.8 & 8\% & 11.9\% \\
+Advert-heavy & adverts $\times$7.7 on the paid plan, $\times$1.8 on the free plan & 5\% & 23.4\% \\
+\bottomrule
+\end{tabular}
+\caption{The four behavioural types found by the mixture model. The factors are the fitted class
+multipliers. Shares and cancellation rates are for the users subscribed at the seven validation cut-offs,
+each assigned to the most probable type.}
+\label{tab:types}
+\end{table}
+
+\subsection{Models}
+
+We kept the main model deliberately simple: an L2-regularised logistic regression ($C = 0.01$) using the
+30 selected features and the nine four-class features. We apply a signed logarithm to counts, rates and
+ratios, but not to probabilities, log-odds or z-scores; missing values receive the training median, and
+all variables are standardised and clipped at $\pm 5$. The final score averages its rank with the rank of
+a five-model ensemble trained with a 7-day label (37 cut-offs, through 13 November). That ensemble contains
+a logistic regression on the first 20 features, a spline logistic regression on the first 30, two LightGBM
+models on all features, and a CatBoost model on the first 60. Their rank weights are 0.20, 0.30, 0.20,
+0.15 and 0.15.
+
+\subsection{Validation}
+
+We split the data into five folds by user, so every row from the same user stays in the same fold. We
+average scores over the seven cut-offs from 31 October to 6 November. To make this population closer to
+the test set (Section~\ref{sec:labels}), each cut-off includes users who cancel within 14 days and users
+who do not cancel but remain active. We re-weight it to a working churn share of 25\%. We report AUC and
+the balanced accuracy obtained by labelling the top 38\% of scores as 1. A user-level bootstrap gives a
+balanced-accuracy standard deviation of 0.006, and 0.001--0.003 for differences between models.
+
+\subsection{From scores to labels}
+\label{sec:labels}
+
+Kaggle requires hard 0/1 labels rather than probabilities, so we also had to decide how many users to label
+as churners. That decision depends on both the metric and the unknown churn share in the test set.
+
+\textbf{Who is in the test set.} We compared the test users with all 17,772 users subscribed on 20 November
+(test users included), in 10 cells by plan and by the number of events in the last $W$ days, for $W = 7$
+and 14. The test set
+is clearly not a random sample ($\chi^2 = 174$ and 201 over the 10 cells): 9\% of test users had no event
+in the previous 14 days, compared with 16\% of subscribed training users. We then modelled the number of
+test users in each cell as a mixture of future churners, users who stay active and users who go quiet,
+using rates estimated from the same cells $W$ days earlier. Both fits suggest that quiet users are largely
+absent. The estimated churn share depends strongly on the unknown window: 34\% for $W = 14$ ($\chi^2 = 18$,
+versus 65 if future churners are sampled like users who remain active), but only 3--4\% for $W = 7$
+($\chi^2 = 17$). We therefore treat the share as uncertain, between 4\% and roughly 35\%, and use 25\%
+as a working value.
+
+\textbf{Metric.} The leaderboard shown during the competition (part of the test set) was a
+useful though imperfect check: our first two submissions scored there close to their validation balanced
+accuracy, which stays between 0.67 and 0.70 for any churn share from 10\% to 40\%. Plain accuracy would
+match both scores only with more than 40\% churners, outside our estimated range (for the first file it
+is 0.64 at a 25\% churn share). We therefore optimised balanced accuracy.
+
+\textbf{Share labelled 1.} Under balanced accuracy, the best share is 0.34, 0.38 and 0.40 when the churn
+share is 15\%, 25\% and 35\%, respectively (Figure~\ref{fig:share}). The curves are fairly flat near the
+maximum: choosing 38\% loses at most 0.003 for churn shares from 15\% to 35\%, and 0.008 even if the
+share is only 4\%. We therefore label the top 38\%, or 1,103 users.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=9.6cm, height=4.6cm, xmin=0.10, xmax=0.70, ymin=0.59, ymax=0.71,
+  xlabel={share of users labelled 1}, ylabel={balanced accuracy},
+  xtick={0.1,0.2,0.3,0.4,0.5,0.6,0.7}, ytick={0.60,0.62,0.64,0.66,0.68,0.70},
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill},
+  xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1, /pgf/number format/fixed zerofill},
+  tick label style={font=\footnotesize}, label style={font=\small},
+  axis lines=left, tick align=outside, legend style={font=\footnotesize, draw=none, fill=none, at={(0.70,0.03)}, anchor=south},
+  legend cell align=left]
+\addplot[black, dashed, thick] table[x=q, y=pi15] {curve.dat};
+\addplot[black, thick] table[x=q, y=pi25] {curve.dat};
+\addplot[black, dotted, very thick] table[x=q, y=pi35] {curve.dat};
+\draw[gray, thin] (axis cs:0.38,0.59) -- (axis cs:0.38,0.71);
+\node[font=\footnotesize, anchor=south east, gray] at (axis cs:0.375,0.592) {0.38};
+\legend{15\% churners, 25\% churners, 35\% churners}
+\end{axis}
+\end{tikzpicture}
+\caption{Validation balanced accuracy of the final model against the share of users labelled 1, for three
+assumptions on the share of churners in the test set.}
+\label{fig:share}
+\end{figure}
+
+\section{Results}
+\label{sec:results}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lcccc}
+\toprule
+Model & AUC & Bal.\ acc. & Submission & Private score \\
+\midrule
+ One row per user, label ``cancelled during the log'' & 0.642 & 0.601 & & \\
+ Cut-off design, same 30 features & 0.756 & 0.693 & & \\
+ \quad + 9 four-class type features (main model) & 0.760 & 0.695 & & \\
+ Three-model blend, users active after $T$ only & 0.757 & 0.695 & first (50\%) & 0.662 \\
+ Five-model ensemble, all subscribed users & 0.759 & 0.698 & second (42\%) & 0.655 \\
+ Main model + ensemble (final) & 0.761 & 0.698 & late (38\%) & 0.658 \\
+\bottomrule
+\end{tabular}
+\caption{Validation results and submissions. All rows use the same validation set, with the top 38\%
+labelled 1 and a 25\% churn share. The private score is the final leaderboard score of a submission; the
+late one was made after the deadline and is not ranked. The first three rows are the same logistic
+regression (30 features, then 39).}
+\label{tab:steps}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lrcccc}
+\toprule
+ & & \multicolumn{2}{c}{Without the group} & \multicolumn{2}{c}{Group alone} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Feature group & Features & AUC & Bal.\ acc. & AUC & Bal.\ acc. \\
+\midrule
+All features & 39 & 0.760 & 0.695 & & \\
+Behavioural types & 15 & 0.742 & 0.683 & 0.737 & 0.677 \\
+Activity & 7 & 0.753 & 0.686 & 0.670 & 0.619 \\
+Plan & 1 & 0.755 & 0.692 & 0.568 & 0.548 \\
+Page mix & 10 & 0.761 & 0.694 & 0.726 & 0.669 \\
+Risk pages & 6 & 0.760 & 0.695 & 0.715 & 0.660 \\
+\bottomrule
+\end{tabular}
+\caption{Contribution of each feature group to the main logistic regression. The 15 type features are the
+9 four-class features and the 6 two-class features among the 30 selected.}
+\label{tab:groups}
+\end{table}
+
+\textbf{What made a difference.} The clearest lesson from Table~\ref{tab:steps} is that the training
+design mattered more than adding a more complicated model. The same logistic regression, using the same
+30 features, rises from an AUC of 0.64 to 0.76 when it is trained at cut-off dates rather than asked to
+describe the whole log. Behavioural types make the largest feature contribution (Table~\ref{tab:groups}):
+removing all 15 lowers AUC by 0.018, while the group alone reaches 0.737. The extra four-class features
+add only 0.004 in Table~\ref{tab:steps} because six two-class type features are already among the top 30.
+Activity and plan are the next most useful groups. Page mix and risk-page variables are useful on their
+own but overlap with the type features. Finally, the label share matters: moving from the top 38\% to the
+top 50\% lowers the final model's balanced accuracy from 0.698 to 0.685.
+
+\textbf{What helped less than expected.} Thirty cut-offs instead of one (31 October) add 0.004 AUC and
+0.003 balanced accuracy, the latter only 1.3 bootstrap standard deviations of the difference between two
+models. Gradient boosting also did not clearly
+beat logistic regression: with the same 7-day label, the two LightGBM models and CatBoost reach AUCs of
+0.751--0.754, compared with 0.756 and 0.757 for the two logistic regressions. The final rank average adds
+0.003 balanced accuracy and almost no AUC. Since the ensemble alone and the main model trained with a
+7-day label both reach 0.698, the small gain is not simply an averaging effect. We kept the blend because
+it was at least as good as either component on both measures.
+
+\textbf{Submissions.} The first submission blended logistic regression, LightGBM and CatBoost and trained
+only on users active in the 7 days after the cut-off. The second trained the five-model ensemble on all
+subscribed users. Both label shares were chosen before we settled on balanced accuracy. At their own shares,
+validation gives the two files 0.685 and 0.696; at a common 38\% threshold the two models score 0.695 and
+0.698, so most of the difference between the files comes from the chosen share rather than from ranking
+quality. We submitted the final model only after the deadline, so it is not ranked; its private score,
+0.658, lies between those of the first two.
+
+\textbf{Limitations.} Neither the metric nor the test
+churn share is given, so both are inferred. We also fitted the feature ranking, expected page rates,
+risk-page weights and mixture models once on all training users. Repeating the ranking without each
+validation fold changes AUC by less than 0.001, but the more important issue is the validation population:
+it contains training users only. Test users were all subscribed until 20 November, so they are known
+non-churners at the validation cut-offs and include users who may cancel soon afterwards. Adding back
+test users who remain active lowers the 30-feature model's AUC from 0.756 to 0.741 and balanced accuracy
+from 0.693 to 0.679. Our absolute levels are therefore optimistic: by about 0.015 on this estimate, and by
+0.02 to 0.04 on the private leaderboard, where the three submitted models in Table~\ref{tab:steps} score
+0.662, 0.655 and 0.658. Comparisons between model variants on the same validation set should be less
+affected.
+
+\end{document}

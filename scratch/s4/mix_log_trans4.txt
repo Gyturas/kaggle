@@ -1,0 +1,19 @@
+65 transition dims
+pi [0.672 0.116 0.11  0.101] churn [0.185 0.08  0.294 0.564]
+soft agreement with l4 classes (rows = new class):
+[[0.9  0.03 0.05 0.02]
+ [0.15 0.82 0.01 0.01]
+ [0.26 0.01 0.69 0.03]
+ [0.18 0.01 0.04 0.77]]
+  class 0: down_f_songx0.71 ad_p_othx0.67 ad_f_othx0.65
+  class 1: up_p_songx1.62 downgrade_p_songx0.52 up_f_songx1.70 down_f_songx0.71 upgrade_f_songx2.07 downgrade_p_homex0.38 upgrade_f_homex2.19 up_p_othx1.97 ad_p_othx0.62 logout_p_othx0.56 downgrade_p_othx0.36 sub_down_p_othx0.32 up_f_othx2.34 playlist_f_othx1.51 ad_f_othx0.49 upgrade_f_othx2.65 error_f_othx1.41 sub_up_f_othx2.55
+  class 2: down_p_songx2.77 downgrade_p_songx1.60 down_f_songx2.09 upgrade_f_songx0.67 downgrade_p_homex2.20 about_p_homex0.65 up_p_othx0.58 ad_p_othx0.38 downgrade_p_othx2.10 sub_down_p_othx2.85 ad_f_othx0.66 upgrade_f_othx0.61 sub_up_f_othx0.51
+  class 3: ad_p_songx7.61 downgrade_p_songx1.59 ad_f_songx1.70 downgrade_p_homex1.59 up_p_othx0.64 playlist_p_othx0.67 ad_p_othx10.41 logout_p_othx1.85 downgrade_p_othx2.07 sub_down_p_othx4.01 ad_f_othx3.50 about_f_othx0.70
+lr30 + mixtr4                            AUC S3 0.7600 S1 0.7819 | acc S3 (pi=q=.35/.40/.45) 0.7196 0.7066 0.6973 mean 0.7078
+   + 0.5 base blend                      AUC S3 0.7607 S1 0.7835 | acc S3 (pi=q=.35/.40/.45) 0.7200 0.7083 0.6997 mean 0.7093
+   43s
+   bootstrap vs l4x: AUC S3 -0.0005 (boot mean -0.0005, 95% CI [-0.0020, +0.0011], P>0 0.21) | AUC S1 -0.0004 (boot mean -0.0005, 95% CI [-0.0018, +0.0012], P>0 0.23) | acc S3 -0.0013 (boot mean -0.0010, 95% CI [-0.0035, +0.0011], P>0 0.20)
+lr30 + l4x + mixtr4                      AUC S3 0.7599 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7209 0.7081 0.6973 mean 0.7088
+   + 0.5 base blend                      AUC S3 0.7607 S1 0.7835 | acc S3 (pi=q=.35/.40/.45) 0.7192 0.7083 0.7008 mean 0.7094
+   74s
+   bootstrap vs l4x: AUC S3 -0.0005 (boot mean -0.0005, 95% CI [-0.0014, +0.0002], P>0 0.11) | AUC S1 -0.0006 (boot mean -0.0006, 95% CI [-0.0014, +0.0001], P>0 0.08) | acc S3 -0.0003 (boot mean -0.0001, 95% CI [-0.0012, +0.0012], P>0 0.44)

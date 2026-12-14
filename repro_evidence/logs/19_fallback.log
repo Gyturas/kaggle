@@ -1,0 +1,4 @@
+$ python predict5.py 0.38 latent_lr30_l4x:0.5 base_r2blend:0.5
+latent_lr30_l4x                weight 0.50  rank corr with base 0.977
+base_r2blend                   weight 0.50  rank corr with base 1.000
+submission_final.csv: 1103 of 2904 labelled 1 | changed vs the 0.70 file: 140 users

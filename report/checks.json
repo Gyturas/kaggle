@@ -1,0 +1,261 @@
+{
+ "latent_vs_runs": {
+  "pp_happy test": {
+   "n": 275,
+   "share_by_run": [
+    0.047,
+    0.015,
+    0.018,
+    0.92
+   ]
+  },
+  "pp_happy train_eval_rows": {
+   "n": 11847,
+   "share_by_run": [
+    0.081,
+    0.004,
+    0.008,
+    0.907
+   ]
+  },
+  "pp_happy churn14 by run": [
+   {
+    "chunk": 0,
+    "cls": false,
+    "rows": 75793,
+    "churn14": 0.05447732640217434
+   },
+   {
+    "chunk": 0,
+    "cls": true,
+    "rows": 959,
+    "churn14": 0.01251303441084463
+   },
+   {
+    "chunk": 1,
+    "cls": false,
+    "rows": 6426,
+    "churn14": 0.24027388733271085
+   },
+   {
+    "chunk": 1,
+    "cls": true,
+    "rows": 45,
+    "churn14": 0.28888888888888886
+   },
+   {
+    "chunk": 2,
+    "cls": false,
+    "rows": 10930,
+    "churn14": 0.10741079597438244
+   },
+   {
+    "chunk": 2,
+    "cls": true,
+    "rows": 95,
+    "churn14": 0.06315789473684211
+   },
+   {
+    "chunk": 3,
+    "cls": false,
+    "rows": 3390,
+    "churn14": 0.004129793510324484
+   },
+   {
+    "chunk": 3,
+    "cls": true,
+    "rows": 10748,
+    "churn14": 0.021678451804986974
+   }
+  ],
+  "pp_angry test": {
+   "n": 219,
+   "share_by_run": [
+    0.023,
+    0.073,
+    0.895,
+    0.009
+   ]
+  },
+  "pp_angry train_eval_rows": {
+   "n": 5507,
+   "share_by_run": [
+    0.064,
+    0.045,
+    0.874,
+    0.017
+   ]
+  },
+  "pp_angry churn14 by run": [
+   {
+    "chunk": 0,
+    "cls": false,
+    "rows": 76402,
+    "churn14": 0.05413470851548389
+   },
+   {
+    "chunk": 0,
+    "cls": true,
+    "rows": 350,
+    "churn14": 0.014285714285714285
+   },
+   {
+    "chunk": 1,
+    "cls": false,
+    "rows": 6221,
+    "churn14": 0.23677865294968656
+   },
+   {
+    "chunk": 1,
+    "cls": true,
+    "rows": 250,
+    "churn14": 0.336
+   },
+   {
+    "chunk": 2,
+    "cls": false,
+    "rows": 6214,
+    "churn14": 0.06694560669456066
+   },
+   {
+    "chunk": 2,
+    "cls": true,
+    "rows": 4811,
+    "churn14": 0.15880274371232592
+   },
+   {
+    "chunk": 3,
+    "cls": false,
+    "rows": 14042,
+    "churn14": 0.017020367469021507
+   },
+   {
+    "chunk": 3,
+    "cls": true,
+    "rows": 96,
+    "churn14": 0.08333333333333333
+   }
+  ],
+  "pp_adh test": {
+   "n": 210,
+   "share_by_run": [
+    0.081,
+    0.91,
+    0.005,
+    0.005
+   ]
+  },
+  "pp_adh train_eval_rows": {
+   "n": 4513,
+   "share_by_run": [
+    0.148,
+    0.813,
+    0.014,
+    0.026
+   ]
+  },
+  "pp_adh churn14 by run": [
+   {
+    "chunk": 0,
+    "cls": false,
+    "rows": 76084,
+    "churn14": 0.05403238525839861
+   },
+   {
+    "chunk": 0,
+    "cls": true,
+    "rows": 668,
+    "churn14": 0.04491017964071856
+   },
+   {
+    "chunk": 1,
+    "cls": false,
+    "rows": 2804,
+    "churn14": 0.16547788873038516
+   },
+   {
+    "chunk": 1,
+    "cls": true,
+    "rows": 3667,
+    "churn14": 0.2980638123806927
+   },
+   {
+    "chunk": 2,
+    "cls": false,
+    "rows": 10963,
+    "churn14": 0.10681382833166105
+   },
+   {
+    "chunk": 2,
+    "cls": true,
+    "rows": 62,
+    "churn14": 0.14516129032258066
+   },
+   {
+    "chunk": 3,
+    "cls": false,
+    "rows": 14022,
+    "churn14": 0.017615176151761516
+   },
+   {
+    "chunk": 3,
+    "cls": true,
+    "rows": 116,
+    "churn14": 0.0
+   }
+  ]
+ },
+ "inactivity": {
+  "train users": 19140,
+  "train cancellers": 4271,
+  "train cancellers who cancelled before 10-30": 2708,
+  "train users, last event before 10-30 (all)": 0.2107,
+  "train never-cancelled users, last event before 10-30": 0.089,
+  "test users": 2903,
+  "test users, last event before 10-30": 0.041
+ },
+ "fallback_by_run": [
+  {
+   "chunk": 0,
+   "users": 2077,
+   "labelled": 714
+  },
+  {
+   "chunk": 1,
+   "users": 243,
+   "labelled": 202
+  },
+  {
+   "chunk": 2,
+   "users": 300,
+   "labelled": 170
+  },
+  {
+   "chunk": 3,
+   "users": 283,
+   "labelled": 17
+  }
+ ],
+ "final_by_run": [
+  {
+   "chunk": 0,
+   "users": 2077,
+   "labelled": 651
+  },
+  {
+   "chunk": 1,
+   "users": 243,
+   "labelled": 243
+  },
+  {
+   "chunk": 2,
+   "users": 300,
+   "labelled": 225
+  },
+  {
+   "chunk": 3,
+   "users": 283,
+   "labelled": 14
+  }
+ ]
+}

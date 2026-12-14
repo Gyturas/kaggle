@@ -1,0 +1,16 @@
+loglik random starts -3368077.8, start from l4 -3368077.8
+pi [0.67  0.117 0.114 0.099] churn [0.184 0.08  0.294 0.572]
+soft agreement with l4 classes (rows = new class):
+[[0.9  0.03 0.04 0.02]
+ [0.15 0.83 0.01 0.01]
+ [0.27 0.01 0.69 0.04]
+ [0.17 0.01 0.04 0.78]]
+  class 0: hour mult [1.05 1.05 1.05 1.03 0.92 0.92 1.04 1.05] | down_fx0.71 ad_px0.76
+  class 1: hour mult [0.87 0.85 0.87 0.95 1.21 1.19 0.9  0.9 ] | up_px1.62 up_fx1.72 down_fx0.72 ad_px0.77 downgrade_px0.51 upgrade_fx2.33 sub_up_fx3.07 sub_down_px0.39
+  class 2: hour mult [0.86 0.89 0.87 0.94 1.2  1.2  0.9  0.88] | down_px2.75 down_fx2.08 ad_px0.77 downgrade_px1.71 upgrade_fx0.67 sub_up_fx0.51 sub_down_px3.41
+  class 3: hour mult [0.9  0.91 0.89 0.91 1.17 1.23 0.91 0.81] | up_px0.71 down_fx1.40 ad_px7.66 ad_fx1.80 downgrade_px1.65 sub_down_px4.19
+mean max posterior on harness rows: l4 0.846, with hours 0.848
+lr30 + mixhr4                            AUC S3 0.7616 S1 0.7834 | acc S3 (pi=q=.35/.40/.45) 0.7218 0.7091 0.6983 mean 0.7097
+   + 0.5 base blend                      AUC S3 0.7616 S1 0.7844 | acc S3 (pi=q=.35/.40/.45) 0.7200 0.7088 0.7005 mean 0.7098
+   57s
+   bootstrap vs l4x: AUC S3 +0.0011 (boot mean +0.0011, 95% CI [+0.0003, +0.0018], P>0 1.00) | AUC S1 +0.0010 (boot mean +0.0010, 95% CI [+0.0003, +0.0018], P>0 0.99) | acc S3 +0.0007 (boot mean +0.0007, 95% CI [-0.0004, +0.0017], P>0 0.89)

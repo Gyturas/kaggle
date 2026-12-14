@@ -1,0 +1,4 @@
+$ python r3_latent_jm.py
+pi [0.67  0.117 0.113 0.099]
+train (559668, 11)
+test (2903, 11)

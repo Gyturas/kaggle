@@ -1,0 +1,8 @@
+12:52:07 start r4_ens_lr.py 20,30 m_s1 splinelin
+ens_spll20_m_s1                          AUC S3 0.7592 S1 0.7825 | acc S3 (pi=q=.35/.40/.45) 0.7171 0.7060 0.7001 mean 0.7077
+   + 0.5 base blend                      AUC S3 0.7602 S1 0.7838 | acc S3 (pi=q=.35/.40/.45) 0.7179 0.7081 0.7007 mean 0.7089
+                                         wins vs ref on 4/7 cuts | 101s
+ens_spll30_m_s1                          AUC S3 0.7582 S1 0.7816 | acc S3 (pi=q=.35/.40/.45) 0.7149 0.7050 0.6992 mean 0.7063
+   + 0.5 base blend                      AUC S3 0.7597 S1 0.7834 | acc S3 (pi=q=.35/.40/.45) 0.7169 0.7056 0.6987 mean 0.7071
+                                         wins vs ref on 3/7 cuts | 205s
+12:55:43 end r4_ens_lr.py 20,30 m_s1 splinelin (exit 0)

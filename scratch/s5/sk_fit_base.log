@@ -1,0 +1,16 @@
+--- replicate the lead (cut 11-09, W 11, lead cells, pool < 30 to block x paid)
+lead 11-09 W11                               sC 1.13 sD 0.144 sA 0.164 sI 0.000 | chi2   59.5 dev   61.3 cells 40 | piC 0.260 | dDev D=C   22.7 D=A   0.0 I=A   42.6 I=C   89.6 C=A   64.0 S3(I=0,D=A)   0.0
+--- emulation cut x window
+cut 11-09 W 11                               sC 1.13 sD 0.144 sA 0.164 sI 0.000 | chi2   59.5 dev   61.3 cells 40 | piC 0.260 | dDev D=C   22.7 D=A   0.0 I=A   42.6 I=C   89.6 C=A   64.0 S3(I=0,D=A)   0.0
+cut 11-09 W 10.5                             sC 1.18 sD 0.119 sA 0.169 sI 0.000 | chi2   59.9 dev   61.1 cells 40 | piC 0.257 | dDev D=C   23.0 D=A   0.2 I=A   46.0 I=C   87.4 C=A   63.3 S3(I=0,D=A)   0.2
+cut 11-09 W 7                                sC 1.52 sD 0.071 sA 0.188 sI 0.017 | chi2   60.2 dev   61.8 cells 40 | piC 0.233 | dDev D=C   24.5 D=A   0.6 I=A   44.4 I=C   82.7 C=A   65.5 S3(I=0,D=A)   3.5
+cut 11-06 W 14                               sC 0.88 sD 0.215 sA 0.140 sI 0.000 | chi2   50.6 dev   53.9 cells 40 | piC 0.283 | dDev D=C   16.5 D=A   0.8 I=A   28.4 I=C   89.7 C=A   64.1 S3(I=0,D=A)   0.8
+cut 11-06 W 11                               sC 0.99 sD 0.193 sA 0.152 sI 0.000 | chi2   49.1 dev   52.4 cells 40 | piC 0.269 | dDev D=C   18.2 D=A   0.2 I=A   35.7 I=C   86.1 C=A   61.0 S3(I=0,D=A)   0.2
+cut 11-06 W 10.5                             sC 1.09 sD 0.140 sA 0.156 sI 0.000 | chi2   47.2 dev   50.5 cells 40 | piC 0.280 | dDev D=C   23.5 D=A   0.0 I=A   34.7 I=C   92.5 C=A   67.5 S3(I=0,D=A)   0.0
+cut 11-06 W 7                                sC 1.69 sD 0.017 sA 0.174 sI 0.026 | chi2   53.1 dev   56.6 cells 40 | piC 0.275 | dDev D=C   29.2 D=A   1.1 I=A   34.2 I=C   83.6 C=A   67.8 S3(I=0,D=A)   6.6
+cut 11-02 W 14                               sC 0.84 sD 0.237 sA 0.143 sI 0.000 | chi2   52.2 dev   56.5 cells 40 | piC 0.267 | dDev D=C   13.3 D=A   1.4 I=A   28.8 I=C   83.1 C=A   56.8 S3(I=0,D=A)   1.4
+cut 11-02 W 11                               sC 1.09 sD 0.163 sA 0.161 sI 0.000 | chi2   56.1 dev   59.8 cells 40 | piC 0.263 | dDev D=C   19.0 D=A   0.0 I=A   34.6 I=C   80.8 C=A   56.4 S3(I=0,D=A)   0.0
+cut 11-02 W 7                                sC 1.25 sD 0.254 sA 0.180 sI 0.021 | chi2   61.4 dev   64.7 cells 40 | piC 0.216 | dDev D=C   13.2 D=A   0.3 I=A   39.0 I=C   65.8 C=A   48.8 S3(I=0,D=A)   2.1
+cut 10-29 W 11                               sC 0.93 sD 0.250 sA 0.149 sI 0.000 | chi2   49.9 dev   53.9 cells 40 | piC 0.261 | dDev D=C   11.8 D=A   1.2 I=A   32.7 I=C   72.3 C=A   47.9 S3(I=0,D=A)   1.2
+cut 10-22 W 11                               sC 0.92 sD 0.270 sA 0.145 sI 0.000 | chi2   51.4 dev   55.1 cells 40 | piC 0.260 | dDev D=C   13.5 D=A   2.2 I=A   29.2 I=C   83.8 C=A   57.3 S3(I=0,D=A)   2.2
+cut 11-13 W 7                                sC 1.23 sD 0.275 sA 0.180 sI 0.023 | chi2   84.1 dev   82.3 cells 40 | piC 0.203 | dDev D=C   12.9 D=A   0.4 I=A   34.5 I=C   67.1 C=A   51.6 S3(I=0,D=A)   2.4

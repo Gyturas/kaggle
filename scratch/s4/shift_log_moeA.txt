@@ -1,0 +1,18 @@
+z features 22 ['hz_all', 'risk_per_day', 'sess_per_day', 'hz_28', 'active_frac', 'oep_up', 'oe_ad', 'down_28', 'oep_ad', 'r_down_all', 'hz_per100', 'paid', 'oef_down', 'risk_28', 'hz_14', 's_gap_mean', 's_gap_med', 'oef_ad', 's_n_mean', 's_dur_mean', 'oe_down', 'hour_mean']
+gate means train eval cuts [0.694 0.132 0.108 0.067] test [0.712 0.099 0.107 0.083] | mean max gate: eval 0.878 test 0.939
+  design N fold 0 train ll -0.2231 | 10s
+  design N fold 1 train ll -0.2224 | 20s
+  design N fold 2 train ll -0.2244 | 29s
+  design N fold 3 train ll -0.2234 | 39s
+  design N fold 4 train ll -0.2229 | 49s
+moe A C=0.01 raw it0 [N]           eval AUC S3 0.7581 S1 0.7809 acc 0.7048 tw 0.7511 | late(y7) S3 0.7335 S1 0.7808 tw 0.7287 | 50s
+moe A C=0.01 raw it1 [N]           eval AUC S3 0.7595 S1 0.7819 acc 0.7069 tw 0.7527 | late(y7) S3 0.7354 S1 0.7817 tw 0.7307 | 50s
+moe A C=0.01 raw it2 [N]           eval AUC S3 0.7598 S1 0.7819 acc 0.7073 tw 0.7530 | late(y7) S3 0.7359 S1 0.7817 tw 0.7311 | 51s
+  design T fold 0 train ll -0.2343 | 57s
+  design T fold 1 train ll -0.2338 | 62s
+  design T fold 2 train ll -0.2348 | 68s
+  design T fold 3 train ll -0.2326 | 73s
+  design T fold 4 train ll -0.2328 | 80s
+moe A C=0.01 raw it0 [T]           eval AUC S3 0.7578 S1 0.7795 acc 0.7069 tw 0.7509 | late(y7) S3 0.7352 S1 0.7804 tw 0.7295 | 81s
+moe A C=0.01 raw it1 [T]           eval AUC S3 0.7591 S1 0.7804 acc 0.7082 tw 0.7524 | late(y7) S3 0.7366 S1 0.7809 tw 0.7312 | 82s
+moe A C=0.01 raw it2 [T]           eval AUC S3 0.7593 S1 0.7804 acc 0.7081 tw 0.7527 | late(y7) S3 0.7368 S1 0.7807 tw 0.7315 | 82s

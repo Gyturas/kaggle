@@ -1,0 +1,24 @@
+z features 25 ['hz_all', 'risk_per_day', 'sess_per_day', 'hz_28', 'active_frac', 'oep_up', 'oe_ad', 'down_28', 'oep_ad', 'r_down_all', 'hz_per100', 'paid', 'oef_down', 'risk_28', 'hz_14', 's_gap_mean', 's_gap_med', 'oef_ad', 's_n_mean', 's_dur_mean', 'oe_down', 'hour_mean', 'pp_adh', 'pp_happy', 'pp_angry']
+gate means train eval cuts [0.694 0.132 0.108 0.067] test [0.712 0.099 0.107 0.083] | mean max gate: eval 0.878 test 0.939
+  design N fold 0 train ll -0.2228 | 14s
+  design N fold 1 train ll -0.2220 | 26s
+  design N fold 2 train ll -0.2241 | 42s
+  design N fold 3 train ll -0.2231 | 59s
+  design N fold 4 train ll -0.2226 | 75s
+moe B C=0.01 raw it0 [N]           eval AUC S3 0.7582 S1 0.7805 acc 0.7055 tw 0.7507 | late(y7) S3 0.7370 S1 0.7823 tw 0.7311 | 76s
+moe B C=0.01 raw it1 [N]           eval AUC S3 0.7588 S1 0.7809 acc 0.7060 tw 0.7515 | late(y7) S3 0.7370 S1 0.7822 tw 0.7315 | 76s
+moe B C=0.01 raw it2 [N]           eval AUC S3 0.7591 S1 0.7811 acc 0.7061 tw 0.7519 | late(y7) S3 0.7370 S1 0.7821 tw 0.7316 | 77s
+moe B C=0.01 raw it3 [N]           eval AUC S3 0.7592 S1 0.7812 acc 0.7065 tw 0.7521 | late(y7) S3 0.7370 S1 0.7820 tw 0.7317 | 77s
+moe B C=0.01 raw it4 [N]           eval AUC S3 0.7593 S1 0.7812 acc 0.7066 tw 0.7523 | late(y7) S3 0.7370 S1 0.7819 tw 0.7316 | 78s
+  design T fold 0 train ll -0.2338 | 87s
+  design T fold 1 train ll -0.2333 | 98s
+  design T fold 2 train ll -0.2343 | 108s
+  design T fold 3 train ll -0.2321 | 117s
+  design T fold 4 train ll -0.2324 | 127s
+moe B C=0.01 raw it0 [T]           eval AUC S3 0.7579 S1 0.7790 acc 0.7078 tw 0.7503 | late(y7) S3 0.7389 S1 0.7817 tw 0.7321 | 128s
+moe B C=0.01 raw it1 [T]           eval AUC S3 0.7583 S1 0.7792 acc 0.7068 tw 0.7511 | late(y7) S3 0.7387 S1 0.7813 tw 0.7322 | 129s
+moe B C=0.01 raw it2 [T]           eval AUC S3 0.7585 S1 0.7794 acc 0.7062 tw 0.7515 | late(y7) S3 0.7385 S1 0.7811 tw 0.7323 | 129s
+moe B C=0.01 raw it3 [T]           eval AUC S3 0.7587 S1 0.7794 acc 0.7059 tw 0.7518 | late(y7) S3 0.7384 S1 0.7809 tw 0.7323 | 130s
+moe B C=0.01 raw it4 [T]           eval AUC S3 0.7587 S1 0.7795 acc 0.7057 tw 0.7520 | late(y7) S3 0.7383 S1 0.7808 tw 0.7323 | 131s
+shift_moeB (EM 4 it)                     AUC S3 0.7593 S1 0.7812 | acc S3 (pi=q=.35/.40/.45) 0.7193 0.7040 0.6966 mean 0.7066
+   + 0.5 base blend                      AUC S3 0.7603 S1 0.7832 | acc S3 (pi=q=.35/.40/.45) 0.7180 0.7071 0.7003 mean 0.7085

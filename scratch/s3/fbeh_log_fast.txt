@@ -1,0 +1,20 @@
+X (559668, 100) train rows 225654 2 s
+fold 0 29 s
+fold 1 54 s
+fold 2 80 s
+fold 3 108 s
+fold 4 142 s
+new feats by gain rank: []
+fbeh_fast_y14_base_100                   AUC S3 0.7524 S1 0.7765 | acc S3 (pi=q=.35/.40/.45) 0.7108 0.6985 0.6924 mean 0.7006
+  0.5 rk(that) + 0.5 rk(base blend)      AUC S3 0.7567 S1 0.7807 | acc S3 (pi=q=.35/.40/.45) 0.7145 0.7032 0.6979 mean 0.7052
+done 146 s
+X (559668, 214) train rows 225654 10 s
+fold 0 62 s
+fold 1 87 s
+fold 2 111 s
+fold 3 135 s
+fold 4 163 s
+new feats by gain rank: [('b_tr_ad_end', 13), ('b_hz_14', 19), ('b_srisk_mean_all', 20), ('b_hzs_paid', 34), ('b_hzs_cur', 37), ('b_hzs_free', 41), ('b_ud_all', 45), ('b_hz_song_all', 48), ('b_frac_end_logout', 50), ('b_shz_max_all', 51), ('b_shz_mean_all', 56), ('b_oe14_ad', 58), ('b_hz_day_all', 67), ('b_tr_set_set', 78), ('b_tr_ad_ad', 79), ('b_srisk_max_all', 84), ('b_tr_dg_sub', 85), ('b_tr_dg_home', 88), ('b_frac_risk_sess_14', 95), ('b_adf_all', 96), ('b_tr_help_help', 97), ('b_tr_dg_end', 99), ('b_rr14_settings', 102), ('b_rr14_down', 105), ('b_shz_max_14', 106), ('b_oe14_up', 110), ('b_tr_set_save', 111), ('b_oe14_down', 117), ('b_oe14_settings', 118), ('b_tr_down_end', 119)]
+fbeh_fast_y14_new_100                    AUC S3 0.7493 S1 0.7736 | acc S3 (pi=q=.35/.40/.45) 0.7069 0.6965 0.6898 mean 0.6977
+  0.5 rk(that) + 0.5 rk(base blend)      AUC S3 0.7554 S1 0.7794 | acc S3 (pi=q=.35/.40/.45) 0.7119 0.7009 0.6964 mean 0.7031
+done 165 s

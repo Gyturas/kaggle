@@ -1,0 +1,26 @@
+label cancel lead 11-09 W11                  sC 1.13 sD 0.144 sA 0.164 sI 0.000 | chi2   59.5 dev   61.3 cells 40 | piC 0.260 | dDev D=C   22.7 D=A   0.0 I=A   42.6 I=C   89.6 C=A   64.0 S3(I=0,D=A)   0.0
+label cancel rec_act 11-09 W11               sC 1.03 sD 0.222 sA 0.162 sI 0.000 | chi2  140.6 dev  143.2 cells 135 | piC 0.241 | dDev D=C   18.1 D=A   0.4 I=A   58.7 I=C   93.5 C=A   62.2 S3(I=0,D=A)   0.4
+label cancel dgp 11-09 W11                   sC 1.08 sD 0.168 sA 0.164 sI 0.000 | chi2   87.1 dev   78.8 cells 61 | piC 0.252 | dDev D=C   20.5 D=A   0.0 I=A   44.7 I=C   82.8 C=A   60.4 S3(I=0,D=A)   0.0
+label cancel lead 11-06 W14                  sC 0.88 sD 0.215 sA 0.140 sI 0.000 | chi2   50.6 dev   53.9 cells 40 | piC 0.283 | dDev D=C   16.5 D=A   0.8 I=A   28.4 I=C   89.7 C=A   64.1 S3(I=0,D=A)   0.8
+label cancel rec_act 11-06 W14               sC 0.72 sD 0.284 sA 0.143 sI 0.000 | chi2  142.5 dev  147.4 cells 135 | piC 0.241 | dDev D=C    9.5 D=A   3.7 I=A   40.6 I=C   88.2 C=A   54.6 S3(I=0,D=A)   3.7
+label cancel dgp 11-06 W14                   sC 0.88 sD 0.209 sA 0.140 sI 0.000 | chi2   72.2 dev   69.1 cells 61 | piC 0.285 | dDev D=C   16.9 D=A   0.7 I=A   30.0 I=C   90.0 C=A   64.5 S3(I=0,D=A)   0.7
+label either lead 11-09 W11                  sC 0.72 sD 0.101 sA 0.181 sI 0.000 | chi2   67.3 dev   66.2 cells 40 | piC 0.399 | dDev D=C   85.3 D=A  17.9 I=A   42.9 I=C  182.2 C=A   98.3 S3(I=0,D=A)  18.0
+label either rec_act 11-09 W11               sC 0.69 sD 0.114 sA 0.175 sI 0.000 | chi2  149.8 dev  149.1 cells 135 | piC 0.381 | dDev D=C   84.9 D=A  12.1 I=A   58.9 I=C  197.0 C=A  100.7 S3(I=0,D=A)  12.1
+label either dgp 11-09 W11                   sC 0.72 sD 0.102 sA 0.181 sI 0.000 | chi2   93.0 dev   81.7 cells 61 | piC 0.398 | dDev D=C   84.0 D=A  17.7 I=A   45.3 I=C  178.7 C=A   96.7 S3(I=0,D=A)  17.8
+<项目目录>/r5_skeptic_lib.py:54: RuntimeWarning: overflow encountered in exp
+  s[i] = np.exp(p[j])
+<项目目录>/r5_skeptic_lib.py:64: RuntimeWarning: invalid value encountered in multiply
+  return float((lam - T * np.log(lam)).sum())
+<项目目录>/r5_skeptic_lib.py:64: RuntimeWarning: invalid value encountered in subtract
+  return float((lam - T * np.log(lam)).sum())
+label either lead 11-06 W14                  sC 0.59 sD 0.095 sA 0.155 sI 0.000 | chi2   55.8 dev   57.7 cells 40 | piC 0.449 | dDev D=C  106.2 D=A  12.8 I=A   30.0 I=C  204.6 C=A  135.0 S3(I=0,D=A)  12.8
+label either rec_act 11-06 W14               sC 0.54 sD 0.113 sA 0.153 sI 0.000 | chi2  148.3 dev  150.6 cells 135 | piC 0.416 | dDev D=C   92.6 D=A   6.3 I=A   40.4 I=C  222.2 C=A  126.4 S3(I=0,D=A)   6.3
+label either dgp 11-06 W14                   sC 0.59 sD 0.095 sA 0.155 sI 0.000 | chi2   79.0 dev   73.1 cells 61 | piC 0.450 | dDev D=C  103.7 D=A  12.9 I=A   31.2 I=C  201.7 C=A  132.2 S3(I=0,D=A)  12.9
+<项目目录>/r5_skeptic_lib.py:59: RuntimeWarning: invalid value encountered in multiply
+  return s, sum(si * c for si, c in zip(s, comps))
+label cxdgp lead 11-09 W11                   sC 0.23 sD 6982941892950509.000 sA 0.182 sI 0.000 | chi2  167.9 dev  151.5 cells 40 | piC 0.605 | dDev D=C    0.0 D=A   0.0 I=A   59.2 I=C  135.4 C=A   15.6 S3(I=0,D=A)   0.0
+label cxdgp rec_act 11-09 W11                sC 0.23 sD 5093317560356.904 sA 0.178 sI 0.000 | chi2  257.9 dev  234.1 cells 135 | piC 0.613 | dDev D=C    0.0 D=A   0.0 I=A   75.1 I=C  176.9 C=A   19.2 S3(I=0,D=A)   0.0
+label cxdgp dgp 11-09 W11                    sC 0.23 sD 1011370656488461.750 sA 0.182 sI 0.000 | chi2  193.7 dev  165.7 cells 61 | piC 0.605 | dDev D=C    0.0 D=A   0.0 I=A   57.0 I=C  133.8 C=A   14.9 S3(I=0,D=A)   0.0
+label cxdgp lead 11-06 W14                   sC 0.22 sD 44347082960459136.000 sA 0.154 sI 0.000 | chi2  177.2 dev  163.9 cells 40 | piC 0.671 | dDev D=C    0.0 D=A   0.0 I=A   44.3 I=C   98.9 C=A   32.8 S3(I=0,D=A)   0.0
+label cxdgp rec_act 11-06 W14                sC 0.22 sD 9.405 sA 0.150 sI 0.000 | chi2  264.7 dev  243.2 cells 135 | piC 0.680 | dDev D=C    0.0 D=A   0.0 I=A   54.9 I=C  132.1 C=A   40.2 S3(I=0,D=A)   0.0
+label cxdgp dgp 11-06 W14                    sC 0.22 sD 108872.022 sA 0.154 sI 0.000 | chi2  200.9 dev  176.8 cells 61 | piC 0.672 | dDev D=C    0.0 D=A   0.0 I=A   42.8 I=C   98.0 C=A   33.0 S3(I=0,D=A)   0.0

@@ -1,0 +1,122 @@
+(1) per block: test mean | pseudo-test S3-11 (eval cuts) positives / negatives | mixture at lead pi_b | implied pi_b
+ block 0: test n 2077, pseudo-test rows 61651 (pos 3289)
+   paid           test     0.622 | pos     0.794 neg     0.524 | mix     0.585 | implied pi  0.362 | neg 10-31     0.515 11-06     0.532
+   span           test    49.662 | pos    32.872 neg    32.848 | mix    32.853 | implied pi 714.666 | neg 10-31    29.866 11-06    35.820
+   tenure         test    83.995 | pos    66.806 neg    69.879 | mix    69.181 | implied pi -4.594 | neg 10-31    67.048 11-06    72.705
+   n_7            test   218.963 | pos   384.565 neg   179.756 | mix   226.247 | implied pi  0.191 | neg 10-31   182.165 11-06   174.640
+   n_28           test   837.701 | pos  1363.830 neg   661.637 | mix   821.035 | implied pi  0.251 | neg 10-31   658.368 11-06   655.574
+   days_28        test     8.519 | pos    12.390 neg     7.592 | mix     8.681 | implied pi  0.193 | neg 10-31     7.693 11-06     7.441
+   h_last         test   121.403 | pos    66.019 neg   123.066 | mix   110.116 | implied pi  0.029 | neg 10-31   116.671 11-06   133.805
+   active_frac    test     0.303 | pos     0.445 neg     0.274 | mix     0.313 | implied pi  0.170 | neg 10-31     0.278 11-06     0.266
+   sess_per_day   test     0.310 | pos     0.499 neg     0.278 | mix     0.328 | implied pi  0.147 | neg 10-31     0.284 11-06     0.268
+   hz_all         test     0.006 | pos     0.011 neg     0.005 | mix     0.007 | implied pi  0.196 | neg 10-31     0.006 11-06     0.005
+   risk_per_day   test     0.981 | pos     1.560 neg     0.864 | mix     1.022 | implied pi  0.167 | neg 10-31     0.880 11-06     0.835
+   llr_adh        test    -8.781 | pos    -8.295 neg    -6.430 | mix    -6.853 | implied pi  1.260 | neg 10-31    -6.187 11-06    -6.617
+   llr_happy      test   -17.185 | pos   -18.785 neg   -10.298 | mix   -12.224 | implied pi  0.812 | neg 10-31    -9.598 11-06   -10.833
+   llr_angry      test   -11.290 | pos   -12.214 neg    -7.343 | mix    -8.449 | implied pi  0.810 | neg 10-31    -6.964 11-06    -7.622
+   n_all          test  1390.535 | pos  1548.336 neg   761.431 | mix   940.058 | implied pi  0.799 | neg 10-31   698.626 11-06   808.143
+   raw_lr         test    -2.946 | pos    -2.306 neg    -3.123 | mix    -2.938 | implied pi  0.217 | neg 10-31    -3.113 11-06    -3.146
+   raw_lgb_logit  test    -3.355 | pos    -2.349 neg    -3.186 | mix    -2.996 | implied pi -0.202 | neg 10-31    -3.176 11-06    -3.204
+ block 1: test n 243, pseudo-test rows 4930 (pos 1242)
+   paid           test     0.539 | pos     0.513 neg     0.507 | mix     0.510 | implied pi  5.713 | neg 10-31     0.506 11-06     0.527
+   span           test    49.187 | pos    32.475 neg    32.796 | mix    32.619 | implied pi -51.071 | neg 10-31    29.865 11-06    35.824
+   tenure         test    84.185 | pos    69.456 neg    70.650 | mix    69.993 | implied pi -11.341 | neg 10-31    67.575 11-06    73.609
+   n_7            test   102.432 | pos   122.941 neg    87.584 | mix   107.030 | implied pi  0.420 | neg 10-31    93.380 11-06    79.891
+   n_28           test   386.885 | pos   494.615 neg   319.623 | mix   415.869 | implied pi  0.384 | neg 10-31   335.673 11-06   293.350
+   days_28        test     5.547 | pos     6.977 neg     4.717 | mix     5.960 | implied pi  0.367 | neg 10-31     4.901 11-06     4.406
+   h_last         test   152.245 | pos   115.766 neg   171.374 | mix   140.789 | implied pi  0.344 | neg 10-31   164.972 11-06   187.911
+   active_frac    test     0.214 | pos     0.261 neg     0.172 | mix     0.221 | implied pi  0.471 | neg 10-31     0.177 11-06     0.165
+   sess_per_day   test     0.208 | pos     0.268 neg     0.166 | mix     0.222 | implied pi  0.409 | neg 10-31     0.171 11-06     0.158
+   hz_all         test     0.007 | pos     0.009 neg     0.005 | mix     0.007 | implied pi  0.475 | neg 10-31     0.006 11-06     0.005
+   risk_per_day   test     1.201 | pos     1.551 neg     0.926 | mix     1.270 | implied pi  0.441 | neg 10-31     0.980 11-06     0.838
+   llr_adh        test     6.055 | pos     5.265 neg     2.287 | mix     3.925 | implied pi  1.265 | neg 10-31     2.128 11-06     2.254
+   llr_happy      test   -12.245 | pos   -10.654 neg    -7.448 | mix    -9.211 | implied pi  1.496 | neg 10-31    -7.131 11-06    -7.590
+   llr_angry      test    -4.998 | pos    -4.471 neg    -3.700 | mix    -4.124 | implied pi  1.683 | neg 10-31    -3.590 11-06    -3.779
+   n_all          test   678.292 | pos   589.208 neg   376.957 | mix   493.695 | implied pi  1.420 | neg 10-31   360.061 11-06   377.477
+   raw_lr         test    -1.010 | pos    -0.807 neg    -1.203 | mix    -0.985 | implied pi  0.488 | neg 10-31    -1.182 11-06    -1.248
+   raw_lgb_logit  test    -1.528 | pos    -0.899 neg    -1.431 | mix    -1.139 | implied pi -0.181 | neg 10-31    -1.429 11-06    -1.472
+ block 2: test n 300, pseudo-test rows 8598 (pos 906)
+   paid           test     0.407 | pos     0.472 neg     0.299 | mix     0.373 | implied pi  0.620 | neg 10-31     0.294 11-06     0.301
+   span           test    49.842 | pos    33.029 neg    32.819 | mix    32.908 | implied pi 81.119 | neg 10-31    29.876 11-06    35.789
+   tenure         test    86.565 | pos    71.135 neg    67.553 | mix    69.083 | implied pi  5.307 | neg 10-31    64.909 11-06    70.229
+   n_7            test   121.427 | pos   176.664 neg    95.779 | mix   130.317 | implied pi  0.317 | neg 10-31    95.625 11-06    91.400
+   n_28           test   486.230 | pos   660.852 neg   362.939 | mix   490.148 | implied pi  0.414 | neg 10-31   367.018 11-06   353.748
+   days_28        test     7.413 | pos     9.841 neg     6.140 | mix     7.721 | implied pi  0.344 | neg 10-31     6.235 11-06     5.964
+   h_last         test   130.113 | pos    84.334 neg   134.001 | mix   112.793 | implied pi  0.078 | neg 10-31   124.358 11-06   148.887
+   active_frac    test     0.268 | pos     0.350 neg     0.222 | mix     0.276 | implied pi  0.365 | neg 10-31     0.225 11-06     0.213
+   sess_per_day   test     0.286 | pos     0.384 neg     0.231 | mix     0.297 | implied pi  0.358 | neg 10-31     0.236 11-06     0.221
+   hz_all         test     0.006 | pos     0.008 neg     0.005 | mix     0.006 | implied pi  0.398 | neg 10-31     0.005 11-06     0.005
+   risk_per_day   test     1.173 | pos     1.527 neg     0.955 | mix     1.199 | implied pi  0.381 | neg 10-31     0.974 11-06     0.916
+   llr_adh        test   -11.526 | pos    -9.641 neg    -7.550 | mix    -8.443 | implied pi  1.901 | neg 10-31    -7.260 11-06    -7.747
+   llr_happy      test   -13.773 | pos   -12.364 neg    -7.662 | mix    -9.670 | implied pi  1.300 | neg 10-31    -7.261 11-06    -8.004
+   llr_angry      test     5.351 | pos     4.245 neg     1.243 | mix     2.525 | implied pi  1.368 | neg 10-31     1.032 11-06     1.405
+   n_all          test   872.800 | pos   759.351 neg   427.476 | mix   569.186 | implied pi  1.342 | neg 10-31   395.482 11-06   449.077
+   raw_lr         test    -2.090 | pos    -1.697 neg    -2.271 | mix    -2.026 | implied pi  0.315 | neg 10-31    -2.247 11-06    -2.307
+   raw_lgb_logit  test    -2.490 | pos    -1.729 neg    -2.356 | mix    -2.088 | implied pi -0.214 | neg 10-31    -2.346 11-06    -2.381
+ block 3: test n 283, pseudo-test rows 11250 (pos 206)
+   paid           test     0.908 | pos     0.951 neg     0.909 | mix     0.912 | implied pi -0.012 | neg 10-31     0.899 11-06     0.914
+   span           test    49.742 | pos    32.791 neg    32.914 | mix    32.904 | implied pi -137.367 | neg 10-31    29.943 11-06    35.888
+   tenure         test    83.479 | pos    74.181 neg    68.300 | mix    68.765 | implied pi  2.581 | neg 10-31    65.960 11-06    70.632
+   n_7            test   215.572 | pos   277.602 neg   179.219 | mix   186.992 | implied pi  0.370 | neg 10-31   182.140 11-06   172.252
+   n_28           test   836.795 | pos  1218.320 neg   703.541 | mix   744.209 | implied pi  0.259 | neg 10-31   702.491 11-06   692.917
+   days_28        test     9.166 | pos    12.636 neg     8.240 | mix     8.587 | implied pi  0.211 | neg 10-31     8.249 11-06     8.113
+   h_last         test   106.963 | pos    70.769 neg   113.435 | mix   110.064 | implied pi  0.152 | neg 10-31   110.548 11-06   122.033
+   active_frac    test     0.342 | pos     0.451 neg     0.299 | mix     0.311 | implied pi  0.284 | neg 10-31     0.298 11-06     0.290
+   sess_per_day   test     0.374 | pos     0.525 neg     0.313 | mix     0.330 | implied pi  0.286 | neg 10-31     0.312 11-06     0.303
+   hz_all         test     0.005 | pos     0.006 neg     0.004 | mix     0.004 | implied pi  0.431 | neg 10-31     0.004 11-06     0.004
+   risk_per_day   test     0.788 | pos     0.920 neg     0.612 | mix     0.636 | implied pi  0.571 | neg 10-31     0.620 11-06     0.587
+   llr_adh        test    -4.654 | pos    -4.603 neg    -4.116 | mix    -4.155 | implied pi  1.104 | neg 10-31    -4.040 11-06    -4.161
+   llr_happy      test    16.847 | pos    15.452 neg     8.735 | mix     9.265 | implied pi  1.208 | neg 10-31     7.827 11-06     9.363
+   llr_angry      test   -11.244 | pos   -11.020 neg    -7.157 | mix    -7.463 | implied pi  1.058 | neg 10-31    -6.758 11-06    -7.419
+   n_all          test  1500.668 | pos  1437.316 neg   826.909 | mix   875.131 | implied pi  1.104 | neg 10-31   753.433 11-06   876.956
+   raw_lr         test    -4.015 | pos    -3.549 neg    -4.114 | mix    -4.069 | implied pi  0.175 | neg 10-31    -4.107 11-06    -4.143
+   raw_lgb_logit  test    -4.231 | pos    -3.593 neg    -4.052 | mix    -4.015 | implied pi -0.391 | neg 10-31    -4.055 11-06    -4.066
+
+(2) within-block AUC (S3-11) of the final blend and of the raw LR, by cut; and the global AUC
+  2018-10-08: blend 0.706 0.626 0.644 0.634 | global 0.773 | n_pos 435 310 163 31
+  2018-10-09: blend 0.716 0.621 0.648 0.621 | global 0.781 | n_pos 434 315 180 31
+  2018-10-10: blend 0.717 0.618 0.652 0.669 | global 0.778 | n_pos 428 291 166 32
+  2018-10-11: blend 0.716 0.604 0.667 0.697 | global 0.776 | n_pos 419 274 153 35
+  2018-10-12: blend 0.717 0.600 0.697 0.683 | global 0.778 | n_pos 415 268 143 34
+  2018-10-13: blend 0.727 0.607 0.696 0.678 | global 0.782 | n_pos 422 259 139 30
+  2018-10-14: blend 0.727 0.610 0.695 0.682 | global 0.787 | n_pos 429 275 143 26
+  2018-10-15: blend 0.717 0.617 0.683 0.685 | global 0.781 | n_pos 459 284 151 27
+  2018-10-16: blend 0.717 0.598 0.696 0.688 | global 0.781 | n_pos 470 290 151 27
+  2018-10-17: blend 0.719 0.597 0.689 0.696 | global 0.780 | n_pos 463 275 146 26
+  2018-10-18: blend 0.712 0.602 0.677 0.701 | global 0.775 | n_pos 451 257 136 25
+  2018-10-19: blend 0.720 0.610 0.678 0.768 | global 0.781 | n_pos 449 255 138 26
+  2018-10-20: blend 0.720 0.619 0.678 0.806 | global 0.779 | n_pos 465 247 131 23
+  2018-10-21: blend 0.713 0.619 0.676 0.761 | global 0.774 | n_pos 479 251 137 25
+  2018-10-22: blend 0.718 0.646 0.680 0.761 | global 0.773 | n_pos 501 244 151 28
+  2018-10-23: blend 0.723 0.653 0.672 0.744 | global 0.773 | n_pos 508 238 151 31
+  2018-10-24: blend 0.722 0.658 0.673 0.752 | global 0.772 | n_pos 495 222 147 31
+  2018-10-25: blend 0.721 0.662 0.656 0.747 | global 0.766 | n_pos 482 204 136 32
+  2018-10-26: blend 0.715 0.656 0.678 0.751 | global 0.765 | n_pos 465 192 134 31
+  2018-10-27: blend 0.724 0.677 0.692 0.739 | global 0.772 | n_pos 458 193 133 34
+  2018-10-28: blend 0.723 0.683 0.691 0.721 | global 0.774 | n_pos 478 205 144 35
+  2018-10-29: blend 0.724 0.670 0.697 0.713 | global 0.771 | n_pos 510 206 146 37
+  2018-10-30: blend 0.729 0.671 0.695 0.712 | global 0.771 | n_pos 501 197 142 36
+  2018-10-31: blend 0.727 0.672 0.691 0.712 | global 0.767 | n_pos 486 182 135 37
+  2018-11-01: blend 0.735 0.672 0.697 0.711 | global 0.772 | n_pos 472 169 132 34
+  2018-11-02: blend 0.737 0.651 0.702 0.679 | global 0.775 | n_pos 459 169 122 29
+  2018-11-03: blend 0.743 0.651 0.721 0.691 | global 0.785 | n_pos 445 172 116 24
+  2018-11-04: blend 0.735 0.665 0.705 0.672 | global 0.778 | n_pos 459 175 127 27
+  2018-11-05: blend 0.740 0.675 0.726 0.665 | global 0.785 | n_pos 482 186 132 27
+  2018-11-06: blend 0.738 0.686 0.707 0.666 | global 0.783 | n_pos 486 189 142 28
+
+(3) mean raw LR score by cut, block x class (S3-11) -- and the test block mean
+  block 0: 10-08 -2.43/-3.16 | 10-11 -2.37/-3.16 | 10-14 -2.38/-3.18 | 10-17 -2.41/-3.18 | 10-20 -2.36/-3.13 | 10-23 -2.38/-3.15 | 10-26 -2.36/-3.10 | 10-29 -2.36/-3.12 | 11-01 -2.29/-3.11 | 11-04 -2.31/-3.13 || test -2.95 (sd 0.92)
+  block 1: 10-08 -0.66/-0.97 | 10-11 -0.74/-1.00 | 10-14 -0.80/-1.08 | 10-17 -0.79/-1.07 | 10-20 -0.72/-1.07 | 10-23 -0.72/-1.13 | 10-26 -0.70/-1.11 | 10-29 -0.74/-1.17 | 11-01 -0.77/-1.18 | 11-04 -0.81/-1.21 || test -1.01 (sd 0.67)
+  block 2: 10-08 -1.68/-2.17 | 10-11 -1.61/-2.19 | 10-14 -1.61/-2.24 | 10-17 -1.64/-2.24 | 10-20 -1.67/-2.23 | 10-23 -1.70/-2.24 | 10-26 -1.68/-2.21 | 10-29 -1.67/-2.24 | 11-01 -1.68/-2.24 | 11-04 -1.72/-2.28 || test -2.09 (sd 0.83)
+  block 3: 10-08 -3.69/-4.07 | 10-11 -3.50/-4.10 | 10-14 -3.55/-4.13 | 10-17 -3.54/-4.15 | 10-20 -3.14/-4.11 | 10-23 -3.47/-4.15 | 10-26 -3.34/-4.10 | 10-29 -3.48/-4.12 | 11-01 -3.49/-4.10 | 11-04 -3.59/-4.11 || test -4.01 (sd 0.87)
+
+(4) score-mixture ML estimate of pi_b (test users in each eval cut frame)
+  block 0: per eval cut 0.027 0.019 0.017 0.028 0.051 0.060 0.068 | mean 0.039 | mean 95% interval [0.006, 0.087] | lead 0.227
+  block 1: per eval cut 0.055 0.032 0.001 0.001 0.021 0.188 0.153 | mean 0.064 | mean 95% interval [0.001, 0.280] | lead 0.550
+  block 2: per eval cut 0.212 0.196 0.161 0.179 0.242 0.228 0.251 | mean 0.210 | mean 95% interval [0.075, 0.358] | lead 0.427
+  block 3: per eval cut 0.074 0.079 0.044 0.024 0.048 0.082 0.049 | mean 0.057 | mean 95% interval [0.001, 0.163] | lead 0.079
+  raw-LR-only mixture (pseudo-test LR densities, test LR values):
+    block 0: 0.164 0.148 0.171 0.162 0.170 0.217 0.208 | mean 0.177
+    block 1: 0.262 0.306 0.381 0.392 0.429 0.462 0.450 | mean 0.383
+    block 2: 0.238 0.214 0.169 0.204 0.279 0.303 0.320 | mean 0.247
+    block 3: 0.153 0.169 0.136 0.107 0.087 0.184 0.201 | mean 0.148

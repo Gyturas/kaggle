@@ -1,0 +1,20 @@
+shift_song (39 feats)                    AUC S3 0.7611 S1 0.7830 | acc S3 (pi=q=.35/.40/.45) 0.7197 0.7073 0.6992 mean 0.7088
+   + 0.5 base blend                      AUC S3 0.7612 S1 0.7841 | acc S3 (pi=q=.35/.40/.45) 0.7198 0.7081 0.7009 mean 0.7096
+   shift metrics song              eval AUC S3 0.7611 S1 0.7830 acc 0.7088 tw 0.7531 | late(y7) S3 0.7396 S1 0.7839 tw 0.7339 | 24s
+   test: Spearman with l4x 0.9980 | OOF Spearman with l4x 0.9972
+   top 0.35: test labels that change vs l4x 0.016 (46 users)
+   top 0.40: test labels that change vs l4x 0.016 (46 users)
+   top 0.45: test labels that change vs l4x 0.021 (60 users)
+   q=.40 light test users: share labelled 1 new 0.131 ref 0.131 | labels changed 0.004
+   q=.40 mid   test users: share labelled 1 new 0.329 ref 0.329 | labels changed 0.025
+   q=.40 heavy test users: share labelled 1 new 0.740 ref 0.740 | labels changed 0.019
+shift_pp (33 feats)                      AUC S3 0.7606 S1 0.7825 | acc S3 (pi=q=.35/.40/.45) 0.7215 0.7088 0.6977 mean 0.7093
+   + 0.5 base blend                      AUC S3 0.7610 S1 0.7839 | acc S3 (pi=q=.35/.40/.45) 0.7199 0.7082 0.7004 mean 0.7095
+   shift metrics pp                eval AUC S3 0.7606 S1 0.7825 acc 0.7093 tw 0.7528 | late(y7) S3 0.7387 S1 0.7830 tw 0.7334 | 41s
+   test: Spearman with l4x 0.9995 | OOF Spearman with l4x 0.9996
+   top 0.35: test labels that change vs l4x 0.009 (26 users)
+   top 0.40: test labels that change vs l4x 0.010 (28 users)
+   top 0.45: test labels that change vs l4x 0.010 (28 users)
+   q=.40 light test users: share labelled 1 new 0.134 ref 0.131 | labels changed 0.005
+   q=.40 mid   test users: share labelled 1 new 0.324 ref 0.329 | labels changed 0.013
+   q=.40 heavy test users: share labelled 1 new 0.742 ref 0.740 | labels changed 0.010

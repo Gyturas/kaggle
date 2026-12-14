@@ -1,0 +1,6 @@
+lgb smooth ym14 400 rounds               AUC S3 0.7513 S1 0.7760 | acc S3 (pi=q=.35/.40/.45) 0.7090 0.6973 0.6918 mean 0.6994
+   + 0.5 base blend                      AUC S3 0.7558 S1 0.7800 | acc S3 (pi=q=.35/.40/.45) 0.7133 0.7018 0.6967 mean 0.7039
+                                         wins vs ref on 0/7 cuts | 1669s
+lgb smooth ym14 700 rounds               AUC S3 0.7493 S1 0.7739 | acc S3 (pi=q=.35/.40/.45) 0.7085 0.6977 0.6910 mean 0.6991
+   + 0.5 base blend                      AUC S3 0.7551 S1 0.7793 | acc S3 (pi=q=.35/.40/.45) 0.7128 0.7021 0.6974 mean 0.7041
+                                         wins vs ref on 0/7 cuts | 1670s

@@ -1,0 +1,7 @@
+S3-10 design (10-day labels / activity), pi .26
+ref_blend              eval AUC 0.7753 bacc@.38 0.7075 best 0.7075 (q 0.38) | held-out AUC 0.7730 bacc@.38 0.7077
+blend_b11_lgbym11      eval AUC 0.7748 bacc@.38 0.7069 best 0.7069 (q 0.38) | held-out AUC 0.7734 bacc@.38 0.7087
+blend_b11_lgbym11_ns   eval AUC 0.7749 bacc@.38 0.7069 best 0.7069 (q 0.38) | held-out AUC 0.7736 bacc@.38 0.7083
+lr_ref14               eval AUC 0.7750 bacc@.38 0.7045 best 0.7059 (q 0.37) | held-out AUC 0.7743 bacc@.38 0.7078
+lr_b11                 eval AUC 0.7748 bacc@.38 0.7047 best 0.7065 (q 0.36) | held-out AUC 0.7745 bacc@.38 0.7078
+lr_c11s3               eval AUC 0.7746 bacc@.38 0.7036 best 0.7059 (q 0.41) | held-out AUC 0.7762 bacc@.38 0.7054

@@ -1,0 +1,14 @@
+model audit: block-2 gain of 0.65 -> 0.75 (x1e4) and block-2 best share, by pi_2 (overall share .25)
+  pi_2 0.330: early -10.0 best 0.53 (gain at best +10.1) | mid -11.4 best 0.67 (gain at best  +0.5) | late  -7.3 best 0.60 (gain at best +12.3) | all  -9.9 best 0.60 (gain at best  +4.2)
+  pi_2 0.370: early  -1.7 best 0.87 (gain at best  +5.0) | mid  +1.0 best 0.68 (gain at best  +6.7) | late  +5.1 best 0.73 (gain at best  +9.8) | all  +0.9 best 0.73 (gain at best  +3.8)
+  pi_2 0.400: early  +2.8 best 0.89 (gain at best +19.9) | mid +10.2 best 0.91 (gain at best +14.8) | late +12.4 best 0.85 (gain at best +16.5) | all  +7.8 best 0.90 (gain at best +13.5)
+  pi_2 0.427: early  +9.4 best 0.99 (gain at best +33.9) | mid +19.1 best 0.91 (gain at best +32.7) | late +19.7 best 0.86 (gain at best +26.4) | all +15.4 best 0.91 (gain at best +29.2)
+  pi_2 0.460: early +19.9 best 0.99 (gain at best +61.6) | mid +24.8 best 0.95 (gain at best +52.2) | late +29.1 best 0.86 (gain at best +46.4) | all +23.9 best 0.93 (gain at best +49.6)
+model oof9: block-2 gain of 0.65 -> 0.75 (x1e4) and block-2 best share, by pi_2 (overall share .25)
+  pi_2 0.330: early  -9.1 best 0.53 (gain at best  +9.0) | mid  -5.7 best 0.68 (gain at best  +5.4) | late  -5.4 best 0.60 (gain at best  +7.7) | all  -6.8 best 0.60 (gain at best  +5.5)
+  pi_2 0.370: early  -0.7 best 0.87 (gain at best  +1.9) | mid  +5.4 best 0.72 (gain at best  +9.3) | late  +5.8 best 0.74 (gain at best  +6.2) | all  +3.3 best 0.74 (gain at best  +4.4)
+  pi_2 0.400: early  +5.0 best 0.88 (gain at best +17.1) | mid +13.4 best 0.91 (gain at best +18.2) | late +14.9 best 0.75 (gain at best +14.9) | all +10.8 best 0.91 (gain at best +12.7)
+  pi_2 0.427: early +12.2 best 0.99 (gain at best +36.1) | mid +19.3 best 0.93 (gain at best +33.4) | late +20.3 best 0.85 (gain at best +24.5) | all +17.0 best 0.91 (gain at best +28.3)
+  pi_2 0.460: early +22.3 best 0.99 (gain at best +65.4) | mid +31.7 best 0.93 (gain at best +58.2) | late +24.1 best 0.85 (gain at best +36.8) | all +26.0 best 0.91 (gain at best +50.0)
+b2-only file: labels 1133 | changed vs current 30 (all 0->1: True ) | all of them also flipped in the candidate: True | guest [0]
+per block labelled: [{'blk': 0, 'target': 651, 'len': 2077}, {'blk': 1, 'target': 243, 'len': 243}, {'blk': 2, 'target': 225, 'len': 300}, {'blk': 3, 'target': 14, 'len': 283}]

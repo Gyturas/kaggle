@@ -1,0 +1,80 @@
+users per block in the S3-11 table: {1: 1585, 2: 1886, 3: 2049}
+rep 0
+rep 200
+rep 400
+rep 600
+rep 800
+rep 1000
+rep 1200
+rep 1400
+rep 1600
+rep 1800
+
+--- point estimates (full data), total over blocks 1-3, x1 (bacc units)
+  make-up   late10: cand-file +0.0027 (b1 +0.0003 b2 +0.0017 b3 +0.0007) | b2-only +0.0017 | band precision b1 0.187 b2 0.324 b3 0.160 (break-even 0.260)
+  make-up   ho    : cand-file +0.0010 (b1 +0.0003 b2 +0.0007 b3 -0.0001) | b2-only +0.0007 | band precision b1 0.185 b2 0.288 b3 0.271 (break-even 0.260)
+  make-up   early : cand-file +0.0007 (b1 -0.0003 b2 +0.0009 b3 +0.0001) | b2-only +0.0009 | band precision b1 0.335 b2 0.294 b3 0.248 (break-even 0.260)
+  make-up   mid   : cand-file +0.0009 (b1 -0.0009 b2 +0.0016 b3 +0.0002) | b2-only +0.0016 | band precision b1 0.461 b2 0.320 b3 0.236 (break-even 0.260)
+  make-up   all   : cand-file +0.0014 (b1 -0.0003 b2 +0.0014 b3 +0.0003) | b2-only +0.0014 | band precision b1 0.332 b2 0.312 b3 0.217 (break-even 0.260)
+  hazard    late10: cand-file +0.0029 (b1 +0.0003 b2 +0.0020 b3 +0.0007) | b2-only +0.0020 | band precision b1 0.193 b2 0.324 b3 0.160 (break-even 0.252)
+  hazard    ho    : cand-file +0.0011 (b1 +0.0003 b2 +0.0010 b3 -0.0001) | b2-only +0.0010 | band precision b1 0.194 b2 0.288 b3 0.271 (break-even 0.252)
+  hazard    early : cand-file +0.0008 (b1 -0.0004 b2 +0.0012 b3 +0.0000) | b2-only +0.0012 | band precision b1 0.346 b2 0.295 b3 0.248 (break-even 0.252)
+  hazard    mid   : cand-file +0.0010 (b1 -0.0010 b2 +0.0019 b3 +0.0001) | b2-only +0.0019 | band precision b1 0.471 b2 0.322 b3 0.236 (break-even 0.252)
+  hazard    all   : cand-file +0.0015 (b1 -0.0004 b2 +0.0017 b3 +0.0003) | b2-only +0.0017 | band precision b1 0.341 b2 0.313 b3 0.217 (break-even 0.252)
+  mid-range late10: cand-file +0.0026 (b1 +0.0002 b2 +0.0016 b3 +0.0008) | b2-only +0.0016 | band precision b1 0.200 b2 0.316 b3 0.152 (break-even 0.256)
+  mid-range ho    : cand-file +0.0011 (b1 +0.0002 b2 +0.0009 b3 +0.0000) | b2-only +0.0009 | band precision b1 0.205 b2 0.288 b3 0.254 (break-even 0.256)
+  mid-range early : cand-file +0.0004 (b1 -0.0005 b2 +0.0007 b3 +0.0001) | b2-only +0.0007 | band precision b1 0.360 b2 0.283 b3 0.236 (break-even 0.256)
+  mid-range mid   : cand-file +0.0005 (b1 -0.0010 b2 +0.0014 b3 +0.0002) | b2-only +0.0014 | band precision b1 0.483 b2 0.306 b3 0.228 (break-even 0.256)
+  mid-range all   : cand-file +0.0011 (b1 -0.0004 b2 +0.0012 b3 +0.0003) | b2-only +0.0012 | band precision b1 0.353 b2 0.301 b3 0.208 (break-even 0.256)
+
+--- bootstrap, fixed candidate vs file (in-bag = all resampled users)
+  make-up   late10: cand-file mean +0.0024 sd 0.0016 90% [-0.0003, +0.0051] P>0 0.93
+  make-up   ho    : cand-file mean +0.0012 sd 0.0021 90% [-0.0022, +0.0047] P>0 0.72
+  make-up   early : cand-file mean +0.0007 sd 0.0012 90% [-0.0012, +0.0028] P>0 0.72
+  make-up   mid   : cand-file mean +0.0012 sd 0.0015 90% [-0.0013, +0.0038] P>0 0.78
+  make-up   all   : cand-file mean +0.0014 sd 0.0009 90% [-0.0001, +0.0028] P>0 0.93
+  hazard    late10: cand-file mean +0.0025 sd 0.0017 90% [-0.0002, +0.0053] P>0 0.93
+  hazard    ho    : cand-file mean +0.0013 sd 0.0022 90% [-0.0021, +0.0049] P>0 0.73
+  hazard    early : cand-file mean +0.0009 sd 0.0012 90% [-0.0012, +0.0030] P>0 0.75
+  hazard    mid   : cand-file mean +0.0014 sd 0.0016 90% [-0.0013, +0.0041] P>0 0.80
+  hazard    all   : cand-file mean +0.0015 sd 0.0009 90% [+0.0000, +0.0030] P>0 0.95
+  pi drawn  late10: cand-file mean +0.0023 sd 0.0017 90% [-0.0005, +0.0052] P>0 0.90
+        block 1: mean +0.0002 sd 0.0006 90% [-0.0010, +0.0011] P>0 0.65 | band precision mean 0.213 90% [0.020, 0.470]
+        block 2: mean +0.0015 sd 0.0015 90% [-0.0009, +0.0040] P>0 0.83 | band precision mean 0.304 90% [0.219, 0.394]
+        block 3: mean +0.0006 sd 0.0006 90% [-0.0004, +0.0016] P>0 0.86 | band precision mean 0.162 90% [0.035, 0.305]
+        b2-only: mean +0.0015 sd 0.0015 90% [-0.0009, +0.0040] P>0 0.83
+  pi drawn  ho    : cand-file mean +0.0012 sd 0.0022 90% [-0.0023, +0.0049] P>0 0.72
+  pi drawn  early : cand-file mean +0.0006 sd 0.0014 90% [-0.0017, +0.0028] P>0 0.67
+        block 1: mean -0.0005 sd 0.0004 90% [-0.0011, +0.0001] P>0 0.11 | band precision mean 0.357 90% [0.219, 0.499]
+        block 2: mean +0.0009 sd 0.0011 90% [-0.0010, +0.0029] P>0 0.79 | band precision mean 0.283 90% [0.215, 0.352]
+        block 3: mean +0.0002 sd 0.0007 90% [-0.0010, +0.0012] P>0 0.64 | band precision mean 0.224 90% [0.086, 0.390]
+        b2-only: mean +0.0009 sd 0.0011 90% [-0.0010, +0.0029] P>0 0.79
+  pi drawn  mid   : cand-file mean +0.0011 sd 0.0018 90% [-0.0018, +0.0040] P>0 0.71
+  pi drawn  all   : cand-file mean +0.0013 sd 0.0011 90% [-0.0006, +0.0032] P>0 0.86
+        block 1: mean -0.0005 sd 0.0004 90% [-0.0011, +0.0002] P>0 0.12 | band precision mean 0.351 90% [0.215, 0.499]
+        block 2: mean +0.0014 sd 0.0010 90% [-0.0002, +0.0030] P>0 0.91 | band precision mean 0.299 90% [0.242, 0.356]
+        block 3: mean +0.0004 sd 0.0005 90% [-0.0004, +0.0011] P>0 0.80 | band precision mean 0.197 90% [0.105, 0.307]
+        b2-only: mean +0.0014 sd 0.0010 90% [-0.0002, +0.0030] P>0 0.91
+
+--- nested OOB: shares tuned on in-bag eval cuts (make-up pi), scored on out-of-bag users with drawn pi
+  tuned shares mean [0.954, 0.803, 0.015] 5-95% [0.92, 0.64, 0.0] [1.0, 0.92, 0.06]
+  late10 tuned  -file: mean -0.0000 sd 0.0030 90% [-0.0055, +0.0045] P>0 0.53
+  late10 shrunk -file: mean +0.0009 sd 0.0020 90% [-0.0023, +0.0044] P>0 0.68
+  late10 cand   -file: mean +0.0022 sd 0.0022 90% [-0.0015, +0.0058] P>0 0.84
+  late10 b2only -file: mean +0.0014 sd 0.0019 90% [-0.0018, +0.0046] P>0 0.77
+  ho     tuned  -file: mean -0.0012 sd 0.0040 90% [-0.0082, +0.0047] P>0 0.39
+  ho     shrunk -file: mean -0.0000 sd 0.0026 90% [-0.0042, +0.0045] P>0 0.48
+  ho     cand   -file: mean +0.0012 sd 0.0028 90% [-0.0034, +0.0060] P>0 0.66
+  ho     b2only -file: mean +0.0010 sd 0.0024 90% [-0.0028, +0.0051] P>0 0.64
+  early  tuned  -file: mean +0.0000 sd 0.0029 90% [-0.0045, +0.0048] P>0 0.48
+  early  shrunk -file: mean +0.0001 sd 0.0016 90% [-0.0025, +0.0028] P>0 0.52
+  early  cand   -file: mean +0.0006 sd 0.0017 90% [-0.0024, +0.0035] P>0 0.64
+  early  b2only -file: mean +0.0009 sd 0.0014 90% [-0.0015, +0.0033] P>0 0.72
+  mid    tuned  -file: mean -0.0007 sd 0.0031 90% [-0.0059, +0.0043] P>0 0.41
+  mid    shrunk -file: mean +0.0004 sd 0.0020 90% [-0.0028, +0.0038] P>0 0.56
+  mid    cand   -file: mean +0.0010 sd 0.0022 90% [-0.0026, +0.0047] P>0 0.68
+  mid    b2only -file: mean +0.0016 sd 0.0018 90% [-0.0013, +0.0045] P>0 0.81
+  all    tuned  -file: mean -0.0002 sd 0.0023 90% [-0.0042, +0.0034] P>0 0.47
+  all    shrunk -file: mean +0.0005 sd 0.0013 90% [-0.0016, +0.0028] P>0 0.62
+  all    cand   -file: mean +0.0012 sd 0.0014 90% [-0.0011, +0.0035] P>0 0.80
+  all    b2only -file: mean +0.0013 sd 0.0012 90% [-0.0007, +0.0032] P>0 0.86

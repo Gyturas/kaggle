@@ -1,0 +1,10 @@
+$ python r4_audit_blend.py audit_blend_lr7_lgb3
+audit_lr30_l4chxp                        AUC S3 0.7848 S1 0.8034 | acc S3 (pi=q=.35/.40/.45) 0.7351 0.7245 0.7157 mean 0.7251
+audit_lr30_ch                            AUC S3 0.7833 S1 0.8026 | acc S3 (pi=q=.35/.40/.45) 0.7332 0.7227 0.7146 mean 0.7235
+audit_lgb60_chunk                        AUC S3 0.7796 S1 0.8008 | acc S3 (pi=q=.35/.40/.45) 0.7313 0.7233 0.7163 mean 0.7237
+base_r2blend                             AUC S3 0.7585 S1 0.7822 | acc S3 (pi=q=.35/.40/.45) 0.7145 0.7044 0.7008 mean 0.7066
+latent_lr30_l4x                          AUC S3 0.7605 S1 0.7823 | acc S3 (pi=q=.35/.40/.45) 0.7212 0.7081 0.6979 mean 0.7091
+audit_blend_lr_lgb                       AUC S3 0.7840 S1 0.8040 | acc S3 (pi=q=.35/.40/.45) 0.7361 0.7262 0.7185 mean 0.7269
+audit_blend_lr7_lgb3                     AUC S3 0.7848 S1 0.8043 | acc S3 (pi=q=.35/.40/.45) 0.7362 0.7250 0.7179 mean 0.7264
+saved audit_blend_lr7_lgb3
+audit_blend_lr_lgb_base                  AUC S3 0.7815 S1 0.8028 | acc S3 (pi=q=.35/.40/.45) 0.7325 0.7225 0.7156 mean 0.7235

@@ -1,0 +1,133 @@
+{
+ "groups": {
+  "run": [
+   "ch_1",
+   "ch_2",
+   "ch_3",
+   "chp_1",
+   "chp_2",
+   "chp_3"
+  ],
+  "latent": [
+   "pp_adh",
+   "llr_adh",
+   "pp_happy",
+   "llr_happy",
+   "llr_angry",
+   "pp_angry",
+   "pp_l4_1",
+   "pp_l4_2",
+   "pp_l4_3",
+   "llr_l4_1",
+   "llr_l4_2",
+   "llr_l4_3",
+   "pp_l4xp_1",
+   "pp_l4xp_2",
+   "pp_l4xp_3"
+  ],
+  "hazard": [
+   "hz_all",
+   "hz_28",
+   "hz_per100",
+   "hz_14",
+   "risk_per_day",
+   "risk_28"
+  ],
+  "pages": [
+   "z_ad",
+   "oep_up",
+   "oe_ad",
+   "oep_ad",
+   "down_28",
+   "r_down_all",
+   "oef_down",
+   "oef_ad",
+   "z_down",
+   "oe_down"
+  ],
+  "activity": [
+   "sess_per_day",
+   "active_frac",
+   "s_gap_mean",
+   "s_gap_med",
+   "s_n_mean",
+   "s_dur_mean",
+   "hour_mean"
+  ],
+  "paid": [
+   "paid"
+  ]
+ },
+ "results": {
+  "full": {
+   "n_feats": 45,
+   "auc_s3": 0.7847996921311458,
+   "auc_s1": 0.8034063045808374
+  },
+  "only_run_paid": {
+   "n_feats": 7,
+   "auc_s3": 0.7142864298211611,
+   "auc_s1": 0.7164081469548682
+  },
+  "no_run": {
+   "n_feats": 39,
+   "auc_s3": 0.7604731283035531,
+   "auc_s1": 0.7823395399212812
+  },
+  "no_latent": {
+   "n_feats": 30,
+   "auc_s3": 0.7851761856730902,
+   "auc_s1": 0.8037165957437651
+  },
+  "no_hazard": {
+   "n_feats": 39,
+   "auc_s3": 0.784550684722529,
+   "auc_s1": 0.8027894290411551
+  },
+  "no_pages": {
+   "n_feats": 35,
+   "auc_s3": 0.784679464520577,
+   "auc_s1": 0.8032702181604853
+  },
+  "no_activity": {
+   "n_feats": 38,
+   "auc_s3": 0.7766555775841347,
+   "auc_s1": 0.7940332098007531
+  },
+  "no_paid": {
+   "n_feats": 44,
+   "auc_s3": 0.7801332365919667,
+   "auc_s1": 0.7986048470966196
+  },
+  "only_run": {
+   "n_feats": 6,
+   "auc_s3": 0.6527723371019641,
+   "auc_s1": 0.6499810807415775
+  },
+  "only_latent": {
+   "n_feats": 15,
+   "auc_s3": 0.737384705906799,
+   "auc_s1": 0.756306480989541
+  },
+  "only_hazard": {
+   "n_feats": 6,
+   "auc_s3": 0.7145311979849165,
+   "auc_s1": 0.7399605603653955
+  },
+  "only_pages": {
+   "n_feats": 10,
+   "auc_s3": 0.7256378986869331,
+   "auc_s1": 0.7483242741304281
+  },
+  "only_activity": {
+   "n_feats": 7,
+   "auc_s3": 0.6696295030009439,
+   "auc_s1": 0.7065296164145173
+  },
+  "only_paid": {
+   "n_feats": 1,
+   "auc_s3": 0.5678686575172206,
+   "auc_s1": 0.5805448829302506
+  }
+ }
+}

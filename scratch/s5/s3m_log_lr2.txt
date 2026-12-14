@@ -1,0 +1,6 @@
+e14song: feats song (45), label y14, C 0.01, train rows per fold ~362908
+e14song                            S3-11 eval: AUC 0.7779 bacc@.38 0.7065 best 0.7080 (q 0.35) | held-out: AUC 0.7776 bacc@.38 0.7094 best 0.7095 (q 0.39) | S3-14: AUC 0.7852 bacc@.38 0.7122 | 14s
+e11song: feats song (45), label y11, C 0.01, train rows per fold ~362908
+e11song                            S3-11 eval: AUC 0.7778 bacc@.38 0.7065 best 0.7085 (q 0.36) | held-out: AUC 0.7777 bacc@.38 0.7094 best 0.7102 (q 0.40) | S3-14: AUC 0.7851 bacc@.38 0.7131 | 27s
+e11songl4: feats songl4 (45), label y11, C 0.01, train rows per fold ~362908
+e11songl4                          S3-11 eval: AUC 0.7778 bacc@.38 0.7069 best 0.7088 (q 0.35) | held-out: AUC 0.7778 bacc@.38 0.7095 best 0.7111 (q 0.40) | S3-14: AUC 0.7850 bacc@.38 0.7132 | 40s

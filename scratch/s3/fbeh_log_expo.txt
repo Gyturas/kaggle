@@ -1,0 +1,4 @@
+logs end 2018-11-20 00:00:00 18 s
+target: mean H 0.0683 mean tobs 12.78 20 s
+X (559668, 333) 24 s
+fold 0 451 s

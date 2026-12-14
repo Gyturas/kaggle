@@ -1,0 +1,21 @@
+$ python report/make_figs.py
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.
+findfont: Failed to find font weight normal for Hiragino Sans GB, now using 300.
+saved report/fig_runs.svg, fig_metric.svg, fig_qcurve.svg
+$ bash report/make_pdf.sh
+[94289:15998827:1208/215208.290066:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[94289:15998827:1208/215208.291715:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[94290:15998812:1208/215208.293006:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[94289:15998827:1208/215208.295330:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[94289:15998827:1208/215208.295480:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[94290:15998812:1208/215208.318188:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+Trying to load the allocator multiple times. This is *not* supported.
+[94290:15998812:1208/215208.358030:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[94290:15998812:1208/215208.358315:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[94290:15998812:1208/215208.386947:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[94290:15998812:1208/215208.387588:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -202
+[94289:15998827:1208/215208.487444:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+1626572 bytes written to file <项目目录>/repro_run/report/.print_tmp.pdf
+-rw-r--r--@ 1 yilinzhou  staff  1626572 Dec  8 21:52 <项目目录>/repro_run/report/流失预测方法说明.pdf

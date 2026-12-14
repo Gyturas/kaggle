@@ -1,0 +1,2 @@
+song iw clip5.0 C=0.01 [N]         eval AUC S3 0.7603 S1 0.7823 acc 0.7069 tw 0.7527 | late(y7) S3 0.7375 S1 0.7820 tw 0.7323 | 36s
+song iw clip5.0 C=0.01 [T]         eval AUC S3 0.7587 S1 0.7802 acc 0.7069 tw 0.7512 | late(y7) S3 0.7382 S1 0.7813 tw 0.7321 | 36s

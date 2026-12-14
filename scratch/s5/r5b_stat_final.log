@@ -1,0 +1,30 @@
+(1) final-model OOF: point (make-up pi) and bootstrap (pi drawn, B=1000)
+  early 10-08..10-19   cand  -file: point +0.0002 (b1 -0.0005 b2 +0.0006 b3 +0.0000) | boot mean +0.0004 90% [-0.0019, +0.0027] P>0 0.62 | per-block P>0 0.08 0.78 0.58
+  early 10-08..10-19   b2only-file: point +0.0006 (b1 +0.0000 b2 +0.0006 b3 +0.0000) | boot mean +0.0009 90% [-0.0009, +0.0028] P>0 0.78 | per-block P>0 0.00 0.78 0.00
+  mid 10-20..10-30     cand  -file: point +0.0008 (b1 -0.0009 b2 +0.0016 b3 +0.0002) | boot mean +0.0006 90% [-0.0020, +0.0034] P>0 0.64 | per-block P>0 0.05 0.81 0.71
+  mid 10-20..10-30     b2only-file: point +0.0016 (b1 +0.0000 b2 +0.0016 b3 +0.0000) | boot mean +0.0012 90% [-0.0009, +0.0035] P>0 0.81 | per-block P>0 0.00 0.81 0.00
+  eval 10-31..11-06    cand  -file: point +0.0023 (b1 -0.0000 b2 +0.0016 b3 +0.0007) | boot mean +0.0022 90% [-0.0009, +0.0056] P>0 0.88 | per-block P>0 0.48 0.81 0.89
+  eval 10-31..11-06    b2only-file: point +0.0016 (b1 +0.0000 b2 +0.0016 b3 +0.0000) | boot mean +0.0015 90% [-0.0014, +0.0047] P>0 0.81 | per-block P>0 0.00 0.81 0.00
+  all 10-08..11-06     cand  -file: point +0.0009 (b1 -0.0005 b2 +0.0012 b3 +0.0002) | boot mean +0.0009 90% [-0.0011, +0.0028] P>0 0.79 | per-block P>0 0.04 0.86 0.77
+  all 10-08..11-06     b2only-file: point +0.0012 (b1 +0.0000 b2 +0.0012 b3 +0.0000) | boot mean +0.0011 90% [-0.0005, +0.0029] P>0 0.86 | per-block P>0 0.00 0.86 0.00
+
+(2) oof9: block gains at the corners of the pi ranges (overall share .24/.26), cand - file
+  pi1 0.50 pi2 0.37 pi3 0.05 (pi0 0.245): all cuts b1 -0.0002 b2 +0.0001 b3 +0.0008 total +0.0007 | late10 total +0.0017 (b2 +0.0003)
+  pi1 0.50 pi2 0.37 pi3 0.10 (pi0 0.238): all cuts b1 -0.0002 b2 +0.0001 b3 +0.0001 total -0.0001 | late10 total +0.0013 (b2 +0.0003)
+  pi1 0.50 pi2 0.46 pi3 0.05 (pi0 0.232): all cuts b1 -0.0002 b2 +0.0023 b3 +0.0008 total +0.0029 | late10 total +0.0035 (b2 +0.0021)
+  pi1 0.50 pi2 0.46 pi3 0.10 (pi0 0.225): all cuts b1 -0.0002 b2 +0.0023 b3 +0.0001 total +0.0022 | late10 total +0.0030 (b2 +0.0021)
+  pi1 0.65 pi2 0.37 pi3 0.05 (pi0 0.227): all cuts b1 -0.0007 b2 +0.0001 b3 +0.0008 total +0.0002 | late10 total +0.0013 (b2 +0.0003)
+  pi1 0.65 pi2 0.37 pi3 0.10 (pi0 0.220): all cuts b1 -0.0007 b2 +0.0001 b3 +0.0001 total -0.0006 | late10 total +0.0008 (b2 +0.0003)
+  pi1 0.65 pi2 0.46 pi3 0.05 (pi0 0.214): all cuts b1 -0.0007 b2 +0.0023 b3 +0.0008 total +0.0024 | late10 total +0.0031 (b2 +0.0021)
+  pi1 0.65 pi2 0.46 pi3 0.10 (pi0 0.207): all cuts b1 -0.0007 b2 +0.0023 b3 +0.0001 total +0.0016 | late10 total +0.0026 (b2 +0.0021)
+
+(3) realized-test difference: band precisions from the oof9 bootstrap (pi drawn), Bernoulli outcomes of the flipped users
+  precisions from late10: cand  -file realized on the full test: mean +0.0023 sd 0.0031 90% [-0.0029, +0.0073] P>0 0.74 P<0 0.26
+  precisions from late10: b2only-file realized on the full test: mean +0.0015 sd 0.0027 90% [-0.0030, +0.0062] P>0 0.70 P<0 0.30
+      (expected-value version of cand from band precisions: mean +0.0023)
+  precisions from early : cand  -file realized on the full test: mean +0.0007 sd 0.0029 90% [-0.0039, +0.0054] P>0 0.56 P<0 0.44
+  precisions from early : b2only-file realized on the full test: mean +0.0009 sd 0.0025 90% [-0.0031, +0.0052] P>0 0.62 P<0 0.38
+      (expected-value version of cand from band precisions: mean +0.0006)
+  precisions from all   : cand  -file realized on the full test: mean +0.0014 sd 0.0029 90% [-0.0030, +0.0062] P>0 0.65 P<0 0.35
+  precisions from all   : b2only-file realized on the full test: mean +0.0014 sd 0.0025 90% [-0.0024, +0.0058] P>0 0.70 P<0 0.30
+      (expected-value version of cand from band precisions: mean +0.0013)

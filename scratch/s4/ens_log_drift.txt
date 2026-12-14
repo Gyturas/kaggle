@@ -1,0 +1,9 @@
+ens_lr20_k_s1            Spearman score~feature OOF/test: pp_l4_1 -0.746/-0.764 pp_l4_2 -0.299/-0.366 pp_l4_3 -0.276/-0.283 llr_l4_3 -0.276/-0.283
+                         hz_all +0.793/+0.791 risk_per_day +0.758/+0.771 sess_per_day +0.659/+0.645 active_frac +0.678/+0.660 span +0.003/-0.024 n_all +0.684/+0.645
+ens_lr20_m_s1            Spearman score~feature OOF/test: pp_l4_1 -0.747/-0.747 pp_l4_2 -0.284/-0.348 pp_l4_3 -0.261/-0.264 llr_l4_3 -0.261/-0.264
+                         hz_all +0.785/+0.777 risk_per_day +0.750/+0.754 sess_per_day +0.652/+0.629 active_frac +0.670/+0.645 span -0.003/-0.033 n_all +0.671/+0.628
+ens_lgbbaser60300_m_s1   Spearman score~feature OOF/test: pp_l4_1 -0.729/-0.787 pp_l4_2 -0.348/-0.384 pp_l4_3 -0.344/-0.333 llr_l4_3 -0.344/-0.333
+                         hz_all +0.817/+0.823 risk_per_day +0.791/+0.810 sess_per_day +0.739/+0.708 active_frac +0.746/+0.716 span -0.009/-0.049 n_all +0.722/+0.681
+base_r2blend             Spearman score~feature OOF/test: pp_l4_1 -0.732/-0.783 pp_l4_2 -0.357/-0.402 pp_l4_3 -0.333/-0.334 llr_l4_3 -0.333/-0.334
+                         hz_all +0.822/+0.821 risk_per_day +0.785/+0.798 sess_per_day +0.718/+0.696 active_frac +0.730/+0.708 span -0.003/-0.015 n_all +0.726/+0.689
+feature means eval S1 rows / test: {'hz_all': (0.005, 0.006), 'risk_per_day': (0.775, 1.0), 'sess_per_day': (0.246, 0.305), 'active_frac': (0.242, 0.296), 'span': (32.839, 49.649), 'n_all': (647.887, 1288.149)}

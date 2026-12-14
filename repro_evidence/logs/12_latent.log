@@ -1,0 +1,97 @@
+$ python r3_latent_build.py
+users 19140 churned 0.223 observed/expected cancels overall 1.001
+K=2 logL -3178958 BIC 6358241
+   class 0: pi 0.880 churn 0.242 cancels obs/exp 1.04 | 
+   class 1: pi 0.120 churn 0.084 cancels obs/exp 0.55 | upx1.63 downgradex0.51 upgradex2.29 sub_upx2.95 sub_downx0.39
+K=3 logL -3170590 BIC 6341672
+   class 0: pi 0.718 churn 0.194 cancels obs/exp 0.83 | 
+   class 1: pi 0.163 churn 0.453 cancels obs/exp 1.97 | downx1.88 adx1.46 downgradex1.72 sub_downx3.83
+   class 2: pi 0.119 churn 0.084 cancels obs/exp 0.54 | upx1.63 downgradex0.51 upgradex2.30 sub_upx2.98 sub_downx0.39
+K=4 logL -3165097 BIC 6330855
+   class 0: pi 0.682 churn 0.188 cancels obs/exp 0.80 | 
+   class 1: pi 0.119 churn 0.083 cancels obs/exp 0.54 | upx1.63 downgradex0.51 upgradex2.30 sub_upx2.97 sub_downx0.39
+   class 2: pi 0.103 churn 0.535 cancels obs/exp 2.32 | adx1.90 downgradex1.65 sub_downx3.78
+   class 3: pi 0.096 churn 0.316 cancels obs/exp 1.47 | downx2.45 downgradex1.69 upgradex0.68 sub_upx0.56 sub_downx3.28
+K=5 logL -3163814 BIC 6328455
+   class 0: pi 0.410 churn 0.197 cancels obs/exp 0.80 | 
+   class 1: pi 0.281 churn 0.177 cancels obs/exp 0.81 | upgradex0.77 savex0.76 sub_upx0.64
+   class 2: pi 0.117 churn 0.082 cancels obs/exp 0.53 | upx1.63 downgradex0.51 upgradex2.28 sub_upx2.96 sub_downx0.39
+   class 3: pi 0.099 churn 0.542 cancels obs/exp 2.32 | adx1.91 downgradex1.66 sub_downx3.93
+   class 4: pi 0.093 churn 0.318 cancels obs/exp 1.46 | downx2.46 downgradex1.70 upgradex0.69 sub_upx0.56 sub_downx3.28
+K=6 logL -3163078 BIC 6327153
+   class 0: pi 0.334 churn 0.183 cancels obs/exp 0.78 | 
+   class 1: pi 0.263 churn 0.178 cancels obs/exp 0.81 | savex0.75 sub_upx0.67
+   class 2: pi 0.115 churn 0.080 cancels obs/exp 0.51 | upx1.63 downgradex0.51 upgradex2.22 sub_upx2.83 sub_downx0.39
+   class 3: pi 0.100 churn 0.240 cancels obs/exp 0.93 | upgradex3.10 sub_upx5.53 sub_downx0.44
+   class 4: pi 0.097 churn 0.545 cancels obs/exp 2.31 | adx1.91 downgradex1.67 sub_downx4.03
+   class 5: pi 0.093 churn 0.318 cancels obs/exp 1.46 | downx2.47 downgradex1.69 upgradex0.69 sub_upx0.56 sub_downx3.28
+K=8 logL -3162093 BIC 6325517
+   class 0: pi 0.213 churn 0.198 cancels obs/exp 0.73 | sub_upx1.28
+   class 1: pi 0.194 churn 0.193 cancels obs/exp 0.77 | savex1.36
+   class 2: pi 0.170 churn 0.170 cancels obs/exp 0.86 | upgradex0.69 savex0.63 sub_upx0.50
+   class 3: pi 0.114 churn 0.080 cancels obs/exp 0.50 | upx1.63 downgradex0.50 upgradex2.23 sub_upx2.84 sub_downx0.39
+   class 4: pi 0.095 churn 0.548 cancels obs/exp 2.31 | adx1.92 downgradex1.67 sub_downx4.03
+   class 5: pi 0.090 churn 0.322 cancels obs/exp 1.45 | downx2.48 downgradex1.69 upgradex0.69 sub_upx0.57 sub_downx3.26
+   class 6: pi 0.076 churn 0.159 cancels obs/exp 1.12 | friendx1.53 upgradex0.75 settingsx1.32 savex1.63 sub_upx0.49 sub_downx1.70
+   class 7: pi 0.050 churn 0.257 cancels obs/exp 1.06 | adx0.80 upgradex6.86 sub_upx14.96 sub_downx0.19
+gamma priors (a, b, mean, cv): {'up': (np.float64(20.25), np.float64(20.2), np.float64(1.0), np.float64(0.22)), 'down': (np.float64(8.14), np.float64(7.91), np.float64(1.03), np.float64(0.35)), 'playlist': (np.float64(2428.92), np.float64(2428.81), np.float64(1.0), np.float64(0.02)), 'friend': (np.float64(19.6), np.float64(19.57), np.float64(1.0), np.float64(0.23)), 'ad': (np.float64(14.05), np.float64(13.91), np.float64(1.01), np.float64(0.27)), 'home': (np.float64(768.26), np.float64(767.39), np.float64(1.0), np.float64(0.04)), 'logout': (np.float64(489.1), np.float64(488.8), np.float64(1.0), np.float64(0.05)), 'downgrade': (np.float64(11.65), np.float64(11.24), np.float64(1.04), np.float64(0.29)), 'upgrade': (np.float64(10.71), np.float64(10.22), np.float64(1.05), np.float64(0.31)), 'settings': (np.float64(47.8), np.float64(47.71), np.float64(1.0), np.float64(0.14)), 'save': (np.float64(69.45), np.float64(69.44), np.float64(1.0), np.float64(0.12)), 'help': (np.float64(80.49), np.float64(80.47), np.float64(1.0), np.float64(0.11)), 'about': (np.float64(28.24), np.float64(28.19), np.float64(1.0), np.float64(0.19)), 'error': (np.float64(790.62), np.float64(790.6), np.float64(1.0), np.float64(0.04)), 'sub_up': (np.float64(15.33), np.float64(14.83), np.float64(1.03), np.float64(0.26)), 'sub_down': (np.float64(2.79), np.float64(2.62), np.float64(1.06), np.float64(0.6))}
+class hazard ratios K=6 (all users): [0.78 0.81 0.51 0.93 2.31 1.46]
+2018-10-10 80 s
+2018-10-20 81 s
+2018-10-30 83 s
+2018-11-10 86 s
+train (559668, 139) null rows 0
+test (2903, 139) null rows 0
+features: 137 88 s
+$ python r3_latent_build2.py
+sessions per song (paid, free): [0.0081 0.0201]
+s4 pi [0.673 0.125 0.102 0.1  ] churn [0.188 0.085 0.536 0.31 ] sess mult [1.57 2.02 1.58 1.75]
+l4 pi [0.67  0.117 0.113 0.099] churn [0.185 0.081 0.293 0.571]  
+   class 0: down_fx0.71 ad_px0.76
+   class 1: up_px1.62 up_fx1.72 down_fx0.72 ad_px0.77 downgrade_px0.51 upgrade_fx2.34 sub_up_fx3.08 sub_down_px0.39
+   class 2: down_px2.75 down_fx2.08 ad_px0.77 downgrade_px1.71 upgrade_fx0.67 sub_up_fx0.51 sub_down_px3.43
+   class 3: up_px0.71 down_fx1.40 ad_px7.66 ad_fx1.80 downgrade_px1.65 sub_down_px4.20
+ls4 pi [0.659 0.123 0.119 0.099] churn [0.185 0.084 0.286 0.573] sess mult [1.57 2.02 1.74 1.58]
+ls6 pi [0.336 0.257 0.116 0.108 0.095 0.088] churn [0.188 0.168 0.08  0.296 0.58  0.23 ] sess mult [1.47 1.76 2.01 1.73 1.57 1.52]
+train (559668, 30) nulls 0
+test (2903, 30) nulls 0
+51 s
+$ python r3_latent_build2.py l4,l3,l5,l6,l8 latent3
+sessions per song (paid, free): [0.0081 0.0201]
+l4 pi [0.67  0.117 0.113 0.099] churn [0.185 0.081 0.293 0.571]  
+   class 0: down_fx0.71 ad_px0.76
+   class 1: up_px1.62 up_fx1.72 down_fx0.72 ad_px0.77 downgrade_px0.51 upgrade_fx2.34 sub_up_fx3.08 sub_down_px0.39
+   class 2: down_px2.75 down_fx2.08 ad_px0.77 downgrade_px1.71 upgrade_fx0.67 sub_up_fx0.51 sub_down_px3.43
+   class 3: up_px0.71 down_fx1.40 ad_px7.66 ad_fx1.80 downgrade_px1.65 sub_down_px4.20
+l3 pi [0.684 0.198 0.117] churn [0.187 0.431 0.081]  
+   class 0: down_fx0.74 ad_px0.76
+   class 1: down_px1.87 down_fx1.83 ad_px4.11 ad_fx1.30 downgrade_px1.70 sub_up_fx0.74 sub_down_px3.87
+   class 2: up_px1.62 up_fx1.72 down_fx0.71 ad_px0.77 downgrade_px0.51 upgrade_fx2.34 sub_up_fx3.09 sub_down_px0.39
+l5 pi [0.444 0.236 0.114 0.108 0.097] churn [0.18  0.194 0.08  0.297 0.576]  
+   class 0: down_fx0.71 ad_px0.78 save_fx0.74
+   class 1: down_fx0.71 friend_fx1.49 ad_px0.72 settings_fx1.47 save_fx1.78 help_fx1.26 sub_up_fx1.38 sub_down_px0.75
+   class 2: up_px1.62 up_fx1.73 down_fx0.72 ad_px0.77 downgrade_px0.51 upgrade_fx2.33 sub_up_fx3.08 sub_down_px0.39
+   class 3: down_px2.77 down_fx2.10 ad_px0.77 downgrade_px1.71 upgrade_fx0.67 sub_up_fx0.51 sub_down_px3.41
+   class 4: up_px0.71 down_fx1.41 ad_px7.71 ad_fx1.80 downgrade_px1.65 sub_down_px4.22
+l6 pi [0.316 0.28  0.112 0.106 0.097 0.089] churn [0.183 0.174 0.078 0.299 0.576 0.231]  
+   class 0: down_fx0.73 friend_fx0.73 ad_px0.79 settings_fx0.74 save_fx0.59
+   class 1: down_fx0.70 friend_fx1.26 ad_px0.71 save_fx1.37 sub_up_fx0.79
+   class 2: up_px1.62 up_fx1.73 down_fx0.72 ad_px0.77 downgrade_px0.51 upgrade_fx2.27 sub_up_fx2.96 sub_down_px0.39
+   class 3: down_px2.77 down_fx2.12 ad_px0.77 downgrade_px1.71 upgrade_fx0.67 sub_up_fx0.52 sub_down_px3.40
+   class 4: up_px0.71 down_fx1.41 ad_px7.74 ad_fx1.80 downgrade_px1.66 sub_down_px4.25
+   class 5: down_fx0.69 friend_fx1.86 ad_px0.77 home_fx1.58 logout_fx1.48 upgrade_fx3.09 settings_fx1.88 save_fx2.45 help_fx1.49 about_fx1.29 sub_up_fx5.48 sub_down_px0.44
+l8 pi [0.206 0.17  0.148 0.13  0.11  0.105 0.095 0.036] churn [0.173 0.193 0.176 0.191 0.078 0.299 0.577 0.247]  
+   class 0: down_fx0.69 ad_px0.77 save_px1.37 save_fx1.25 sub_up_fx0.66
+   class 1: down_fx0.76 friend_fx0.68 ad_px0.79 settings_fx0.68 save_fx0.46 sub_up_fx1.34
+   class 2: down_fx0.70 friend_fx0.76 ad_px0.74 upgrade_fx0.79 settings_fx0.75 save_px0.68 save_fx0.61 sub_up_fx0.68
+   class 3: down_fx0.74 friend_fx1.67 ad_px0.69 home_fx1.25 logout_fx1.25 upgrade_fx1.31 settings_fx1.51 save_px0.76 save_fx1.85 sub_up_fx1.43
+   class 4: up_px1.63 up_fx1.73 down_fx0.72 ad_px0.77 downgrade_px0.51 upgrade_fx2.27 sub_up_fx2.95 sub_down_px0.39
+   class 5: down_px2.78 down_fx2.12 ad_px0.77 downgrade_px1.71 upgrade_fx0.67 sub_up_fx0.52 sub_down_px3.43
+   class 6: up_px0.71 down_fx1.41 ad_px7.78 ad_fx1.80 downgrade_px1.66 sub_down_px4.28
+   class 7: down_fx0.56 friend_fx2.32 home_fx2.42 logout_fx1.59 upgrade_fx8.85 settings_fx2.59 save_fx3.98 help_fx2.19 about_fx1.44 sub_up_fx20.83 sub_down_px0.20
+train (559668, 44) nulls 0
+test (2903, 44) nulls 0
+68 s
+$ python r3_latent_merge.py
+train (559668, 206)
+test (2903, 206)

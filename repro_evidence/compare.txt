@@ -1,0 +1,29 @@
+same  train_feats_s1.parquet: 6 float columns differ only by rounding (at most 2e-16 of the column scale): ['listen_1', 'listen_3', 'listen_7', 'listen_14', 'listen_28', 'hour_mean']
+same  test_feats.parquet: 6 float columns differ only by rounding (at most 2e-16 of the column scale): ['listen_1', 'listen_3', 'listen_7', 'listen_14', 'listen_28', 'hour_mean']
+same  scratch/s4/audit_user_chunk.parquet: identical
+same  scratch/s3/latent_feats_train.parquet: 2 float columns differ only by rounding (at most 7e-10 of the column scale): ['llr_ls4_3', 'llr_ls6_1']
+same  scratch/s3/latent_feats_test.parquet: identical
+same  scratch/feat_rank_s1.json: identical
+same  scratch/oof3_lr20.npy: identical
+same  scratch/oof4_lgb7.npy: identical
+same  scratch/oof5_lgb31.npy: identical
+same  scratch/oof5_cat60.npy: identical
+same  scratch/oof6_spline_0.01.npy: identical
+same  scratch/final_scores.csv: 1 float columns differ only by rounding (at most 5e-09 of the column scale): ['spline']
+same  old_submissions/submission_final_v2_top42_r2blend.csv: identical labels (1219 of 2904 labelled 1)
+same  scratch/s3/base_r2blend_oof.npy: identical
+same  scratch/s3/base_r2blend_te.npy: identical
+same  scratch/s3/latent_lr30_l4x_oof.npy: 452021 values differ, by at most 2e-11 of the scale; order of the scores identical
+same  scratch/s3/latent_lr30_l4x_te.npy: 2903 values differ, by at most 8e-12 of the scale; order of the scores identical
+same  scratch/s3/audit_lr30_l4chxp_oof.npy: 452747 values differ, by at most 1e-09 of the scale; order of the scores NOT identical
+same  scratch/s3/audit_lr30_l4chxp_te.npy: 2903 values differ, by at most 3e-10 of the scale; order of the scores identical
+same  scratch/s3/audit_lgb60_chunk_oof.npy: identical
+same  scratch/s3/audit_lgb60_chunk_te.npy: identical
+same  scratch/s3/audit_blend_lr7_lgb3_oof.npy: identical
+same  scratch/s3/audit_blend_lr7_lgb3_te.npy: identical
+same  scratch/r5_fallback_no_run_feature_q38.csv: identical labels (1103 of 2904 labelled 1)
+same  submission_final.csv: identical labels (1133 of 2904 labelled 1)
+same  report/report_data.json: identical
+same  report/feature_groups.json: identical
+same  report/time_check.json: identical
+same  report/checks.json: identical

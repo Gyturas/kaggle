@@ -1,0 +1,4 @@
+$ python scratch/make_cache.py
+train done 5 s
+test done 6 s
+all done 7 s

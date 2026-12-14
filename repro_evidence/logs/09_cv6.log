@@ -1,0 +1,16 @@
+$ python cv6.py
+LR30 spline C=0.003                y7: AUC 0.7807 acc50 0.7203 | y14: AUC 0.7798 acc50 0.7158 | y21: AUC 0.7687 acc50 0.7088
+                                   acc@pi.42,q.45  y7 0.7197  y14 0.7169
+  0.5 that + 0.5 lgb7              y7: AUC 0.7815 acc50 0.7193 | y14: AUC 0.7805 acc50 0.7164 | y21: AUC 0.7701 acc50 0.7095
+                                   acc@pi.42,q.45  y7 0.7203  y14 0.7191
+62 s
+LR30 spline C=0.01                 y7: AUC 0.7801 acc50 0.7179 | y14: AUC 0.7793 acc50 0.7145 | y21: AUC 0.7678 acc50 0.7082
+                                   acc@pi.42,q.45  y7 0.7202  y14 0.7165
+  0.5 that + 0.5 lgb7              y7: AUC 0.7815 acc50 0.7196 | y14: AUC 0.7805 acc50 0.7163 | y21: AUC 0.7699 acc50 0.7090
+                                   acc@pi.42,q.45  y7 0.7210  y14 0.7198
+137 s
+LR30 spline+paid C=0.01            y7: AUC 0.7799 acc50 0.7198 | y14: AUC 0.7788 acc50 0.7132 | y21: AUC 0.7689 acc50 0.7052
+                                   acc@pi.42,q.45  y7 0.7193  y14 0.7169
+  0.5 that + 0.5 lgb7              y7: AUC 0.7815 acc50 0.7184 | y14: AUC 0.7803 acc50 0.7171 | y21: AUC 0.7705 acc50 0.7076
+                                   acc@pi.42,q.45  y7 0.7199  y14 0.7201
+197 s

@@ -1,0 +1,8 @@
+lgb r60l4                                AUC S3 0.7552 S1 0.7789 | acc S3 (pi=q=.35/.40/.45) 0.7167 0.7049 0.6960 mean 0.7059
+  0.5 rk + 0.5 base blend                AUC S3 0.7580 S1 0.7818 | acc S3 (pi=q=.35/.40/.45) 0.7175 0.7072 0.6997 mean 0.7081
+  top gain: ['hz_all', 'llr_l4_3', 'risk_per_day', 'sess_per_day', 'hz_28', 'active_frac', 'pp_adh', 'llr_l4_1', 'llr_happy', 'z_ad', 'llr_l4_2', 'pp_happy', 'oep_up', 'oef_ad', 'oef_playlist', 'oef_down', 'llr_adh', 'oef_home', 'oef_logout', 'oef_help', 's_gap_med', 'oef_friend', 'r_down_all', 'oef_up', 's_gap_mean', 'oep_playlist', 's_dur_mean', 'oe_down', 'oep_ad', 'z_sub_down']
+117 s
+lgb r60                                  AUC S3 0.7538 S1 0.7779 | acc S3 (pi=q=.35/.40/.45) 0.7115 0.7021 0.6966 mean 0.7034
+  0.5 rk + 0.5 base blend                AUC S3 0.7572 S1 0.7811 | acc S3 (pi=q=.35/.40/.45) 0.7142 0.7058 0.6993 mean 0.7064
+  top gain: ['hz_all', 'risk_per_day', 'sess_per_day', 'hz_28', 'llr_adh', 'pp_adh', 'active_frac', 'z_ad', 'llr_happy', 'pp_happy', 'oep_up', 'oep_ad', 'hz_per100', 'oef_playlist', 'hz_14', 'risk_28', 'oef_down', 'oe_ad', 'r_down_all', 'down_28', 'oe_down', 's_gap_med', 'oef_logout', 'oef_home', 'oef_friend', 'llr_angry', 'oef_help', 's_gap_mean', 's_n_max', 'oef_up']
+219 s

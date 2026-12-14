@@ -1,0 +1,11 @@
+fold 0
+fold 1
+fold 2
+fold 3
+fold 4
+lgb top-30 + mixsid3, 300 rounds         AUC S3 0.7750 S1 0.7966 | acc S3 (pi=q=.35/.40/.45) 0.7271 0.7170 0.7107 mean 0.7182
+   0.5 rk LR mixsid3k4 + 0.5 rk this     AUC S3 0.7795 S1 0.7997 | acc S3 (pi=q=.35/.40/.45) 0.7328 0.7212 0.7142 mean 0.7228
+   bootstrap blend vs LR mixsid3k4: AUC S3 -0.0009 (boot mean -0.0010, 95% CI [-0.0026, +0.0008], P>0 0.14) | AUC S1 +0.0010 (boot mean +0.0010, 95% CI [-0.0006, +0.0026], P>0 0.86) | acc S3 +0.0001 (boot mean +0.0001, 95% CI [-0.0022, +0.0021], P>0 0.51)
+lgb top-30 + mixsid3, 500 rounds         AUC S3 0.7735 S1 0.7952 | acc S3 (pi=q=.35/.40/.45) 0.7247 0.7144 0.7096 mean 0.7163
+   0.5 rk LR mixsid3k4 + 0.5 rk this     AUC S3 0.7792 S1 0.7995 | acc S3 (pi=q=.35/.40/.45) 0.7323 0.7203 0.7146 mean 0.7224
+   bootstrap blend vs LR mixsid3k4: AUC S3 -0.0012 (boot mean -0.0012, 95% CI [-0.0029, +0.0008], P>0 0.11) | AUC S1 +0.0008 (boot mean +0.0008, 95% CI [-0.0008, +0.0027], P>0 0.79) | acc S3 -0.0002 (boot mean -0.0001, 95% CI [-0.0026, +0.0019], P>0 0.49)

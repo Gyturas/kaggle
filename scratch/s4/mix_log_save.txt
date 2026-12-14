@@ -1,0 +1,17 @@
+max |diff| vs evaluated fit: pi 0.00e+00 r 0.00e+00
+saved (559668, 12) (2903, 12) nulls 0 0
+2018-10-31 mean pp (happy, angry, adheavy) [0.126 0.1   0.101] | sharp share 0.888
+2018-11-06 mean pp (happy, angry, adheavy) [0.128 0.097 0.097] | sharp share 0.900
+2018-11-13 mean pp (happy, angry, adheavy) [0.131 0.094 0.09 ] | sharp share 0.911
+test       mean pp (happy, angry, adheavy) [0.096 0.099 0.097] | sharp share 0.964
+per eval cut AUC S3 new - l4x: [0.0165, 0.0176, 0.0191, 0.019, 0.019, 0.0176, 0.017]
+fold 0 AUC S3 new - l4x (mean over cuts) +0.0239
+fold 1 AUC S3 new - l4x (mean over cuts) +0.0344
+fold 2 AUC S3 new - l4x (mean over cuts) +0.0104
+fold 3 AUC S3 new - l4x (mean over cuts) +0.0084
+fold 4 AUC S3 new - l4x (mean over cuts) +0.0113
+lr30 + mixsid + lq                       AUC S3 0.7780 S1 0.7963 | acc S3 (pi=q=.35/.40/.45) 0.7310 0.7197 0.7113 mean 0.7206
+   + 0.5 base blend                      AUC S3 0.7728 S1 0.7945 | acc S3 (pi=q=.35/.40/.45) 0.7253 0.7122 0.7061 mean 0.7146
+   64s
+   bootstrap vs l4x: AUC S3 +0.0176 (boot mean +0.0176, 95% CI [+0.0124, +0.0246], P>0 1.00) | AUC S1 +0.0139 (boot mean +0.0140, 95% CI [+0.0092, +0.0210], P>0 1.00) | acc S3 +0.0116 (boot mean +0.0117, 95% CI [+0.0060, +0.0171], P>0 1.00)
+   bootstrap vs mixsidk4: AUC S3 -0.0004 (boot mean -0.0004, 95% CI [-0.0007, -0.0001], P>0 0.00) | AUC S1 -0.0004 (boot mean -0.0004, 95% CI [-0.0007, -0.0001], P>0 0.00) | acc S3 -0.0002 (boot mean -0.0003, 95% CI [-0.0009, +0.0003], P>0 0.16)

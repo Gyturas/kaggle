@@ -1,0 +1,10 @@
+12:57:46 start r4_ens_cat.py 2
+fold 0 70 s
+fold 1 168 s
+fold 2 281 s
+fold 3 401 s
+fold 4 541 s
+ens_cat_m_s1 (every 2th cut)             AUC S3 0.7525 S1 0.7757 | acc S3 (pi=q=.35/.40/.45) 0.7126 0.6986 0.6914 mean 0.7008
+   + 0.5 base blend                      AUC S3 0.7579 S1 0.7814 | acc S3 (pi=q=.35/.40/.45) 0.7182 0.7040 0.6978 mean 0.7067
+                                         wins vs ref on 0/7 cuts | 542s
+13:06:56 end r4_ens_cat.py 2 (exit 0)

@@ -1,0 +1,36 @@
+{
+ "blend": "lin_heavy",
+ "families": {
+  "lrl_s1": {
+   "ens_lr20_k_s1": 1.0,
+   "ens_lr30_k_s1": 1.0,
+   "ens_lr20_m_s1": 1.0,
+   "ens_lr30_m_s1": 1.0
+  },
+  "spl": {
+   "ens_spll20_m_s1": 1.0,
+   "ens_spll30_m_s1": 1.0
+  },
+  "gbm": {
+   "ens_lgbbaser60300_m_s1": 1.0,
+   "ens_cat_m_s1": 1.0,
+   "ens_lgbbaseall300_m_s1_e2": 1.0
+  }
+ },
+ "family_weights": {
+  "lrl_s1": 0.5,
+  "spl": 0.25,
+  "gbm": 0.25
+ },
+ "part_weights": {
+  "ens_lr20_k_s1": 0.125,
+  "ens_lr30_k_s1": 0.125,
+  "ens_lr20_m_s1": 0.125,
+  "ens_lr30_m_s1": 0.125,
+  "ens_spll20_m_s1": 0.125,
+  "ens_spll30_m_s1": 0.125,
+  "ens_lgbbaser60300_m_s1": 0.08333333333333333,
+  "ens_cat_m_s1": 0.08333333333333333,
+  "ens_lgbbaseall300_m_s1_e2": 0.08333333333333333
+ }
+}

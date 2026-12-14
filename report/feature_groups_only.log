@@ -1,0 +1,7 @@
+only_run {'n_feats': 6, 'auc_s3': 0.6527723371019641, 'auc_s1': 0.6499810807415775}
+only_latent {'n_feats': 15, 'auc_s3': 0.737384705906799, 'auc_s1': 0.756306480989541}
+only_hazard {'n_feats': 6, 'auc_s3': 0.7145311979849165, 'auc_s1': 0.7399605603653955}
+only_pages {'n_feats': 10, 'auc_s3': 0.7256378986869331, 'auc_s1': 0.7483242741304281}
+only_activity {'n_feats': 7, 'auc_s3': 0.6696295030009439, 'auc_s1': 0.7065296164145173}
+only_paid {'n_feats': 1, 'auc_s3': 0.5678686575172206, 'auc_s1': 0.5805448829302506}
+saved report/feature_groups.json

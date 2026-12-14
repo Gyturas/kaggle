@@ -1,0 +1,400 @@
+W11 S3 pi 0.20 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.345, 0.165, 0.157, 0.085]
+      acc      pseudo A 0.614 B 0.668 | test-calibrated A 0.614 B 0.668 B-A +0.054+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.678 B 0.687 | test-calibrated A 0.678 B 0.687 B-A +0.009+-0.010 | P(box) round 0.0579 trunc 0.0505
+      F1       pseudo A 0.449 B 0.464 | test-calibrated A 0.448 B 0.463 B-A +0.015+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.576 B 0.611 | test-calibrated A 0.575 B 0.611 B-A +0.036+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.652 B 0.700 | test-calibrated A 0.652 B 0.700 B-A +0.048+-0.007 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.285 B 0.303 | test-calibrated A 0.285 B 0.303 B-A +0.018+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.314 B 0.342 | test-calibrated A 0.314 B 0.342 B-A +0.029+-0.008 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.785 B 0.719 | test-calibrated A 0.785 B 0.719 B-A -0.066+-0.017 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.228 B 0.265 | test-calibrated A 0.228 B 0.264 B-A +0.037+-0.014 | P(box) round 0.0000 trunc 0.0000
+W11 S3 pi 0.23 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.391, 0.196, 0.257, 0.101]
+      acc      pseudo A 0.628 B 0.677 | test-calibrated A 0.628 B 0.677 B-A +0.049+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.680 B 0.689 | test-calibrated A 0.680 B 0.689 B-A +0.008+-0.010 | P(box) round 0.0640 trunc 0.0533
+      F1       pseudo A 0.490 B 0.503 | test-calibrated A 0.490 B 0.503 B-A +0.013+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.598 B 0.632 | test-calibrated A 0.598 B 0.632 B-A +0.033+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.657 B 0.702 | test-calibrated A 0.657 B 0.702 B-A +0.044+-0.007 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.304 B 0.322 | test-calibrated A 0.304 B 0.322 B-A +0.018+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.358 B 0.389 | test-calibrated A 0.358 B 0.389 B-A +0.032+-0.008 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.778 B 0.711 | test-calibrated A 0.778 B 0.711 B-A -0.067+-0.016 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.256 B 0.293 | test-calibrated A 0.256 B 0.293 B-A +0.037+-0.015 | P(box) round 0.0000 trunc 0.0000
+W11 S3 pi 0.25 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.421, 0.211, 0.291, 0.113]
+      acc      pseudo A 0.636 B 0.683 | test-calibrated A 0.636 B 0.683 B-A +0.047+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.681 B 0.690 | test-calibrated A 0.681 B 0.690 B-A +0.009+-0.009 | P(box) round 0.0659 trunc 0.0578
+      F1       pseudo A 0.514 B 0.526 | test-calibrated A 0.514 B 0.526 B-A +0.012+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.611 B 0.644 | test-calibrated A 0.611 B 0.644 B-A +0.032+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.660 B 0.703 | test-calibrated A 0.660 B 0.703 B-A +0.043+-0.008 | P(box) round 0.0001 trunc 0.0001
+      MCC      pseudo A 0.313 B 0.334 | test-calibrated A 0.313 B 0.333 B-A +0.020+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.386 B 0.420 | test-calibrated A 0.386 B 0.420 B-A +0.034+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.771 B 0.705 | test-calibrated A 0.771 B 0.705 B-A -0.066+-0.015 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.271 B 0.310 | test-calibrated A 0.271 B 0.310 B-A +0.039+-0.015 | P(box) round 0.0000 trunc 0.0000
+W11 S3 pi 0.27 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.45, 0.228, 0.323, 0.125]
+      acc      pseudo A 0.643 B 0.687 | test-calibrated A 0.643 B 0.687 B-A +0.044+-0.008 | P(box) round 0.0001 trunc 0.0000
+      bacc     pseudo A 0.681 B 0.691 | test-calibrated A 0.681 B 0.690 B-A +0.009+-0.009 | P(box) round 0.0640 trunc 0.0592
+      F1       pseudo A 0.536 B 0.546 | test-calibrated A 0.536 B 0.546 B-A +0.010+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.623 B 0.654 | test-calibrated A 0.623 B 0.654 B-A +0.031+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.663 B 0.703 | test-calibrated A 0.663 B 0.703 B-A +0.040+-0.008 | P(box) round 0.0001 trunc 0.0001
+      MCC      pseudo A 0.321 B 0.343 | test-calibrated A 0.321 B 0.343 B-A +0.021+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.413 B 0.449 | test-calibrated A 0.413 B 0.449 B-A +0.036+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.764 B 0.698 | test-calibrated A 0.764 B 0.698 B-A -0.066+-0.015 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.285 B 0.324 | test-calibrated A 0.285 B 0.324 B-A +0.039+-0.015 | P(box) round 0.0000 trunc 0.0000
+W11 S3 pi 0.30 | pseudo groups 11/10/01/00 [0.416, 0.085, 0.005, 0.495] pos rate [0.492, 0.265, 0.387, 0.144]
+      acc      pseudo A 0.653 B 0.692 | test-calibrated A 0.653 B 0.692 B-A +0.039+-0.008 | P(box) round 0.0005 trunc 0.0004
+      bacc     pseudo A 0.683 B 0.691 | test-calibrated A 0.683 B 0.690 B-A +0.008+-0.009 | P(box) round 0.0672 trunc 0.0618
+      F1       pseudo A 0.567 B 0.572 | test-calibrated A 0.566 B 0.572 B-A +0.005+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.639 B 0.666 | test-calibrated A 0.639 B 0.666 B-A +0.027+-0.008 | P(box) round 0.0010 trunc 0.0005
+      wF1      pseudo A 0.668 B 0.703 | test-calibrated A 0.668 B 0.703 B-A +0.035+-0.008 | P(box) round 0.0015 trunc 0.0011
+      MCC      pseudo A 0.335 B 0.354 | test-calibrated A 0.335 B 0.354 B-A +0.019+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.453 B 0.490 | test-calibrated A 0.453 B 0.491 B-A +0.037+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.756 B 0.687 | test-calibrated A 0.756 B 0.686 B-A -0.069+-0.014 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.307 B 0.342 | test-calibrated A 0.307 B 0.342 B-A +0.035+-0.016 | P(box) round 0.0000 trunc 0.0000
+W11 S3 pi 0.35 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.557, 0.332, 0.323, 0.179]
+      acc      pseudo A 0.670 B 0.697 | test-calibrated A 0.669 B 0.696 B-A +0.027+-0.009 | P(box) round 0.0152 trunc 0.0121
+      bacc     pseudo A 0.687 B 0.690 | test-calibrated A 0.686 B 0.689 B-A +0.003+-0.009 | P(box) round 0.0550 trunc 0.0500
+      F1       pseudo A 0.612 B 0.606 | test-calibrated A 0.611 B 0.605 B-A -0.006+-0.010 | P(box) round 0.0002 trunc 0.0001
+      macroF1  pseudo A 0.662 B 0.680 | test-calibrated A 0.662 B 0.679 B-A +0.017+-0.009 | P(box) round 0.0282 trunc 0.0207
+      wF1      pseudo A 0.678 B 0.702 | test-calibrated A 0.677 B 0.701 B-A +0.024+-0.008 | P(box) round 0.0227 trunc 0.0213
+      MCC      pseudo A 0.356 B 0.367 | test-calibrated A 0.355 B 0.366 B-A +0.011+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.520 B 0.555 | test-calibrated A 0.519 B 0.555 B-A +0.036+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.743 B 0.667 | test-calibrated A 0.742 B 0.666 B-A -0.076+-0.013 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.340 B 0.363 | test-calibrated A 0.339 B 0.362 B-A +0.023+-0.017 | P(box) round 0.0000 trunc 0.0000
+W11 S3 pi 0.40 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.615, 0.405, 0.381, 0.219]
+      acc      pseudo A 0.680 B 0.695 | test-calibrated A 0.679 B 0.694 B-A +0.015+-0.009 | P(box) round 0.0640 trunc 0.0575
+      bacc     pseudo A 0.688 B 0.687 | test-calibrated A 0.687 B 0.686 B-A -0.001+-0.009 | P(box) round 0.0353 trunc 0.0324
+      F1       pseudo A 0.645 B 0.628 | test-calibrated A 0.644 B 0.627 B-A -0.016+-0.010 | P(box) round 0.0006 trunc 0.0004
+      macroF1  pseudo A 0.677 B 0.685 | test-calibrated A 0.676 B 0.684 B-A +0.008+-0.009 | P(box) round 0.0604 trunc 0.0491
+      wF1      pseudo A 0.683 B 0.696 | test-calibrated A 0.683 B 0.696 B-A +0.013+-0.009 | P(box) round 0.0713 trunc 0.0650
+      MCC      pseudo A 0.368 B 0.371 | test-calibrated A 0.366 B 0.369 B-A +0.003+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.580 B 0.613 | test-calibrated A 0.579 B 0.613 B-A +0.033+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.725 B 0.644 | test-calibrated A 0.724 B 0.643 B-A -0.081+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.360 B 0.370 | test-calibrated A 0.359 B 0.369 B-A +0.010+-0.017 | P(box) round 0.0000 trunc 0.0000
+W11 S3 pi 0.42 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.638, 0.424, 0.433, 0.237]
+      acc      pseudo A 0.682 B 0.694 | test-calibrated A 0.682 B 0.694 B-A +0.012+-0.009 | P(box) round 0.0707 trunc 0.0653
+      bacc     pseudo A 0.687 B 0.686 | test-calibrated A 0.686 B 0.686 B-A -0.001+-0.009 | P(box) round 0.0385 trunc 0.0323
+      F1       pseudo A 0.655 B 0.636 | test-calibrated A 0.654 B 0.635 B-A -0.018+-0.010 | P(box) round 0.0006 trunc 0.0006
+      macroF1  pseudo A 0.680 B 0.686 | test-calibrated A 0.679 B 0.686 B-A +0.006+-0.009 | P(box) round 0.0597 trunc 0.0509
+      wF1      pseudo A 0.684 B 0.694 | test-calibrated A 0.684 B 0.694 B-A +0.010+-0.009 | P(box) round 0.0713 trunc 0.0674
+      MCC      pseudo A 0.369 B 0.373 | test-calibrated A 0.368 B 0.372 B-A +0.004+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.602 B 0.636 | test-calibrated A 0.602 B 0.636 B-A +0.034+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.717 B 0.637 | test-calibrated A 0.716 B 0.635 B-A -0.081+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.365 B 0.373 | test-calibrated A 0.363 B 0.371 B-A +0.008+-0.017 | P(box) round 0.0000 trunc 0.0000
+W11 S3 pi 0.45 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.669, 0.464, 0.453, 0.264]
+      acc      pseudo A 0.685 B 0.691 | test-calibrated A 0.684 B 0.690 B-A +0.006+-0.009 | P(box) round 0.0663 trunc 0.0577
+      bacc     pseudo A 0.687 B 0.685 | test-calibrated A 0.686 B 0.684 B-A -0.002+-0.009 | P(box) round 0.0292 trunc 0.0244
+      F1       pseudo A 0.668 B 0.645 | test-calibrated A 0.667 B 0.643 B-A -0.024+-0.010 | P(box) round 0.0002 trunc 0.0002
+      macroF1  pseudo A 0.684 B 0.685 | test-calibrated A 0.683 B 0.684 B-A +0.001+-0.009 | P(box) round 0.0426 trunc 0.0373
+      wF1      pseudo A 0.686 B 0.689 | test-calibrated A 0.685 B 0.689 B-A +0.004+-0.009 | P(box) round 0.0586 trunc 0.0495
+      MCC      pseudo A 0.372 B 0.372 | test-calibrated A 0.370 B 0.370 B-A +0.000+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.635 B 0.667 | test-calibrated A 0.634 B 0.667 B-A +0.032+-0.010 | P(box) round 0.0005 trunc 0.0004
+      rec      pseudo A 0.706 B 0.623 | test-calibrated A 0.705 B 0.622 B-A -0.083+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.370 B 0.371 | test-calibrated A 0.368 B 0.369 B-A +0.001+-0.017 | P(box) round 0.0000 trunc 0.0000
+W11 S3 pi 0.50 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.718, 0.533, 0.528, 0.311]
+      acc      pseudo A 0.687 B 0.682 | test-calibrated A 0.687 B 0.681 B-A -0.005+-0.009 | P(box) round 0.0180 trunc 0.0155
+      bacc     pseudo A 0.687 B 0.682 | test-calibrated A 0.687 B 0.681 B-A -0.005+-0.008 | P(box) round 0.0172 trunc 0.0148
+      F1       pseudo A 0.687 B 0.654 | test-calibrated A 0.687 B 0.653 B-A -0.033+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.687 B 0.680 | test-calibrated A 0.686 B 0.679 B-A -0.008+-0.009 | P(box) round 0.0121 trunc 0.0097
+      wF1      pseudo A 0.687 B 0.680 | test-calibrated A 0.687 B 0.679 B-A -0.008+-0.009 | P(box) round 0.0131 trunc 0.0103
+      MCC      pseudo A 0.375 B 0.369 | test-calibrated A 0.373 B 0.367 B-A -0.006+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.687 B 0.717 | test-calibrated A 0.687 B 0.716 B-A +0.029+-0.010 | P(box) round 0.0100 trunc 0.0105
+      rec      pseudo A 0.687 B 0.602 | test-calibrated A 0.687 B 0.601 B-A -0.086+-0.011 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.375 B 0.364 | test-calibrated A 0.373 B 0.362 B-A -0.011+-0.017 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.20 | pseudo groups 11/10/01/00 [0.413, 0.087, 0.007, 0.493] pos rate [0.365, 0.133, 0.156, 0.074]
+      acc      pseudo A 0.625 B 0.684 | test-calibrated A 0.625 B 0.684 B-A +0.059+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.695 B 0.712 | test-calibrated A 0.695 B 0.712 B-A +0.017+-0.009 | P(box) round 0.0481 trunc 0.0511
+      F1       pseudo A 0.464 B 0.490 | test-calibrated A 0.464 B 0.490 B-A +0.026+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.588 B 0.630 | test-calibrated A 0.588 B 0.630 B-A +0.043+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.662 B 0.715 | test-calibrated A 0.662 B 0.715 B-A +0.053+-0.007 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.312 B 0.344 | test-calibrated A 0.313 B 0.344 B-A +0.032+-0.015 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.325 B 0.361 | test-calibrated A 0.325 B 0.362 B-A +0.037+-0.008 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.812 B 0.759 | test-calibrated A 0.813 B 0.760 B-A -0.053+-0.015 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.249 B 0.300 | test-calibrated A 0.250 B 0.301 B-A +0.051+-0.013 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.23 | pseudo groups 11/10/01/00 [0.414, 0.086, 0.006, 0.494] pos rate [0.413, 0.168, 0.17, 0.089]
+      acc      pseudo A 0.640 B 0.693 | test-calibrated A 0.641 B 0.694 B-A +0.053+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.698 B 0.712 | test-calibrated A 0.698 B 0.712 B-A +0.014+-0.009 | P(box) round 0.0554 trunc 0.0606
+      F1       pseudo A 0.507 B 0.528 | test-calibrated A 0.507 B 0.528 B-A +0.021+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.612 B 0.651 | test-calibrated A 0.612 B 0.651 B-A +0.039+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.669 B 0.717 | test-calibrated A 0.669 B 0.717 B-A +0.048+-0.007 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.334 B 0.362 | test-calibrated A 0.334 B 0.362 B-A +0.028+-0.015 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.370 B 0.409 | test-calibrated A 0.370 B 0.409 B-A +0.039+-0.008 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.805 B 0.747 | test-calibrated A 0.805 B 0.747 B-A -0.059+-0.015 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.281 B 0.329 | test-calibrated A 0.281 B 0.329 B-A +0.048+-0.014 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.25 | pseudo groups 11/10/01/00 [0.414, 0.086, 0.006, 0.494] pos rate [0.443, 0.194, 0.203, 0.099]
+      acc      pseudo A 0.650 B 0.699 | test-calibrated A 0.650 B 0.699 B-A +0.049+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.700 B 0.712 | test-calibrated A 0.700 B 0.712 B-A +0.012+-0.009 | P(box) round 0.0586 trunc 0.0650
+      F1       pseudo A 0.533 B 0.551 | test-calibrated A 0.533 B 0.551 B-A +0.018+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.627 B 0.662 | test-calibrated A 0.627 B 0.662 B-A +0.036+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.673 B 0.718 | test-calibrated A 0.674 B 0.718 B-A +0.045+-0.008 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.347 B 0.372 | test-calibrated A 0.347 B 0.373 B-A +0.026+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.400 B 0.439 | test-calibrated A 0.400 B 0.440 B-A +0.040+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.800 B 0.738 | test-calibrated A 0.800 B 0.738 B-A -0.062+-0.015 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.300 B 0.346 | test-calibrated A 0.300 B 0.346 B-A +0.046+-0.015 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.27 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.472, 0.216, 0.245, 0.11]
+      acc      pseudo A 0.658 B 0.704 | test-calibrated A 0.658 B 0.704 B-A +0.046+-0.008 | P(box) round 0.0001 trunc 0.0000
+      bacc     pseudo A 0.701 B 0.712 | test-calibrated A 0.701 B 0.712 B-A +0.011+-0.009 | P(box) round 0.0572 trunc 0.0648
+      F1       pseudo A 0.556 B 0.571 | test-calibrated A 0.556 B 0.571 B-A +0.015+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.639 B 0.673 | test-calibrated A 0.639 B 0.672 B-A +0.033+-0.008 | P(box) round 0.0003 trunc 0.0002
+      wF1      pseudo A 0.677 B 0.719 | test-calibrated A 0.677 B 0.719 B-A +0.042+-0.008 | P(box) round 0.0002 trunc 0.0002
+      MCC      pseudo A 0.357 B 0.382 | test-calibrated A 0.357 B 0.382 B-A +0.025+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.428 B 0.469 | test-calibrated A 0.428 B 0.469 B-A +0.041+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.793 B 0.730 | test-calibrated A 0.793 B 0.729 B-A -0.064+-0.014 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.317 B 0.361 | test-calibrated A 0.317 B 0.361 B-A +0.044+-0.015 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.30 | pseudo groups 11/10/01/00 [0.416, 0.084, 0.004, 0.496] pos rate [0.516, 0.245, 0.299, 0.128]
+      acc      pseudo A 0.671 B 0.712 | test-calibrated A 0.670 B 0.712 B-A +0.041+-0.008 | P(box) round 0.0003 trunc 0.0005
+      bacc     pseudo A 0.703 B 0.714 | test-calibrated A 0.703 B 0.714 B-A +0.011+-0.009 | P(box) round 0.0556 trunc 0.0639
+      F1       pseudo A 0.588 B 0.600 | test-calibrated A 0.588 B 0.599 B-A +0.011+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.657 B 0.687 | test-calibrated A 0.657 B 0.687 B-A +0.030+-0.008 | P(box) round 0.0028 trunc 0.0019
+      wF1      pseudo A 0.684 B 0.722 | test-calibrated A 0.684 B 0.722 B-A +0.038+-0.008 | P(box) round 0.0009 trunc 0.0006
+      MCC      pseudo A 0.372 B 0.398 | test-calibrated A 0.372 B 0.397 B-A +0.025+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.471 B 0.514 | test-calibrated A 0.470 B 0.514 B-A +0.044+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.784 B 0.720 | test-calibrated A 0.784 B 0.719 B-A -0.065+-0.014 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.341 B 0.384 | test-calibrated A 0.341 B 0.384 B-A +0.043+-0.016 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.35 | pseudo groups 11/10/01/00 [0.416, 0.084, 0.004, 0.495] pos rate [0.585, 0.3, 0.485, 0.16]
+      acc      pseudo A 0.687 B 0.721 | test-calibrated A 0.687 B 0.721 B-A +0.034+-0.009 | P(box) round 0.0042 trunc 0.0047
+      bacc     pseudo A 0.706 B 0.716 | test-calibrated A 0.706 B 0.716 B-A +0.010+-0.009 | P(box) round 0.0507 trunc 0.0586
+      F1       pseudo A 0.632 B 0.637 | test-calibrated A 0.632 B 0.637 B-A +0.005+-0.010 | P(box) round 0.0048 trunc 0.0030
+      macroF1  pseudo A 0.680 B 0.705 | test-calibrated A 0.680 B 0.705 B-A +0.025+-0.009 | P(box) round 0.0205 trunc 0.0181
+      wF1      pseudo A 0.694 B 0.726 | test-calibrated A 0.694 B 0.725 B-A +0.031+-0.008 | P(box) round 0.0057 trunc 0.0059
+      MCC      pseudo A 0.393 B 0.418 | test-calibrated A 0.392 B 0.417 B-A +0.025+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.537 B 0.584 | test-calibrated A 0.537 B 0.584 B-A +0.047+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.768 B 0.701 | test-calibrated A 0.767 B 0.701 B-A -0.067+-0.013 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.374 B 0.414 | test-calibrated A 0.374 B 0.413 B-A +0.039+-0.017 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.40 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.647, 0.373, 0.46, 0.197]
+      acc      pseudo A 0.701 B 0.722 | test-calibrated A 0.700 B 0.721 B-A +0.021+-0.009 | P(box) round 0.0313 trunc 0.0354
+      bacc     pseudo A 0.709 B 0.715 | test-calibrated A 0.709 B 0.714 B-A +0.005+-0.009 | P(box) round 0.0434 trunc 0.0533
+      F1       pseudo A 0.668 B 0.661 | test-calibrated A 0.667 B 0.660 B-A -0.007+-0.010 | P(box) round 0.0131 trunc 0.0120
+      macroF1  pseudo A 0.698 B 0.713 | test-calibrated A 0.697 B 0.712 B-A +0.015+-0.009 | P(box) round 0.0576 trunc 0.0617
+      wF1      pseudo A 0.704 B 0.723 | test-calibrated A 0.703 B 0.722 B-A +0.019+-0.009 | P(box) round 0.0352 trunc 0.0394
+      MCC      pseudo A 0.410 B 0.426 | test-calibrated A 0.409 B 0.424 B-A +0.016+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.601 B 0.645 | test-calibrated A 0.600 B 0.644 B-A +0.044+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.751 B 0.678 | test-calibrated A 0.750 B 0.676 B-A -0.074+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.402 B 0.425 | test-calibrated A 0.400 B 0.424 B-A +0.024+-0.017 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.42 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.669, 0.401, 0.471, 0.214]
+      acc      pseudo A 0.705 B 0.721 | test-calibrated A 0.704 B 0.720 B-A +0.016+-0.009 | P(box) round 0.0435 trunc 0.0503
+      bacc     pseudo A 0.710 B 0.714 | test-calibrated A 0.709 B 0.713 B-A +0.004+-0.009 | P(box) round 0.0372 trunc 0.0469
+      F1       pseudo A 0.679 B 0.668 | test-calibrated A 0.678 B 0.667 B-A -0.011+-0.010 | P(box) round 0.0078 trunc 0.0072
+      macroF1  pseudo A 0.703 B 0.714 | test-calibrated A 0.702 B 0.713 B-A +0.011+-0.009 | P(box) round 0.0574 trunc 0.0649
+      wF1      pseudo A 0.707 B 0.721 | test-calibrated A 0.706 B 0.720 B-A +0.014+-0.009 | P(box) round 0.0440 trunc 0.0530
+      MCC      pseudo A 0.415 B 0.428 | test-calibrated A 0.413 B 0.426 B-A +0.013+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.625 B 0.668 | test-calibrated A 0.624 B 0.667 B-A +0.043+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.744 B 0.668 | test-calibrated A 0.743 B 0.667 B-A -0.076+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.410 B 0.428 | test-calibrated A 0.408 B 0.426 B-A +0.018+-0.017 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.45 | pseudo groups 11/10/01/00 [0.418, 0.083, 0.003, 0.497] pos rate [0.699, 0.452, 0.479, 0.24]
+      acc      pseudo A 0.709 B 0.716 | test-calibrated A 0.708 B 0.715 B-A +0.008+-0.009 | P(box) round 0.0503 trunc 0.0575
+      bacc     pseudo A 0.711 B 0.711 | test-calibrated A 0.710 B 0.710 B-A -0.000+-0.009 | P(box) round 0.0312 trunc 0.0346
+      F1       pseudo A 0.693 B 0.674 | test-calibrated A 0.692 B 0.673 B-A -0.019+-0.010 | P(box) round 0.0013 trunc 0.0013
+      macroF1  pseudo A 0.708 B 0.712 | test-calibrated A 0.707 B 0.710 B-A +0.004+-0.009 | P(box) round 0.0446 trunc 0.0502
+      wF1      pseudo A 0.709 B 0.715 | test-calibrated A 0.708 B 0.714 B-A +0.006+-0.009 | P(box) round 0.0462 trunc 0.0523
+      MCC      pseudo A 0.420 B 0.425 | test-calibrated A 0.417 B 0.422 B-A +0.005+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.659 B 0.698 | test-calibrated A 0.658 B 0.697 B-A +0.039+-0.010 | P(box) round 0.0005 trunc 0.0005
+      rec      pseudo A 0.732 B 0.652 | test-calibrated A 0.731 B 0.650 B-A -0.080+-0.011 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.417 B 0.424 | test-calibrated A 0.415 B 0.421 B-A +0.006+-0.017 | P(box) round 0.0000 trunc 0.0000
+W11 S1 pi 0.50 | pseudo groups 11/10/01/00 [0.418, 0.082, 0.002, 0.497] pos rate [0.747, 0.515, 0.559, 0.29]
+      acc      pseudo A 0.709 B 0.707 | test-calibrated A 0.708 B 0.705 B-A -0.002+-0.009 | P(box) round 0.0273 trunc 0.0310
+      bacc     pseudo A 0.709 B 0.707 | test-calibrated A 0.708 B 0.706 B-A -0.002+-0.008 | P(box) round 0.0272 trunc 0.0293
+      F1       pseudo A 0.709 B 0.681 | test-calibrated A 0.707 B 0.680 B-A -0.028+-0.009 | P(box) round 0.0001 trunc 0.0001
+      macroF1  pseudo A 0.709 B 0.705 | test-calibrated A 0.707 B 0.703 B-A -0.004+-0.009 | P(box) round 0.0204 trunc 0.0228
+      wF1      pseudo A 0.709 B 0.705 | test-calibrated A 0.708 B 0.704 B-A -0.004+-0.009 | P(box) round 0.0212 trunc 0.0232
+      MCC      pseudo A 0.418 B 0.419 | test-calibrated A 0.415 B 0.416 B-A +0.001+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.709 B 0.746 | test-calibrated A 0.708 B 0.745 B-A +0.037+-0.010 | P(box) round 0.0026 trunc 0.0023
+      rec      pseudo A 0.709 B 0.627 | test-calibrated A 0.708 B 0.625 B-A -0.082+-0.011 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.418 B 0.413 | test-calibrated A 0.415 B 0.411 B-A -0.004+-0.017 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.20 | pseudo groups 11/10/01/00 [0.414, 0.086, 0.006, 0.494] pos rate [0.35, 0.156, 0.153, 0.083]
+      acc      pseudo A 0.616 B 0.671 | test-calibrated A 0.616 B 0.672 B-A +0.055+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.682 B 0.693 | test-calibrated A 0.682 B 0.693 B-A +0.011+-0.010 | P(box) round 0.0632 trunc 0.0581
+      F1       pseudo A 0.452 B 0.470 | test-calibrated A 0.452 B 0.470 B-A +0.018+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.578 B 0.616 | test-calibrated A 0.578 B 0.616 B-A +0.038+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.654 B 0.703 | test-calibrated A 0.654 B 0.704 B-A +0.049+-0.007 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.291 B 0.312 | test-calibrated A 0.291 B 0.313 B-A +0.022+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.316 B 0.347 | test-calibrated A 0.316 B 0.347 B-A +0.031+-0.008 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.791 B 0.728 | test-calibrated A 0.791 B 0.728 B-A -0.062+-0.016 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.233 B 0.273 | test-calibrated A 0.233 B 0.273 B-A +0.041+-0.014 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.23 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.397, 0.184, 0.169, 0.099]
+      acc      pseudo A 0.631 B 0.681 | test-calibrated A 0.630 B 0.681 B-A +0.051+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.684 B 0.694 | test-calibrated A 0.684 B 0.695 B-A +0.010+-0.009 | P(box) round 0.0673 trunc 0.0649
+      F1       pseudo A 0.494 B 0.509 | test-calibrated A 0.493 B 0.509 B-A +0.015+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.601 B 0.636 | test-calibrated A 0.601 B 0.636 B-A +0.035+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.660 B 0.705 | test-calibrated A 0.660 B 0.705 B-A +0.046+-0.007 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.310 B 0.332 | test-calibrated A 0.310 B 0.332 B-A +0.022+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.361 B 0.394 | test-calibrated A 0.360 B 0.394 B-A +0.034+-0.008 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.784 B 0.720 | test-calibrated A 0.783 B 0.719 B-A -0.064+-0.015 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.261 B 0.302 | test-calibrated A 0.261 B 0.302 B-A +0.041+-0.014 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.25 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.427, 0.202, 0.215, 0.11]
+      acc      pseudo A 0.639 B 0.687 | test-calibrated A 0.639 B 0.687 B-A +0.048+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.685 B 0.696 | test-calibrated A 0.685 B 0.696 B-A +0.011+-0.009 | P(box) round 0.0679 trunc 0.0649
+      F1       pseudo A 0.519 B 0.533 | test-calibrated A 0.518 B 0.532 B-A +0.014+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.615 B 0.649 | test-calibrated A 0.615 B 0.648 B-A +0.034+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.663 B 0.707 | test-calibrated A 0.663 B 0.707 B-A +0.044+-0.008 | P(box) round 0.0001 trunc 0.0000
+      MCC      pseudo A 0.321 B 0.344 | test-calibrated A 0.321 B 0.344 B-A +0.023+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.389 B 0.425 | test-calibrated A 0.389 B 0.425 B-A +0.036+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.778 B 0.714 | test-calibrated A 0.778 B 0.713 B-A -0.064+-0.015 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.278 B 0.319 | test-calibrated A 0.278 B 0.319 B-A +0.041+-0.015 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.27 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.457, 0.223, 0.275, 0.121]
+      acc      pseudo A 0.648 B 0.692 | test-calibrated A 0.648 B 0.692 B-A +0.045+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.687 B 0.697 | test-calibrated A 0.687 B 0.697 B-A +0.010+-0.009 | P(box) round 0.0703 trunc 0.0674
+      F1       pseudo A 0.542 B 0.554 | test-calibrated A 0.542 B 0.554 B-A +0.012+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.628 B 0.660 | test-calibrated A 0.628 B 0.659 B-A +0.032+-0.008 | P(box) round 0.0001 trunc 0.0000
+      wF1      pseudo A 0.667 B 0.708 | test-calibrated A 0.667 B 0.708 B-A +0.041+-0.008 | P(box) round 0.0002 trunc 0.0002
+      MCC      pseudo A 0.332 B 0.355 | test-calibrated A 0.332 B 0.355 B-A +0.022+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.418 B 0.455 | test-calibrated A 0.418 B 0.455 B-A +0.038+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.773 B 0.708 | test-calibrated A 0.773 B 0.708 B-A -0.066+-0.014 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.295 B 0.336 | test-calibrated A 0.295 B 0.336 B-A +0.041+-0.015 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.30 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.5, 0.247, 0.387, 0.14]
+      acc      pseudo A 0.657 B 0.699 | test-calibrated A 0.657 B 0.699 B-A +0.042+-0.008 | P(box) round 0.0002 trunc 0.0001
+      bacc     pseudo A 0.687 B 0.699 | test-calibrated A 0.687 B 0.699 B-A +0.011+-0.009 | P(box) round 0.0697 trunc 0.0674
+      F1       pseudo A 0.572 B 0.582 | test-calibrated A 0.571 B 0.582 B-A +0.010+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.643 B 0.674 | test-calibrated A 0.643 B 0.673 B-A +0.030+-0.008 | P(box) round 0.0010 trunc 0.0005
+      wF1      pseudo A 0.672 B 0.710 | test-calibrated A 0.672 B 0.710 B-A +0.038+-0.008 | P(box) round 0.0007 trunc 0.0006
+      MCC      pseudo A 0.343 B 0.370 | test-calibrated A 0.343 B 0.369 B-A +0.026+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.457 B 0.499 | test-calibrated A 0.457 B 0.499 B-A +0.042+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.762 B 0.699 | test-calibrated A 0.762 B 0.698 B-A -0.064+-0.014 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.315 B 0.357 | test-calibrated A 0.315 B 0.357 B-A +0.042+-0.016 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.35 | pseudo groups 11/10/01/00 [0.416, 0.084, 0.004, 0.496] pos rate [0.566, 0.309, 0.401, 0.175]
+      acc      pseudo A 0.673 B 0.704 | test-calibrated A 0.672 B 0.704 B-A +0.031+-0.009 | P(box) round 0.0061 trunc 0.0056
+      bacc     pseudo A 0.690 B 0.698 | test-calibrated A 0.690 B 0.698 B-A +0.008+-0.009 | P(box) round 0.0719 trunc 0.0676
+      F1       pseudo A 0.615 B 0.616 | test-calibrated A 0.614 B 0.615 B-A +0.001+-0.010 | P(box) round 0.0005 trunc 0.0002
+      macroF1  pseudo A 0.665 B 0.688 | test-calibrated A 0.665 B 0.687 B-A +0.022+-0.009 | P(box) round 0.0186 trunc 0.0141
+      wF1      pseudo A 0.680 B 0.709 | test-calibrated A 0.680 B 0.709 B-A +0.029+-0.008 | P(box) round 0.0109 trunc 0.0104
+      MCC      pseudo A 0.362 B 0.383 | test-calibrated A 0.362 B 0.382 B-A +0.020+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.523 B 0.564 | test-calibrated A 0.522 B 0.564 B-A +0.042+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.747 B 0.677 | test-calibrated A 0.747 B 0.677 B-A -0.070+-0.013 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.346 B 0.378 | test-calibrated A 0.345 B 0.378 B-A +0.033+-0.016 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.40 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.625, 0.383, 0.432, 0.214]
+      acc      pseudo A 0.685 B 0.704 | test-calibrated A 0.684 B 0.703 B-A +0.019+-0.009 | P(box) round 0.0492 trunc 0.0484
+      bacc     pseudo A 0.692 B 0.695 | test-calibrated A 0.692 B 0.695 B-A +0.003+-0.009 | P(box) round 0.0586 trunc 0.0555
+      F1       pseudo A 0.650 B 0.639 | test-calibrated A 0.649 B 0.638 B-A -0.011+-0.010 | P(box) round 0.0030 trunc 0.0019
+      macroF1  pseudo A 0.681 B 0.694 | test-calibrated A 0.681 B 0.693 B-A +0.012+-0.009 | P(box) round 0.0656 trunc 0.0593
+      wF1      pseudo A 0.688 B 0.705 | test-calibrated A 0.687 B 0.704 B-A +0.017+-0.009 | P(box) round 0.0569 trunc 0.0567
+      MCC      pseudo A 0.377 B 0.388 | test-calibrated A 0.376 B 0.387 B-A +0.011+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.585 B 0.623 | test-calibrated A 0.584 B 0.623 B-A +0.039+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.731 B 0.655 | test-calibrated A 0.730 B 0.654 B-A -0.076+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.369 B 0.388 | test-calibrated A 0.368 B 0.386 B-A +0.019+-0.017 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.42 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.646, 0.418, 0.453, 0.23]
+      acc      pseudo A 0.689 B 0.702 | test-calibrated A 0.688 B 0.701 B-A +0.013+-0.009 | P(box) round 0.0752 trunc 0.0719
+      bacc     pseudo A 0.694 B 0.694 | test-calibrated A 0.693 B 0.693 B-A +0.001+-0.009 | P(box) round 0.0461 trunc 0.0417
+      F1       pseudo A 0.662 B 0.645 | test-calibrated A 0.660 B 0.644 B-A -0.016+-0.010 | P(box) round 0.0021 trunc 0.0016
+      macroF1  pseudo A 0.687 B 0.694 | test-calibrated A 0.686 B 0.693 B-A +0.008+-0.009 | P(box) round 0.0695 trunc 0.0653
+      wF1      pseudo A 0.691 B 0.702 | test-calibrated A 0.690 B 0.701 B-A +0.011+-0.009 | P(box) round 0.0754 trunc 0.0739
+      MCC      pseudo A 0.382 B 0.388 | test-calibrated A 0.381 B 0.387 B-A +0.006+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.609 B 0.645 | test-calibrated A 0.608 B 0.644 B-A +0.037+-0.010 | P(box) round 0.0001 trunc 0.0000
+      rec      pseudo A 0.725 B 0.645 | test-calibrated A 0.724 B 0.644 B-A -0.079+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.377 B 0.388 | test-calibrated A 0.375 B 0.387 B-A +0.011+-0.017 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.45 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.678, 0.458, 0.521, 0.257]
+      acc      pseudo A 0.691 B 0.698 | test-calibrated A 0.691 B 0.698 B-A +0.007+-0.009 | P(box) round 0.0726 trunc 0.0729
+      bacc     pseudo A 0.693 B 0.692 | test-calibrated A 0.693 B 0.692 B-A -0.001+-0.009 | P(box) round 0.0384 trunc 0.0369
+      F1       pseudo A 0.675 B 0.653 | test-calibrated A 0.674 B 0.653 B-A -0.022+-0.010 | P(box) round 0.0005 trunc 0.0006
+      macroF1  pseudo A 0.691 B 0.693 | test-calibrated A 0.690 B 0.693 B-A +0.003+-0.009 | P(box) round 0.0540 trunc 0.0521
+      wF1      pseudo A 0.692 B 0.697 | test-calibrated A 0.691 B 0.697 B-A +0.005+-0.009 | P(box) round 0.0655 trunc 0.0643
+      MCC      pseudo A 0.385 B 0.388 | test-calibrated A 0.383 B 0.387 B-A +0.003+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.641 B 0.677 | test-calibrated A 0.641 B 0.676 B-A +0.035+-0.010 | P(box) round 0.0004 trunc 0.0006
+      rec      pseudo A 0.713 B 0.632 | test-calibrated A 0.712 B 0.631 B-A -0.081+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.383 B 0.387 | test-calibrated A 0.381 B 0.386 B-A +0.005+-0.017 | P(box) round 0.0000 trunc 0.0000
+W14 S3 pi 0.50 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.726, 0.528, 0.537, 0.305]
+      acc      pseudo A 0.694 B 0.689 | test-calibrated A 0.693 B 0.688 B-A -0.004+-0.009 | P(box) round 0.0245 trunc 0.0223
+      bacc     pseudo A 0.694 B 0.689 | test-calibrated A 0.693 B 0.688 B-A -0.004+-0.009 | P(box) round 0.0229 trunc 0.0205
+      F1       pseudo A 0.694 B 0.662 | test-calibrated A 0.693 B 0.661 B-A -0.032+-0.010 | P(box) round 0.0001 trunc 0.0001
+      macroF1  pseudo A 0.694 B 0.687 | test-calibrated A 0.693 B 0.686 B-A -0.006+-0.009 | P(box) round 0.0173 trunc 0.0152
+      wF1      pseudo A 0.694 B 0.687 | test-calibrated A 0.693 B 0.686 B-A -0.006+-0.009 | P(box) round 0.0179 trunc 0.0163
+      MCC      pseudo A 0.387 B 0.383 | test-calibrated A 0.385 B 0.381 B-A -0.004+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.693 B 0.725 | test-calibrated A 0.693 B 0.724 B-A +0.032+-0.010 | P(box) round 0.0073 trunc 0.0072
+      rec      pseudo A 0.694 B 0.609 | test-calibrated A 0.693 B 0.608 B-A -0.085+-0.011 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.387 B 0.378 | test-calibrated A 0.385 B 0.376 B-A -0.009+-0.017 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.20 | pseudo groups 11/10/01/00 [0.412, 0.088, 0.008, 0.492] pos rate [0.365, 0.129, 0.15, 0.075]
+      acc      pseudo A 0.624 B 0.683 | test-calibrated A 0.624 B 0.684 B-A +0.060+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.694 B 0.712 | test-calibrated A 0.694 B 0.713 B-A +0.018+-0.009 | P(box) round 0.0441 trunc 0.0479
+      F1       pseudo A 0.463 B 0.490 | test-calibrated A 0.463 B 0.490 B-A +0.027+-0.009 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.587 B 0.630 | test-calibrated A 0.587 B 0.631 B-A +0.043+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.661 B 0.714 | test-calibrated A 0.662 B 0.715 B-A +0.053+-0.007 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.310 B 0.343 | test-calibrated A 0.311 B 0.344 B-A +0.033+-0.015 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.324 B 0.361 | test-calibrated A 0.324 B 0.362 B-A +0.038+-0.008 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.810 B 0.759 | test-calibrated A 0.811 B 0.760 B-A -0.051+-0.015 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.248 B 0.300 | test-calibrated A 0.249 B 0.301 B-A +0.052+-0.013 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.23 | pseudo groups 11/10/01/00 [0.413, 0.087, 0.007, 0.493] pos rate [0.413, 0.161, 0.191, 0.089]
+      acc      pseudo A 0.640 B 0.694 | test-calibrated A 0.640 B 0.695 B-A +0.055+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.697 B 0.713 | test-calibrated A 0.698 B 0.714 B-A +0.016+-0.009 | P(box) round 0.0499 trunc 0.0564
+      F1       pseudo A 0.506 B 0.530 | test-calibrated A 0.507 B 0.530 B-A +0.023+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.611 B 0.651 | test-calibrated A 0.612 B 0.652 B-A +0.040+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.668 B 0.717 | test-calibrated A 0.668 B 0.718 B-A +0.049+-0.007 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.332 B 0.363 | test-calibrated A 0.333 B 0.364 B-A +0.031+-0.015 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.370 B 0.410 | test-calibrated A 0.370 B 0.410 B-A +0.040+-0.008 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.804 B 0.748 | test-calibrated A 0.804 B 0.749 B-A -0.056+-0.015 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.279 B 0.331 | test-calibrated A 0.280 B 0.331 B-A +0.051+-0.014 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.25 | pseudo groups 11/10/01/00 [0.414, 0.086, 0.006, 0.494] pos rate [0.444, 0.185, 0.171, 0.099]
+      acc      pseudo A 0.650 B 0.700 | test-calibrated A 0.650 B 0.700 B-A +0.051+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.700 B 0.713 | test-calibrated A 0.700 B 0.713 B-A +0.014+-0.009 | P(box) round 0.0573 trunc 0.0611
+      F1       pseudo A 0.533 B 0.552 | test-calibrated A 0.533 B 0.552 B-A +0.019+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.626 B 0.663 | test-calibrated A 0.626 B 0.663 B-A +0.037+-0.008 | P(box) round 0.0000 trunc 0.0000
+      wF1      pseudo A 0.673 B 0.719 | test-calibrated A 0.673 B 0.719 B-A +0.046+-0.007 | P(box) round 0.0000 trunc 0.0000
+      MCC      pseudo A 0.346 B 0.374 | test-calibrated A 0.346 B 0.374 B-A +0.029+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.400 B 0.440 | test-calibrated A 0.400 B 0.441 B-A +0.041+-0.008 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.799 B 0.740 | test-calibrated A 0.799 B 0.740 B-A -0.059+-0.014 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.299 B 0.348 | test-calibrated A 0.299 B 0.348 B-A +0.049+-0.015 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.27 | pseudo groups 11/10/01/00 [0.414, 0.086, 0.006, 0.494] pos rate [0.474, 0.208, 0.204, 0.11]
+      acc      pseudo A 0.659 B 0.705 | test-calibrated A 0.659 B 0.705 B-A +0.047+-0.008 | P(box) round 0.0000 trunc 0.0000
+      bacc     pseudo A 0.701 B 0.714 | test-calibrated A 0.701 B 0.714 B-A +0.013+-0.009 | P(box) round 0.0563 trunc 0.0624
+      F1       pseudo A 0.557 B 0.573 | test-calibrated A 0.556 B 0.573 B-A +0.016+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.640 B 0.674 | test-calibrated A 0.639 B 0.674 B-A +0.035+-0.008 | P(box) round 0.0002 trunc 0.0001
+      wF1      pseudo A 0.678 B 0.720 | test-calibrated A 0.678 B 0.721 B-A +0.043+-0.008 | P(box) round 0.0001 trunc 0.0001
+      MCC      pseudo A 0.357 B 0.384 | test-calibrated A 0.357 B 0.385 B-A +0.027+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.429 B 0.471 | test-calibrated A 0.429 B 0.471 B-A +0.042+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.794 B 0.732 | test-calibrated A 0.794 B 0.732 B-A -0.062+-0.014 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.317 B 0.364 | test-calibrated A 0.317 B 0.364 B-A +0.047+-0.015 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.30 | pseudo groups 11/10/01/00 [0.415, 0.085, 0.005, 0.495] pos rate [0.517, 0.239, 0.256, 0.128]
+      acc      pseudo A 0.670 B 0.712 | test-calibrated A 0.670 B 0.712 B-A +0.042+-0.008 | P(box) round 0.0005 trunc 0.0001
+      bacc     pseudo A 0.703 B 0.715 | test-calibrated A 0.703 B 0.714 B-A +0.012+-0.009 | P(box) round 0.0541 trunc 0.0627
+      F1       pseudo A 0.588 B 0.600 | test-calibrated A 0.587 B 0.600 B-A +0.012+-0.010 | P(box) round 0.0000 trunc 0.0000
+      macroF1  pseudo A 0.657 B 0.688 | test-calibrated A 0.656 B 0.687 B-A +0.031+-0.008 | P(box) round 0.0022 trunc 0.0016
+      wF1      pseudo A 0.684 B 0.723 | test-calibrated A 0.684 B 0.723 B-A +0.039+-0.008 | P(box) round 0.0009 trunc 0.0006
+      MCC      pseudo A 0.372 B 0.399 | test-calibrated A 0.371 B 0.398 B-A +0.027+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.470 B 0.515 | test-calibrated A 0.470 B 0.514 B-A +0.044+-0.009 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.784 B 0.721 | test-calibrated A 0.784 B 0.720 B-A -0.064+-0.013 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.341 B 0.385 | test-calibrated A 0.340 B 0.385 B-A +0.044+-0.016 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.35 | pseudo groups 11/10/01/00 [0.416, 0.084, 0.004, 0.496] pos rate [0.587, 0.292, 0.451, 0.16]
+      acc      pseudo A 0.688 B 0.722 | test-calibrated A 0.687 B 0.722 B-A +0.035+-0.008 | P(box) round 0.0029 trunc 0.0032
+      bacc     pseudo A 0.706 B 0.718 | test-calibrated A 0.706 B 0.718 B-A +0.012+-0.009 | P(box) round 0.0479 trunc 0.0559
+      F1       pseudo A 0.632 B 0.639 | test-calibrated A 0.632 B 0.639 B-A +0.007+-0.010 | P(box) round 0.0049 trunc 0.0031
+      macroF1  pseudo A 0.680 B 0.707 | test-calibrated A 0.680 B 0.706 B-A +0.026+-0.009 | P(box) round 0.0159 trunc 0.0163
+      wF1      pseudo A 0.695 B 0.727 | test-calibrated A 0.695 B 0.727 B-A +0.032+-0.008 | P(box) round 0.0041 trunc 0.0048
+      MCC      pseudo A 0.393 B 0.421 | test-calibrated A 0.393 B 0.421 B-A +0.028+-0.016 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.538 B 0.586 | test-calibrated A 0.538 B 0.586 B-A +0.048+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.768 B 0.703 | test-calibrated A 0.768 B 0.703 B-A -0.065+-0.013 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.375 B 0.416 | test-calibrated A 0.375 B 0.416 B-A +0.041+-0.016 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.40 | pseudo groups 11/10/01/00 [0.416, 0.084, 0.004, 0.496] pos rate [0.648, 0.356, 0.526, 0.198]
+      acc      pseudo A 0.699 B 0.724 | test-calibrated A 0.699 B 0.723 B-A +0.024+-0.009 | P(box) round 0.0196 trunc 0.0222
+      bacc     pseudo A 0.708 B 0.716 | test-calibrated A 0.707 B 0.716 B-A +0.009+-0.009 | P(box) round 0.0498 trunc 0.0591
+      F1       pseudo A 0.666 B 0.663 | test-calibrated A 0.665 B 0.662 B-A -0.003+-0.010 | P(box) round 0.0211 trunc 0.0172
+      macroF1  pseudo A 0.696 B 0.714 | test-calibrated A 0.696 B 0.714 B-A +0.018+-0.009 | P(box) round 0.0456 trunc 0.0483
+      wF1      pseudo A 0.702 B 0.725 | test-calibrated A 0.702 B 0.724 B-A +0.022+-0.009 | P(box) round 0.0236 trunc 0.0270
+      MCC      pseudo A 0.407 B 0.429 | test-calibrated A 0.406 B 0.428 B-A +0.022+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.599 B 0.647 | test-calibrated A 0.599 B 0.647 B-A +0.048+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.749 B 0.680 | test-calibrated A 0.749 B 0.679 B-A -0.070+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.399 B 0.429 | test-calibrated A 0.397 B 0.428 B-A +0.030+-0.017 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.42 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.672, 0.386, 0.509, 0.214]
+      acc      pseudo A 0.704 B 0.723 | test-calibrated A 0.703 B 0.722 B-A +0.019+-0.009 | P(box) round 0.0335 trunc 0.0399
+      bacc     pseudo A 0.710 B 0.716 | test-calibrated A 0.709 B 0.715 B-A +0.007+-0.008 | P(box) round 0.0475 trunc 0.0540
+      F1       pseudo A 0.678 B 0.670 | test-calibrated A 0.677 B 0.669 B-A -0.008+-0.010 | P(box) round 0.0132 trunc 0.0123
+      macroF1  pseudo A 0.702 B 0.716 | test-calibrated A 0.701 B 0.715 B-A +0.014+-0.009 | P(box) round 0.0529 trunc 0.0622
+      wF1      pseudo A 0.706 B 0.723 | test-calibrated A 0.705 B 0.722 B-A +0.017+-0.009 | P(box) round 0.0366 trunc 0.0435
+      MCC      pseudo A 0.414 B 0.432 | test-calibrated A 0.412 B 0.430 B-A +0.018+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.624 B 0.670 | test-calibrated A 0.623 B 0.670 B-A +0.046+-0.010 | P(box) round 0.0000 trunc 0.0000
+      rec      pseudo A 0.743 B 0.670 | test-calibrated A 0.742 B 0.669 B-A -0.073+-0.012 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.408 B 0.432 | test-calibrated A 0.406 B 0.430 B-A +0.024+-0.017 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.45 | pseudo groups 11/10/01/00 [0.417, 0.083, 0.003, 0.497] pos rate [0.702, 0.435, 0.51, 0.241]
+      acc      pseudo A 0.708 B 0.719 | test-calibrated A 0.707 B 0.718 B-A +0.011+-0.009 | P(box) round 0.0523 trunc 0.0604
+      bacc     pseudo A 0.710 B 0.713 | test-calibrated A 0.709 B 0.712 B-A +0.003+-0.008 | P(box) round 0.0408 trunc 0.0460
+      F1       pseudo A 0.692 B 0.677 | test-calibrated A 0.691 B 0.675 B-A -0.016+-0.010 | P(box) round 0.0035 trunc 0.0032
+      macroF1  pseudo A 0.707 B 0.714 | test-calibrated A 0.706 B 0.713 B-A +0.007+-0.009 | P(box) round 0.0514 trunc 0.0582
+      wF1      pseudo A 0.709 B 0.718 | test-calibrated A 0.707 B 0.717 B-A +0.009+-0.009 | P(box) round 0.0499 trunc 0.0575
+      MCC      pseudo A 0.418 B 0.429 | test-calibrated A 0.416 B 0.427 B-A +0.011+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.658 B 0.701 | test-calibrated A 0.657 B 0.700 B-A +0.043+-0.010 | P(box) round 0.0002 trunc 0.0002
+      rec      pseudo A 0.731 B 0.654 | test-calibrated A 0.730 B 0.653 B-A -0.077+-0.011 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.416 B 0.428 | test-calibrated A 0.413 B 0.426 B-A +0.013+-0.017 | P(box) round 0.0000 trunc 0.0000
+W14 S1 pi 0.50 | pseudo groups 11/10/01/00 [0.418, 0.083, 0.003, 0.497] pos rate [0.749, 0.513, 0.601, 0.288]
+      acc      pseudo A 0.710 B 0.709 | test-calibrated A 0.709 B 0.708 B-A -0.001+-0.009 | P(box) round 0.0295 trunc 0.0334
+      bacc     pseudo A 0.710 B 0.709 | test-calibrated A 0.709 B 0.708 B-A -0.001+-0.008 | P(box) round 0.0297 trunc 0.0320
+      F1       pseudo A 0.710 B 0.683 | test-calibrated A 0.709 B 0.682 B-A -0.027+-0.009 | P(box) round 0.0001 trunc 0.0002
+      macroF1  pseudo A 0.710 B 0.707 | test-calibrated A 0.709 B 0.706 B-A -0.003+-0.009 | P(box) round 0.0239 trunc 0.0246
+      wF1      pseudo A 0.710 B 0.707 | test-calibrated A 0.709 B 0.706 B-A -0.003+-0.009 | P(box) round 0.0243 trunc 0.0252
+      MCC      pseudo A 0.420 B 0.423 | test-calibrated A 0.418 B 0.421 B-A +0.003+-0.017 | P(box) round 0.0000 trunc 0.0000
+      prec     pseudo A 0.710 B 0.748 | test-calibrated A 0.709 B 0.747 B-A +0.038+-0.010 | P(box) round 0.0020 trunc 0.0019
+      rec      pseudo A 0.710 B 0.629 | test-calibrated A 0.709 B 0.627 B-A -0.082+-0.011 | P(box) round 0.0000 trunc 0.0000
+      kappa    pseudo A 0.420 B 0.417 | test-calibrated A 0.418 B 0.415 B-A -0.003+-0.017 | P(box) round 0.0000 trunc 0.0000

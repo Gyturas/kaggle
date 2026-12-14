@@ -1,0 +1,16 @@
+max |diff| vs evaluated sid3 fit: pi 0.00e+00 r 0.00e+00
+train (559668, 21) ['userId', 'cut', 'pp_mixsid_1', 'llr_mixsid_1', 'pp_mixsidxp_1', 'pp_mixsid_2', 'llr_mixsid_2', 'pp_mixsidxp_2', 'pp_mixsid_3', 'llr_mixsid_3', 'pp_mixsidxp_3', 'mixsid_lq', 'pp_mixsid3_1', 'llr_mixsid3_1', 'pp_mixsid3xp_1', 'pp_mixsid3_2', 'llr_mixsid3_2', 'pp_mixsid3xp_2', 'pp_mixsid3_3', 'llr_mixsid3_3', 'pp_mixsid3xp_3']
+test (2903, 21) ['userId', 'cut', 'pp_mixsid_1', 'llr_mixsid_1', 'pp_mixsidxp_1', 'pp_mixsid_2', 'llr_mixsid_2', 'pp_mixsidxp_2', 'pp_mixsid_3', 'llr_mixsid_3', 'pp_mixsidxp_3', 'mixsid_lq', 'pp_mixsid3_1', 'llr_mixsid3_1', 'pp_mixsid3xp_1', 'pp_mixsid3_2', 'llr_mixsid3_2', 'pp_mixsid3xp_2', 'pp_mixsid3_3', 'llr_mixsid3_3', 'pp_mixsid3xp_3']
+test mean pp (happy, angry, adheavy) [0.097 0.106 0.093]
+   bootstrap sid3 vs sid: AUC S3 +0.0019 (boot mean +0.0020, 95% CI [+0.0009, +0.0032], P>0 1.00) | AUC S1 +0.0020 (boot mean +0.0020, 95% CI [+0.0010, +0.0032], P>0 1.00) | acc S3 +0.0018 (boot mean +0.0016, 95% CI [-0.0000, +0.0032], P>0 0.96)
+   bootstrap sid3 vs l4x: AUC S3 +0.0199 (boot mean +0.0200, 95% CI [+0.0144, +0.0262], P>0 1.00) | AUC S1 +0.0163 (boot mean +0.0164, 95% CI [+0.0113, +0.0231], P>0 1.00) | acc S3 +0.0136 (boot mean +0.0135, 95% CI [+0.0083, +0.0190], P>0 1.00)
+mixsid3k4 (saved OOF)                    AUC S3 0.7804 S1 0.7987 | acc S3 (pi=q=.35/.40/.45) 0.7326 0.7221 0.7133 mean 0.7226
+early fit (events before 10-31, users alive at 10-31): pi [0.676 0.135 0.101 0.088]
+lr30 + static-band model fitted before 10-31 AUC S3 0.7794 S1 0.7977 | acc S3 (pi=q=.35/.40/.45) 0.7309 0.7217 0.7120 mean 0.7215
+   + 0.5 base blend                      AUC S3 0.7735 S1 0.7954 | acc S3 (pi=q=.35/.40/.45) 0.7261 0.7128 0.7072 mean 0.7154
+   110s
+   bootstrap early fit vs 11-20 fit (sid): AUC S3 +0.0009 (boot mean +0.0010, 95% CI [+0.0001, +0.0017], P>0 1.00) | AUC S1 +0.0010 (boot mean +0.0011, 95% CI [+0.0003, +0.0018], P>0 1.00) | acc S3 +0.0007 (boot mean +0.0005, 95% CI [-0.0009, +0.0019], P>0 0.74)
+lr30 + mixsid3, C=0.03                   AUC S3 0.7804 S1 0.7987 | acc S3 (pi=q=.35/.40/.45) 0.7315 0.7231 0.7136 mean 0.7227
+   + 0.5 base blend                      AUC S3 0.7742 S1 0.7960 | acc S3 (pi=q=.35/.40/.45) 0.7256 0.7131 0.7072 mean 0.7153
+   135s
+   bootstrap C=0.03 vs C=0.01: AUC S3 +0.0000 (boot mean +0.0000, 95% CI [-0.0001, +0.0001], P>0 0.62) | AUC S1 -0.0000 (boot mean -0.0000, 95% CI [-0.0001, +0.0001], P>0 0.48) | acc S3 +0.0001 (boot mean +0.0001, 95% CI [-0.0003, +0.0006], P>0 0.68)

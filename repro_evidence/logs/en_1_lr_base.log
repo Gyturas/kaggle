@@ -1,0 +1,4 @@
+lr30 + base (0) C=0.01                   AUC S3 0.7562 S1 0.7790 | acc S3 (pi=q=.35/.40/.45) 0.7146 0.7021 0.6953 mean 0.7040
+  0.5 rk + 0.5 base blend                AUC S3 0.7585 S1 0.7818 | acc S3 (pi=q=.35/.40/.45) 0.7149 0.7051 0.6990 mean 0.7064
+12 s
+uv run --project "<项目目录>" python -W ignore  bas  18.72s user 2.10s system 132% cpu 15.726 total

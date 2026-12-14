@@ -1,0 +1,11 @@
+12:55:43 start r4_ens_lgb.py base r60
+dataset built 66 features 3 s
+fold 0 23 s
+fold 1 45 s
+fold 2 69 s
+fold 3 93 s
+fold 4 113 s
+ens_lgbbaser60300_m_s1                   AUC S3 0.7551 S1 0.7792 | acc S3 (pi=q=.35/.40/.45) 0.7168 0.7066 0.6965 mean 0.7066
+   + 0.5 base blend                      AUC S3 0.7578 S1 0.7818 | acc S3 (pi=q=.35/.40/.45) 0.7170 0.7072 0.6996 mean 0.7079
+                                         wins vs ref on 0/7 cuts | 114s
+12:57:46 end r4_ens_lgb.py base r60 (exit 0)

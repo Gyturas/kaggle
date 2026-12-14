@@ -1,0 +1,8 @@
+fold 0 19 s
+fold 1 22 s
+fold 2 26 s
+fold 3 30 s
+fold 4 34 s
+fbeh_expolr_a0.0001                      AUC S3 0.7156 S1 0.7487 | acc S3 (pi=q=.35/.40/.45) 0.6800 0.6652 0.6603 mean 0.6685
+  0.5 rk(that) + 0.5 rk(base blend)      AUC S3 0.7441 S1 0.7727 | acc S3 (pi=q=.35/.40/.45) 0.7051 0.6922 0.6830 mean 0.6934
+done 36 s

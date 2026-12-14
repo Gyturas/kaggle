@@ -1,0 +1,51 @@
+within-block optimum shares (blocks 1/2/3) and BA difference candidate - current, by ROC source and pi_b
+  pi make-up (lead)             [0.227, 0.55, 0.427, 0.079] | ROC audit 10-15..10-21          : best shares 1.00/0.90/0.015 | cand - cur +0.0010 | best - cur +0.0037
+  pi make-up (lead)             [0.227, 0.55, 0.427, 0.079] | ROC audit 10-22..10-30          : best shares 1.00/0.90/0.010 | cand - cur +0.0004 | best - cur +0.0026
+  pi make-up (lead)             [0.227, 0.55, 0.427, 0.079] | ROC audit 10-31..11-06 (eval)   : best shares 0.95/0.86/0.015 | cand - cur +0.0023 | best - cur +0.0037
+  pi make-up (lead)             [0.227, 0.55, 0.427, 0.079] | ROC s3m 10-31..11-06            : best shares 0.96/0.85/0.015 | cand - cur +0.0035 | best - cur +0.0043
+  pi make-up (lead)             [0.227, 0.55, 0.427, 0.079] | ROC s3m 11-07..11-09 (held-out) : best shares 0.98/0.78/0.000 | cand - cur +0.0010 | best - cur +0.0021
+  pi hazard x 732 (lead)        [0.214, 0.561, 0.428, 0.079] | ROC audit 10-15..10-21          : best shares 1.00/0.90/0.015 | cand - cur +0.0012 | best - cur +0.0043
+  pi hazard x 732 (lead)        [0.214, 0.561, 0.428, 0.079] | ROC audit 10-22..10-30          : best shares 1.00/0.90/0.015 | cand - cur +0.0005 | best - cur +0.0032
+  pi hazard x 732 (lead)        [0.214, 0.561, 0.428, 0.079] | ROC audit 10-31..11-06 (eval)   : best shares 0.95/0.86/0.015 | cand - cur +0.0025 | best - cur +0.0041
+  pi hazard x 732 (lead)        [0.214, 0.561, 0.428, 0.079] | ROC s3m 10-31..11-06            : best shares 0.96/0.85/0.015 | cand - cur +0.0037 | best - cur +0.0047
+  pi hazard x 732 (lead)        [0.214, 0.561, 0.428, 0.079] | ROC s3m 11-07..11-09 (held-out) : best shares 0.98/0.78/0.000 | cand - cur +0.0011 | best - cur +0.0023
+  pi this lens, posterior mean  [0.217, 0.564, 0.38, 0.076] | ROC audit 10-15..10-21          : best shares 1.00/0.90/0.015 | cand - cur -0.0001 | best - cur +0.0015
+  pi this lens, posterior mean  [0.217, 0.564, 0.38, 0.076] | ROC audit 10-22..10-30          : best shares 1.00/0.70/0.010 | cand - cur -0.0009 | best - cur +0.0012
+  pi this lens, posterior mean  [0.217, 0.564, 0.38, 0.076] | ROC audit 10-31..11-06 (eval)   : best shares 0.95/0.74/0.015 | cand - cur +0.0015 | best - cur +0.0027
+  pi this lens, posterior mean  [0.217, 0.564, 0.38, 0.076] | ROC s3m 10-31..11-06            : best shares 0.96/0.74/0.015 | cand - cur +0.0021 | best - cur +0.0027
+  pi this lens, posterior mean  [0.217, 0.564, 0.38, 0.076] | ROC s3m 11-07..11-09 (held-out) : best shares 0.98/0.77/0.000 | cand - cur +0.0008 | best - cur +0.0011
+
+per-block contribution of cand - cur (BA points) at the posterior-mean pi_b
+  audit 10-15..10-21           block 1: -0.0009 (churners among the 5 changed users 2.2, implied posterior 0.44) | block 2: +0.0008 (churners among the 30 changed users 8.4, implied posterior 0.28) | block 3: -0.0000 (churners among the 8 changed users 2.0, implied posterior 0.25)
+  audit 10-22..10-30           block 1: -0.0011 (churners among the 5 changed users 2.4, implied posterior 0.48) | block 2: -0.0001 (churners among the 30 changed users 7.4, implied posterior 0.25) | block 3: +0.0002 (churners among the 8 changed users 1.7, implied posterior 0.22)
+  audit 10-31..11-06 (eval)    block 1: -0.0002 (churners among the 5 changed users 1.4, implied posterior 0.29) | block 2: +0.0010 (churners among the 30 changed users 8.5, implied posterior 0.28) | block 3: +0.0007 (churners among the 8 changed users 1.3, implied posterior 0.16)
+  s3m 10-31..11-06             block 1: +0.0003 (churners among the 5 changed users 1.0, implied posterior 0.19) | block 2: +0.0008 (churners among the 30 changed users 8.3, implied posterior 0.28) | block 3: +0.0010 (churners among the 8 changed users 0.9, implied posterior 0.11)
+  s3m 11-07..11-09 (held-out)  block 1: +0.0002 (churners among the 5 changed users 1.0, implied posterior 0.20) | block 2: +0.0006 (churners among the 30 changed users 8.1, implied posterior 0.27) | block 3: -0.0001 (churners among the 8 changed users 2.1, implied posterior 0.26)
+
+sensitivity: cand - cur over pi_2 (rows) x pi_3 (cols); pi_0, pi_1 at posterior mean
+  ROC audit 10-31..11-06 (eval): pi_3 =   0.040   0.060   0.080   0.100   0.120
+    pi_2 0.32: +0.0002 -0.0001 -0.0003 -0.0003 -0.0004
+    pi_2 0.35: +0.0007 +0.0004 +0.0002 +0.0002 +0.0001
+    pi_2 0.38: +0.0019 +0.0016 +0.0015 +0.0014 +0.0013
+    pi_2 0.41: +0.0022 +0.0020 +0.0018 +0.0017 +0.0016
+    pi_2 0.44: +0.0033 +0.0030 +0.0028 +0.0027 +0.0026
+  ROC s3m 11-07..11-09 (held-out): pi_3 =   0.040   0.060   0.080   0.100   0.120
+    pi_2 0.32: +0.0008 +0.0005 -0.0002 -0.0006 -0.0010
+    pi_2 0.35: +0.0011 +0.0008 +0.0001 -0.0003 -0.0007
+    pi_2 0.38: +0.0016 +0.0013 +0.0006 +0.0002 -0.0002
+    pi_2 0.41: +0.0020 +0.0016 +0.0010 +0.0006 +0.0002
+    pi_2 0.44: +0.0021 +0.0017 +0.0011 +0.0007 +0.0003
+
+posterior expectation of cand - cur and of (per-draw-optimal) best - cur; 300 draws (pi_b draw x user bootstrap)
+  ROC audit 10-31..11-06 (eval)    candidate                               : mean +0.0014 sd 0.0021 90% [-0.0019, +0.0048] P>0 0.76
+  ROC audit 10-31..11-06 (eval)    moderate-lower b2 (0.31,0.98,0.70,0.03) : mean +0.0005 sd 0.0014 90% [-0.0017, +0.0027] P>0 0.64
+  ROC audit 10-31..11-06 (eval)    b2 only 0.70 (1.00,0.70,0.049)          : mean +0.0002 sd 0.0011 90% [-0.0016, +0.0022] P>0 0.54
+  ROC audit 10-31..11-06 (eval)    b3 only 0.02 (1.00,0.65,0.02)           : mean +0.0008 sd 0.0006 90% [-0.0004, +0.0017] P>0 0.89
+  ROC s3m 11-07..11-09 (held-out)  candidate                               : mean +0.0007 sd 0.0023 90% [-0.0030, +0.0043] P>0 0.63
+  ROC s3m 11-07..11-09 (held-out)  moderate-lower b2 (0.31,0.98,0.70,0.03) : mean -0.0002 sd 0.0017 90% [-0.0031, +0.0026] P>0 0.45
+  ROC s3m 11-07..11-09 (held-out)  b2 only 0.70 (1.00,0.70,0.049)          : mean -0.0003 sd 0.0013 90% [-0.0021, +0.0019] P>0 0.41
+  ROC s3m 11-07..11-09 (held-out)  b3 only 0.02 (1.00,0.65,0.02)           : mean -0.0000 sd 0.0011 90% [-0.0020, +0.0016] P>0 0.53
+  ROC audit 10-22..10-30           candidate                               : mean -0.0004 sd 0.0017 90% [-0.0032, +0.0024] P>0 0.38
+  ROC audit 10-22..10-30           moderate-lower b2 (0.31,0.98,0.70,0.03) : mean -0.0001 sd 0.0013 90% [-0.0023, +0.0024] P>0 0.45
+  ROC audit 10-22..10-30           b2 only 0.70 (1.00,0.70,0.049)          : mean +0.0003 sd 0.0010 90% [-0.0012, +0.0020] P>0 0.60
+  ROC audit 10-22..10-30           b3 only 0.02 (1.00,0.65,0.02)           : mean +0.0005 sd 0.0008 90% [-0.0009, +0.0017] P>0 0.75

@@ -1,0 +1,199 @@
+rerun ref LR vs saved audit_lr30_l4chxp: max |oof diff| 0.00e+00, max |test diff| 1.78e-15
+rerun ref LGB 300 rounds vs saved audit_lgb60_chunk: max |oof diff| 0.00e+00, max |test diff| 1.11e-16
+rerun ref LGB 450 rounds vs saved audit_lgb60_chunk: max |oof diff| 1.20e-01, max |test diff| 5.75e-02
+rerun ref LGB 600 rounds vs saved audit_lgb60_chunk: max |oof diff| 1.69e-01, max |test diff| 9.23e-02
+   -> reference LGB = 300 rounds
+lgb ym11 300 rounds: S3-11 eval AUC 0.7723 bacc@.38 0.7087
+lgb ym11 450 rounds: S3-11 eval AUC 0.7711 bacc@.38 0.7076
+lgb ym11 600 rounds: S3-11 eval AUC 0.7699 bacc@.38 0.7039
+   -> lgb ym11 = 300 rounds (best S3-11 eval AUC, same rule as r4_audit_lgb.py on S3-14)
+lgb ref-nospan 300 rounds: S3-11 eval AUC 0.7719 bacc@.38 0.7083
+lgb ref-nospan 450 rounds: S3-11 eval AUC 0.7712 bacc@.38 0.7060
+lgb ref-nospan 600 rounds: S3-11 eval AUC 0.7705 bacc@.38 0.7076
+   -> lgb ref-nospan = 300 rounds (best S3-11 eval AUC, same rule as r4_audit_lgb.py on S3-14)
+lgb ym11-nospan 300 rounds: S3-11 eval AUC 0.7726 bacc@.38 0.7079
+lgb ym11-nospan 450 rounds: S3-11 eval AUC 0.7716 bacc@.38 0.7055
+lgb ym11-nospan 600 rounds: S3-11 eval AUC 0.7706 bacc@.38 0.7033
+   -> lgb ym11-nospan = 300 rounds (best S3-11 eval AUC, same rule as r4_audit_lgb.py on S3-14)
+rebuilt reference blend vs saved audit_blend_lr7_lgb3: max |oof diff| 1.11e-16, max |test diff| 1.11e-16
+
+=== S3-11 metrics (pseudo-test pi .26; bacc = balanced accuracy with the top q labelled 1)
+lr_ref14                           S3-11 eval: AUC 0.7777 bacc@.38 0.7065 best 0.7083 (q 0.36) | held-out: AUC 0.7774 bacc@.38 0.7101 best 0.7110 (q 0.39) | S3-14: AUC 0.7848 bacc@.38 0.7125 | 3s
+lr_b11                             S3-11 eval: AUC 0.7775 bacc@.38 0.7072 best 0.7085 (q 0.36) | held-out: AUC 0.7775 bacc@.38 0.7104 best 0.7114 (q 0.40) | S3-14: AUC 0.7846 bacc@.38 0.7131 | 3s
+lr_c11s3                           S3-11 eval: AUC 0.7772 bacc@.38 0.7063 best 0.7083 (q 0.40) | held-out: AUC 0.7789 bacc@.38 0.7077 best 0.7106 (q 0.41) | S3-14: AUC 0.7840 bacc@.38 0.7135 | 3s
+lr_e14song                         S3-11 eval: AUC 0.7779 bacc@.38 0.7065 best 0.7080 (q 0.35) | held-out: AUC 0.7776 bacc@.38 0.7094 best 0.7095 (q 0.39) | S3-14: AUC 0.7852 bacc@.38 0.7122 | 3s
+lr_e11song                         S3-11 eval: AUC 0.7778 bacc@.38 0.7065 best 0.7085 (q 0.36) | held-out: AUC 0.7777 bacc@.38 0.7094 best 0.7102 (q 0.40) | S3-14: AUC 0.7851 bacc@.38 0.7131 | 3s
+lr_e11songl4                       S3-11 eval: AUC 0.7778 bacc@.38 0.7069 best 0.7088 (q 0.35) | held-out: AUC 0.7778 bacc@.38 0.7095 best 0.7111 (q 0.40) | S3-14: AUC 0.7850 bacc@.38 0.7132 | 3s
+lr_d_b11_act                       S3-11 eval: AUC 0.7758 bacc@.38 0.7058 best 0.7064 (q 0.40) | held-out: AUC 0.7777 bacc@.38 0.7065 best 0.7100 (q 0.41) | S3-14: AUC 0.7824 bacc@.38 0.7119 | 3s
+lgb_ref                            S3-11 eval: AUC 0.7733 bacc@.38 0.7075 best 0.7075 (q 0.38) | held-out: AUC 0.7672 bacc@.38 0.7010 best 0.7042 (q 0.46) | S3-14: AUC 0.7796 bacc@.38 0.7131 | 3s
+lgb_ym11                           S3-11 eval: AUC 0.7723 bacc@.38 0.7087 best 0.7087 (q 0.38) | held-out: AUC 0.7683 bacc@.38 0.7063 best 0.7079 (q 0.39) | S3-14: AUC 0.7789 bacc@.38 0.7141 | 4s
+lgb_ref_ns                         S3-11 eval: AUC 0.7719 bacc@.38 0.7083 best 0.7083 (q 0.38) | held-out: AUC 0.7683 bacc@.38 0.7042 best 0.7079 (q 0.44) | S3-14: AUC 0.7786 bacc@.38 0.7138 | 4s
+lgb_ym11_ns                        S3-11 eval: AUC 0.7726 bacc@.38 0.7079 best 0.7091 (q 0.39) | held-out: AUC 0.7692 bacc@.38 0.7040 best 0.7064 (q 0.41) | S3-14: AUC 0.7793 bacc@.38 0.7152 | 4s
+ref_blend                          S3-11 eval: AUC 0.7779 bacc@.38 0.7092 best 0.7098 (q 0.37) | held-out: AUC 0.7760 bacc@.38 0.7106 best 0.7106 (q 0.38) | S3-14: AUC 0.7848 bacc@.38 0.7132 | 4s
+blend_b11_lgbym11                  S3-11 eval: AUC 0.7775 bacc@.38 0.7088 best 0.7089 (q 0.37) | held-out: AUC 0.7765 bacc@.38 0.7109 best 0.7110 (q 0.37) | S3-14: AUC 0.7845 bacc@.38 0.7145 | 4s
+blend_b11_lgbref                   S3-11 eval: AUC 0.7778 bacc@.38 0.7093 best 0.7102 (q 0.37) | held-out: AUC 0.7761 bacc@.38 0.7099 best 0.7099 (q 0.38) | S3-14: AUC 0.7847 bacc@.38 0.7142 | 4s
+blend_ref14_lgbym11                S3-11 eval: AUC 0.7776 bacc@.38 0.7093 best 0.7093 (q 0.37) | held-out: AUC 0.7763 bacc@.38 0.7106 best 0.7111 (q 0.37) | S3-14: AUC 0.7846 bacc@.38 0.7139 | 4s
+blend_ref14_lgbref_ns              S3-11 eval: AUC 0.7775 bacc@.38 0.7094 best 0.7094 (q 0.38) | held-out: AUC 0.7762 bacc@.38 0.7108 best 0.7108 (q 0.38) | S3-14: AUC 0.7845 bacc@.38 0.7139 | 4s
+blend_b11_lgbref_ns                S3-11 eval: AUC 0.7774 bacc@.38 0.7095 best 0.7095 (q 0.38) | held-out: AUC 0.7764 bacc@.38 0.7115 best 0.7115 (q 0.38) | S3-14: AUC 0.7844 bacc@.38 0.7142 | 4s
+blend_b11_lgbym11_ns               S3-11 eval: AUC 0.7776 bacc@.38 0.7096 best 0.7096 (q 0.38) | held-out: AUC 0.7767 bacc@.38 0.7112 best 0.7112 (q 0.38) | S3-14: AUC 0.7846 bacc@.38 0.7153 | 4s
+
+=== test predictions vs the reference blend (q .38 -> top 1103 of 2903 labelled 1)
+lr_ref14               Spearman with ref 0.9976 | top-1103 labels changed   44
+lr_b11                 Spearman with ref 0.9970 | top-1103 labels changed   54
+lr_c11s3               Spearman with ref 0.9913 | top-1103 labels changed   74
+lr_e14song             Spearman with ref 0.9978 | top-1103 labels changed   54
+lr_e11song             Spearman with ref 0.9974 | top-1103 labels changed   62
+lr_e11songl4           Spearman with ref 0.9973 | top-1103 labels changed   58
+lr_d_b11_act           Spearman with ref 0.9846 | top-1103 labels changed   68
+lgb_ref                Spearman with ref 0.9869 | top-1103 labels changed  138
+lgb_ym11               Spearman with ref 0.9866 | top-1103 labels changed  142
+lgb_ref_ns             Spearman with ref 0.9848 | top-1103 labels changed  146
+lgb_ym11_ns            Spearman with ref 0.9860 | top-1103 labels changed  146
+ref_blend              Spearman with ref 1.0000 | top-1103 labels changed    0
+blend_b11_lgbym11      Spearman with ref 0.9995 | top-1103 labels changed   24
+blend_b11_lgbref       Spearman with ref 0.9998 | top-1103 labels changed   18
+blend_ref14_lgbym11    Spearman with ref 0.9998 | top-1103 labels changed   14
+blend_ref14_lgbref_ns  Spearman with ref 0.9997 | top-1103 labels changed   16
+blend_b11_lgbref_ns    Spearman with ref 0.9996 | top-1103 labels changed   24
+blend_b11_lgbym11_ns   Spearman with ref 0.9994 | top-1103 labels changed   30
+
+=== agreement between model pairs: Spearman on eval S3-11 rows / held-out S3-11 rows / test
+lgb_ref        vs lr_ref14       0.9691 / 0.9638 / 0.9736
+lgb_ref_ns     vs lr_ref14       0.9689 / 0.9660 / 0.9717
+lgb_ref        vs lgb_ref_ns     0.9948 / 0.9919 / 0.9974
+lgb_ym11       vs lgb_ym11_ns    0.9952 / 0.9947 / 0.9986
+lgb_ym11_ns    vs lr_b11         0.9691 / 0.9663 / 0.9729
+lr_b11         vs lr_ref14       0.9995 / 0.9995 / 0.9996
+lr_e11songl4   vs lr_b11         0.9994 / 0.9993 / 0.9994
+
+=== user-cluster bootstrap (200 reps), variant - ref_blend
+lr_ref14
+    ev_auc         diff -0.0002 | boot mean -0.0002 [-0.0012, +0.0008] P>0 0.39
+    ev_bacc38      diff -0.0026 | boot mean -0.0021 [-0.0055, +0.0015] P>0 0.10
+    ev_bacc_best   diff -0.0016 | boot mean -0.0016 [-0.0042, +0.0010] P>0 0.15
+    ho_auc         diff +0.0014 | boot mean +0.0015 [+0.0001, +0.0029] P>0 0.99
+    ho_bacc38      diff -0.0005 | boot mean +0.0005 [-0.0037, +0.0050] P>0 0.58
+    ho_bacc_best   diff +0.0004 | boot mean +0.0001 [-0.0034, +0.0032] P>0 0.56
+lr_b11
+    ev_auc         diff -0.0004 | boot mean -0.0004 [-0.0016, +0.0007] P>0 0.27
+    ev_bacc38      diff -0.0020 | boot mean -0.0020 [-0.0057, +0.0019] P>0 0.13
+    ev_bacc_best   diff -0.0013 | boot mean -0.0014 [-0.0040, +0.0016] P>0 0.19
+    ho_auc         diff +0.0016 | boot mean +0.0016 [+0.0000, +0.0031] P>0 0.98
+    ho_bacc38      diff -0.0002 | boot mean +0.0005 [-0.0039, +0.0046] P>0 0.59
+    ho_bacc_best   diff +0.0008 | boot mean +0.0005 [-0.0032, +0.0037] P>0 0.58
+lr_c11s3
+    ev_auc         diff -0.0008 | boot mean -0.0007 [-0.0027, +0.0017] P>0 0.26
+    ev_bacc38      diff -0.0028 | boot mean -0.0024 [-0.0074, +0.0025] P>0 0.17
+    ev_bacc_best   diff -0.0015 | boot mean -0.0009 [-0.0042, +0.0029] P>0 0.32
+    ho_auc         diff +0.0030 | boot mean +0.0031 [+0.0008, +0.0057] P>0 1.00
+    ho_bacc38      diff -0.0029 | boot mean -0.0018 [-0.0077, +0.0049] P>0 0.27
+    ho_bacc_best   diff +0.0001 | boot mean +0.0002 [-0.0045, +0.0047] P>0 0.55
+lr_e14song
+    ev_auc         diff +0.0000 | boot mean +0.0000 [-0.0011, +0.0012] P>0 0.51
+    ev_bacc38      diff -0.0027 | boot mean -0.0027 [-0.0058, +0.0007] P>0 0.07
+    ev_bacc_best   diff -0.0018 | boot mean -0.0017 [-0.0048, +0.0013] P>0 0.14
+    ho_auc         diff +0.0016 | boot mean +0.0017 [+0.0003, +0.0031] P>0 0.99
+    ho_bacc38      diff -0.0011 | boot mean -0.0002 [-0.0043, +0.0035] P>0 0.47
+    ho_bacc_best   diff -0.0011 | boot mean -0.0006 [-0.0040, +0.0029] P>0 0.38
+lr_e11song
+    ev_auc         diff -0.0001 | boot mean -0.0001 [-0.0013, +0.0011] P>0 0.43
+    ev_bacc38      diff -0.0027 | boot mean -0.0026 [-0.0059, +0.0012] P>0 0.09
+    ev_bacc_best   diff -0.0013 | boot mean -0.0015 [-0.0045, +0.0016] P>0 0.18
+    ho_auc         diff +0.0018 | boot mean +0.0018 [+0.0004, +0.0034] P>0 0.98
+    ho_bacc38      diff -0.0012 | boot mean -0.0002 [-0.0047, +0.0044] P>0 0.48
+    ho_bacc_best   diff -0.0003 | boot mean -0.0003 [-0.0040, +0.0031] P>0 0.51
+lr_e11songl4
+    ev_auc         diff -0.0002 | boot mean -0.0002 [-0.0013, +0.0010] P>0 0.39
+    ev_bacc38      diff -0.0022 | boot mean -0.0022 [-0.0053, +0.0010] P>0 0.14
+    ev_bacc_best   diff -0.0011 | boot mean -0.0012 [-0.0043, +0.0021] P>0 0.21
+    ho_auc         diff +0.0018 | boot mean +0.0018 [+0.0003, +0.0033] P>0 0.99
+    ho_bacc38      diff -0.0011 | boot mean -0.0003 [-0.0046, +0.0038] P>0 0.43
+    ho_bacc_best   diff +0.0006 | boot mean -0.0001 [-0.0043, +0.0036] P>0 0.51
+lr_d_b11_act
+    ev_auc         diff -0.0021 | boot mean -0.0020 [-0.0045, +0.0008] P>0 0.10
+    ev_bacc38      diff -0.0033 | boot mean -0.0028 [-0.0079, +0.0024] P>0 0.10
+    ev_bacc_best   diff -0.0035 | boot mean -0.0022 [-0.0057, +0.0020] P>0 0.14
+    ho_auc         diff +0.0018 | boot mean +0.0019 [-0.0010, +0.0048] P>0 0.88
+    ho_bacc38      diff -0.0041 | boot mean -0.0032 [-0.0087, +0.0029] P>0 0.14
+    ho_bacc_best   diff -0.0006 | boot mean -0.0009 [-0.0052, +0.0036] P>0 0.37
+lgb_ref
+    ev_auc         diff -0.0046 | boot mean -0.0047 [-0.0072, -0.0023] P>0 0.00
+    ev_bacc38      diff -0.0017 | boot mean -0.0011 [-0.0073, +0.0041] P>0 0.33
+    ev_bacc_best   diff -0.0023 | boot mean -0.0018 [-0.0062, +0.0028] P>0 0.23
+    ho_auc         diff -0.0088 | boot mean -0.0089 [-0.0122, -0.0061] P>0 0.00
+    ho_bacc38      diff -0.0096 | boot mean -0.0085 [-0.0165, -0.0028] P>0 0.00
+    ho_bacc_best   diff -0.0064 | boot mean -0.0064 [-0.0129, -0.0009] P>0 0.01
+lgb_ym11
+    ev_auc         diff -0.0056 | boot mean -0.0056 [-0.0084, -0.0031] P>0 0.00
+    ev_bacc38      diff -0.0005 | boot mean -0.0007 [-0.0063, +0.0051] P>0 0.41
+    ev_bacc_best   diff -0.0011 | boot mean -0.0016 [-0.0063, +0.0038] P>0 0.24
+    ho_auc         diff -0.0076 | boot mean -0.0077 [-0.0113, -0.0045] P>0 0.00
+    ho_bacc38      diff -0.0042 | boot mean -0.0041 [-0.0111, +0.0021] P>0 0.13
+    ho_bacc_best   diff -0.0027 | boot mean -0.0030 [-0.0092, +0.0018] P>0 0.15
+lgb_ref_ns
+    ev_auc         diff -0.0060 | boot mean -0.0060 [-0.0086, -0.0034] P>0 0.00
+    ev_bacc38      diff -0.0009 | boot mean -0.0009 [-0.0062, +0.0045] P>0 0.36
+    ev_bacc_best   diff -0.0015 | boot mean -0.0019 [-0.0061, +0.0030] P>0 0.22
+    ho_auc         diff -0.0077 | boot mean -0.0078 [-0.0110, -0.0044] P>0 0.00
+    ho_bacc38      diff -0.0063 | boot mean -0.0055 [-0.0129, +0.0012] P>0 0.08
+    ho_bacc_best   diff -0.0027 | boot mean -0.0038 [-0.0110, +0.0025] P>0 0.10
+lgb_ym11_ns
+    ev_auc         diff -0.0053 | boot mean -0.0054 [-0.0080, -0.0025] P>0 0.00
+    ev_bacc38      diff -0.0013 | boot mean -0.0011 [-0.0070, +0.0043] P>0 0.36
+    ev_bacc_best   diff -0.0007 | boot mean -0.0014 [-0.0062, +0.0039] P>0 0.28
+    ho_auc         diff -0.0067 | boot mean -0.0068 [-0.0101, -0.0038] P>0 0.00
+    ho_bacc38      diff -0.0066 | boot mean -0.0057 [-0.0134, +0.0003] P>0 0.04
+    ho_bacc_best   diff -0.0042 | boot mean -0.0039 [-0.0112, +0.0017] P>0 0.10
+blend_b11_lgbym11
+    ev_auc         diff -0.0004 | boot mean -0.0004 [-0.0010, +0.0001] P>0 0.07
+    ev_bacc38      diff -0.0004 | boot mean -0.0001 [-0.0020, +0.0017] P>0 0.49
+    ev_bacc_best   diff -0.0010 | boot mean -0.0005 [-0.0022, +0.0013] P>0 0.27
+    ho_auc         diff +0.0005 | boot mean +0.0005 [-0.0001, +0.0012] P>0 0.93
+    ho_bacc38      diff +0.0003 | boot mean +0.0009 [-0.0009, +0.0031] P>0 0.78
+    ho_bacc_best   diff +0.0004 | boot mean +0.0005 [-0.0016, +0.0028] P>0 0.70
+blend_b11_lgbref
+    ev_auc         diff -0.0001 | boot mean -0.0001 [-0.0004, +0.0001] P>0 0.21
+    ev_bacc38      diff +0.0001 | boot mean +0.0001 [-0.0008, +0.0012] P>0 0.56
+    ev_bacc_best   diff +0.0003 | boot mean +0.0003 [-0.0006, +0.0012] P>0 0.72
+    ho_auc         diff +0.0002 | boot mean +0.0002 [-0.0002, +0.0005] P>0 0.82
+    ho_bacc38      diff -0.0007 | boot mean +0.0002 [-0.0014, +0.0017] P>0 0.61
+    ho_bacc_best   diff -0.0007 | boot mean -0.0000 [-0.0014, +0.0013] P>0 0.51
+blend_ref14_lgbym11
+    ev_auc         diff -0.0003 | boot mean -0.0003 [-0.0007, +0.0001] P>0 0.09
+    ev_bacc38      diff +0.0001 | boot mean -0.0001 [-0.0018, +0.0012] P>0 0.45
+    ev_bacc_best   diff -0.0005 | boot mean -0.0005 [-0.0020, +0.0008] P>0 0.27
+    ho_auc         diff +0.0004 | boot mean +0.0004 [-0.0001, +0.0009] P>0 0.94
+    ho_bacc38      diff +0.0000 | boot mean +0.0006 [-0.0014, +0.0029] P>0 0.73
+    ho_bacc_best   diff +0.0005 | boot mean +0.0005 [-0.0014, +0.0026] P>0 0.70
+blend_ref14_lgbref_ns
+    ev_auc         diff -0.0004 | boot mean -0.0004 [-0.0009, -0.0001] P>0 0.01
+    ev_bacc38      diff +0.0002 | boot mean +0.0002 [-0.0015, +0.0017] P>0 0.62
+    ev_bacc_best   diff -0.0004 | boot mean -0.0004 [-0.0018, +0.0011] P>0 0.29
+    ho_auc         diff +0.0003 | boot mean +0.0003 [-0.0002, +0.0008] P>0 0.82
+    ho_bacc38      diff +0.0002 | boot mean +0.0005 [-0.0016, +0.0029] P>0 0.69
+    ho_bacc_best   diff +0.0002 | boot mean +0.0004 [-0.0014, +0.0023] P>0 0.69
+blend_b11_lgbref_ns
+    ev_auc         diff -0.0005 | boot mean -0.0006 [-0.0011, -0.0000] P>0 0.01
+    ev_bacc38      diff +0.0003 | boot mean +0.0002 [-0.0011, +0.0016] P>0 0.62
+    ev_bacc_best   diff -0.0003 | boot mean -0.0003 [-0.0017, +0.0012] P>0 0.34
+    ho_auc         diff +0.0005 | boot mean +0.0005 [-0.0001, +0.0010] P>0 0.93
+    ho_bacc38      diff +0.0009 | boot mean +0.0010 [-0.0012, +0.0033] P>0 0.79
+    ho_bacc_best   diff +0.0009 | boot mean +0.0007 [-0.0014, +0.0028] P>0 0.79
+blend_b11_lgbym11_ns
+    ev_auc         diff -0.0004 | boot mean -0.0004 [-0.0010, +0.0002] P>0 0.10
+    ev_bacc38      diff +0.0005 | boot mean +0.0003 [-0.0015, +0.0020] P>0 0.64
+    ev_bacc_best   diff -0.0002 | boot mean -0.0003 [-0.0018, +0.0012] P>0 0.33
+    ho_auc         diff +0.0007 | boot mean +0.0007 [+0.0000, +0.0015] P>0 0.97
+    ho_bacc38      diff +0.0006 | boot mean +0.0005 [-0.0016, +0.0026] P>0 0.70
+    ho_bacc_best   diff +0.0006 | boot mean +0.0006 [-0.0014, +0.0026] P>0 0.70
+
+=== bacc@.38 on S3-11 eval cuts at pi .23 / .26 / .29
+lr_ref14               0.7058 0.7065 0.7082
+lr_b11                 0.7061 0.7072 0.7080
+ref_blend              0.7066 0.7092 0.7099
+blend_b11_lgbym11      0.7075 0.7088 0.7085
+blend_b11_lgbref       0.7065 0.7093 0.7103
+blend_ref14_lgbym11    0.7072 0.7093 0.7090
+blend_ref14_lgbref_ns  0.7073 0.7094 0.7087
+blend_b11_lgbref_ns    0.7067 0.7095 0.7094
+blend_b11_lgbym11_ns   0.7078 0.7096 0.7085

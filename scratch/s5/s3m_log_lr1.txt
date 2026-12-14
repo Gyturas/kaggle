@@ -1,0 +1,9 @@
+ref14: feats l4 (45), label y14, C 0.01, train rows per fold ~362908
+ref14                              S3-11 eval: AUC 0.7777 bacc@.38 0.7065 best 0.7083 (q 0.36) | held-out: AUC 0.7774 bacc@.38 0.7101 best 0.7110 (q 0.39) | S3-14: AUC 0.7848 bacc@.38 0.7125 | 14s
+b11: feats l4 (45), label y11, C 0.01, train rows per fold ~362908
+b11                                S3-11 eval: AUC 0.7775 bacc@.38 0.7072 best 0.7085 (q 0.36) | held-out: AUC 0.7775 bacc@.38 0.7104 best 0.7114 (q 0.40) | S3-14: AUC 0.7846 bacc@.38 0.7131 | 29s
+c11s3: feats l4 (45), label s3, C 0.01, train rows per fold ~298557
+c11s3                              S3-11 eval: AUC 0.7772 bacc@.38 0.7063 best 0.7083 (q 0.40) | held-out: AUC 0.7789 bacc@.38 0.7077 best 0.7106 (q 0.41) | S3-14: AUC 0.7840 bacc@.38 0.7135 | 41s
+dact: feats l4 (45), label act, C 0.01, train rows per fold ~341994
+   activity model AUC (a11 among non-cancellers), eval cuts: 0.7855
+   activity model AUC (a11 among non-cancellers), held-out cuts: 0.7894

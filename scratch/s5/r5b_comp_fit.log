@@ -1,0 +1,105 @@
+11-20 alive N per block [12744, 968, 1725, 2335] | test T per block [2077, 243, 300, 283]
+
+(A) per-block 11-day rates among users alive at the cut: C / D / A / I
+ block 0: 10-08:0.042/0.77/0.12 10-12:0.035/0.75/0.15 10-16:0.038/0.75/0.14 10-20:0.037/0.73/0.17 10-24:0.038/0.72/0.17 10-28:0.037/0.72/0.18 11-01:0.036/0.71/0.19 11-05:0.037/0.72/0.18 11-09:0.033/0.71/0.20
+ block 1: 10-08:0.233/0.54/0.13 10-12:0.192/0.55/0.17 10-16:0.210/0.53/0.17 10-20:0.185/0.53/0.21 10-24:0.172/0.54/0.19 10-28:0.167/0.53/0.22 11-01:0.143/0.53/0.24 11-05:0.163/0.53/0.23 11-09:0.134/0.54/0.26
+ block 2: 10-08:0.101/0.69/0.12 10-12:0.079/0.70/0.15 10-16:0.082/0.69/0.15 10-20:0.069/0.68/0.19 10-24:0.077/0.65/0.20 10-28:0.076/0.65/0.20 11-01:0.070/0.64/0.22 11-05:0.071/0.66/0.19 11-09:0.071/0.64/0.23
+ block 3: 10-08:0.018/0.83/0.12 10-12:0.017/0.79/0.16 10-16:0.013/0.81/0.14 10-20:0.010/0.78/0.17 10-24:0.014/0.79/0.17 10-28:0.015/0.79/0.18 11-01:0.015/0.76/0.20 11-05:0.012/0.78/0.18 11-09:0.009/0.76/0.20
+
+(B) Poisson make-up fits, expected test cancellers per block (blocks 0..3)
+  11-09 W11 coarse   M0 common sC       cancellers    464    139    131     22 (sum  755) | pi_b 0.223 0.571 0.435 0.078 | fitted T_b  2026   233   324   320 | sA 0.162 sI 0.000 | chi2 29.2 nll-dev vs M0 0.0
+  11-09 W11 coarse   M1 sC per block    cancellers    468    145    106      0 (sum  719) | pi_b 0.225 0.595 0.353 0.000 | fitted T_b  2057   241   303   302 | sA 0.164 sI 0.000 | chi2 24.2 nll-dev vs M0 5.1
+  11-09 W11 coarse   M2 sC,sA per block cancellers    390      9    135     75 (sum  608) | pi_b 0.188 0.035 0.448 0.263 | fitted T_b  2077   243   300   283 | sA 0.174 0.401 0.138 0.113 sI 0.000 | chi2 18.2 nll-dev vs M0 13.2
+  11-09 W11 lead     M0 common sC       cancellers    464    132    126     22 (sum  744) | pi_b 0.224 0.542 0.421 0.077 | fitted T_b  2036   227   320   320 | sA 0.163 sI 0.000 | chi2 59.7 nll-dev vs M0 0.0
+  11-09 W11 lead     M1 sC per block    cancellers    449    143    102      1 (sum  695) | pi_b 0.216 0.588 0.339 0.005 | fitted T_b  2057   240   300   306 | sA 0.167 sI 0.000 | chi2 56.1 nll-dev vs M0 4.2
+  11-09 W11 lead     M2 sC,sA per block cancellers    399     50    103     38 (sum  590) | pi_b 0.192 0.205 0.342 0.135 | fitted T_b  2077   243   300   283 | sA 0.174 0.332 0.166 0.134 sI 0.000 | chi2 48.5 nll-dev vs M0 12.4
+  11-09 W11 rec_act  M0 common sC       cancellers    448    134    130     21 (sum  734) | pi_b 0.216 0.553 0.435 0.074 | fitted T_b  2024   231   327   322 | sA 0.163 sI 0.000 | chi2 140.1 nll-dev vs M0 0.0
+  11-09 W11 rec_act  M1 sC per block    cancellers    467    143    101      0 (sum  712) | pi_b 0.225 0.589 0.338 0.000 | fitted T_b  2059   240   300   304 | sA 0.165 sI 0.000 | chi2 136.2 nll-dev vs M0 5.9
+  11-09 W11 rec_act  M2 sC,sA per block cancellers    425     96    101     31 (sum  653) | pi_b 0.205 0.396 0.336 0.108 | fitted T_b  2077   243   300   283 | sA 0.171 0.250 0.166 0.137 sI 0.000 | chi2 130.4 nll-dev vs M0 11.4
+  11-09 W11 beh      M0 common sC       cancellers    453    130    128     23 (sum  734) | pi_b 0.218 0.534 0.428 0.082 | fitted T_b  2031   224   324   324 | sA 0.164 sI 0.000 | chi2 129.9 nll-dev vs M0 0.0
+  11-09 W11 beh      M1 sC per block    cancellers    453    144    102      7 (sum  705) | pi_b 0.218 0.591 0.338 0.026 | fitted T_b  2052   240   300   312 | sA 0.166 sI 0.000 | chi2 125.2 nll-dev vs M0 4.8
+  11-09 W11 beh      M2 sC,sA per block cancellers    393     68    100     37 (sum  597) | pi_b 0.189 0.281 0.333 0.129 | fitted T_b  2077   243   300   283 | sA 0.175 0.302 0.167 0.134 sI 0.000 | chi2 116.3 nll-dev vs M0 14.5
+  11-09 W11 sess     M0 common sC       cancellers    466    134    121     21 (sum  740) | pi_b 0.224 0.550 0.402 0.073 | fitted T_b  2041   228   315   319 | sA 0.165 sI 0.000 | chi2 130.9 nll-dev vs M0 0.0
+  11-09 W11 sess     M1 sC per block    cancellers    467    141    104     15 (sum  727) | pi_b 0.225 0.579 0.346 0.052 | fitted T_b  2052   236   300   315 | sA 0.166 sI 0.000 | chi2 130.9 nll-dev vs M0 1.3
+  11-09 W11 sess     M2 sC,sA per block cancellers    407     31    100     43 (sum  581) | pi_b 0.196 0.127 0.334 0.152 | fitted T_b  2077   243   300   283 | sA 0.175 0.369 0.169 0.132 sI 0.000 | chi2 112.0 nll-dev vs M0 18.1
+  11-06 W11 coarse   M0 common sC       cancellers    480    155    131     28 (sum  793) | pi_b 0.231 0.638 0.435 0.098 | fitted T_b  2017   246   322   319 | sA 0.154 sI 0.000 | chi2 22.5 nll-dev vs M0 0.0
+  11-06 W11 coarse   M1 sC per block    cancellers    521    152    110      2 (sum  785) | pi_b 0.251 0.627 0.366 0.007 | fitted T_b  2064   243   302   294 | sA 0.154 sI 0.000 | chi2 18.1 nll-dev vs M0 4.8
+  11-06 W11 coarse   M2 sC,sA per block cancellers    465    164    123    101 (sum  853) | pi_b 0.224 0.676 0.408 0.358 | fitted T_b  2077   243   300   283 | sA 0.161 0.134 0.143 0.096 sI 0.000 | chi2 15.6 nll-dev vs M0 10.3
+  11-06 W11 lead     M0 common sC       cancellers    497    153    133     29 (sum  811) | pi_b 0.239 0.628 0.443 0.101 | fitted T_b  2022   242   322   317 | sA 0.153 sI 0.000 | chi2 49.1 nll-dev vs M0 0.0
+  11-06 W11 lead     M1 sC per block    cancellers    536    154    110     14 (sum  814) | pi_b 0.258 0.634 0.367 0.048 | fitted T_b  2058   244   299   302 | sA 0.152 sI 0.000 | chi2 46.5 nll-dev vs M0 3.7
+  11-06 W11 lead     M2 sC,sA per block cancellers    484    190    106     67 (sum  847) | pi_b 0.233 0.781 0.355 0.238 | fitted T_b  2077   243   300   283 | sA 0.160 0.090 0.156 0.114 sI 0.000 | chi2 42.3 nll-dev vs M0 9.8
+  11-06 W11 rec_act  M0 common sC       cancellers    435    145    127     25 (sum  731) | pi_b 0.209 0.598 0.422 0.088 | fitted T_b  2017   239   323   324 | sA 0.159 sI 0.000 | chi2 139.5 nll-dev vs M0 0.0
+  11-06 W11 rec_act  M1 sC per block    cancellers    464    150    104      9 (sum  726) | pi_b 0.223 0.618 0.346 0.031 | fitted T_b  2050   244   301   308 | sA 0.159 sI 0.000 | chi2 137.3 nll-dev vs M0 3.8
+  11-06 W11 rec_act  M2 sC,sA per block cancellers    403    170    106     72 (sum  751) | pi_b 0.194 0.699 0.353 0.254 | fitted T_b  2077   243   300   283 | sA 0.168 0.124 0.157 0.112 sI 0.000 | chi2 131.1 nll-dev vs M0 13.6
+  11-06 W11 beh      M0 common sC       cancellers    486    151    126     30 (sum  793) | pi_b 0.234 0.620 0.421 0.107 | fitted T_b  2021   241   318   323 | sA 0.154 sI 0.000 | chi2 120.6 nll-dev vs M0 0.0
+  11-06 W11 beh      M1 sC per block    cancellers    521    153    104     16 (sum  795) | pi_b 0.251 0.631 0.347 0.058 | fitted T_b  2055   243   296   309 | sA 0.154 sI 0.000 | chi2 119.6 nll-dev vs M0 3.5
+  11-06 W11 beh      M2 sC,sA per block cancellers    464    168     88     69 (sum  790) | pi_b 0.223 0.693 0.294 0.246 | fitted T_b  2077   243   300   283 | sA 0.162 0.128 0.170 0.112 sI 0.000 | chi2 112.5 nll-dev vs M0 12.2
+  11-06 W11 sess     M0 common sC       cancellers    502    149    127     29 (sum  807) | pi_b 0.242 0.615 0.422 0.104 | fitted T_b  2030   239   316   317 | sA 0.153 sI 0.000 | chi2 122.3 nll-dev vs M0 0.0
+  11-06 W11 sess     M1 sC per block    cancellers    511    154    109     17 (sum  790) | pi_b 0.246 0.633 0.362 0.061 | fitted T_b  2051   244   300   308 | sA 0.154 sI 0.000 | chi2 122.8 nll-dev vs M0 1.8
+  11-06 W11 sess     M2 sC,sA per block cancellers    446    185    106     78 (sum  815) | pi_b 0.215 0.762 0.354 0.275 | fitted T_b  2077   243   300   283 | sA 0.163 0.098 0.156 0.109 sI 0.000 | chi2 115.4 nll-dev vs M0 11.4
+  11-02 W11 coarse   M0 common sC       cancellers    492    145    118     32 (sum  787) | pi_b 0.237 0.596 0.394 0.114 | fitted T_b  2034   237   309   323 | sA 0.158 sI 0.000 | chi2 23.6 nll-dev vs M0 0.0
+  11-02 W11 coarse   M1 sC per block    cancellers    468    149    105      0 (sum  721) | pi_b 0.225 0.612 0.349 0.000 | fitted T_b  2058   244   302   299 | sA 0.163 sI 0.000 | chi2 16.9 nll-dev vs M0 7.7
+  11-02 W11 coarse   M2 sC,sA per block cancellers    397    192    118      0 (sum  707) | pi_b 0.191 0.790 0.393 0.000 | fitted T_b  2077   243   300   283 | sA 0.172 0.088 0.151 0.154 sI 0.000 | chi2 15.0 nll-dev vs M0 10.2
+  11-02 W11 lead     M0 common sC       cancellers    481    139    113     31 (sum  764) | pi_b 0.232 0.570 0.377 0.110 | fitted T_b  2041   232   306   324 | sA 0.161 sI 0.000 | chi2 56.1 nll-dev vs M0 0.0
+  11-02 W11 lead     M1 sC per block    cancellers    446    148    103      0 (sum  697) | pi_b 0.215 0.608 0.344 0.000 | fitted T_b  2055   244   302   302 | sA 0.166 sI 0.000 | chi2 48.9 nll-dev vs M0 8.3
+  11-02 W11 lead     M2 sC,sA per block cancellers    393    171    113      0 (sum  677) | pi_b 0.189 0.703 0.378 0.000 | fitted T_b  2077   243   300   283 | sA 0.174 0.125 0.156 0.155 sI 0.000 | chi2 47.3 nll-dev vs M0 10.9
+  11-02 W11 rec_act  M0 common sC       cancellers    438    125    106     28 (sum  696) | pi_b 0.211 0.513 0.354 0.098 | fitted T_b  2043   224   305   330 | sA 0.166 sI 0.000 | chi2 147.2 nll-dev vs M0 0.0
+  11-02 W11 rec_act  M1 sC per block    cancellers    399    135     96      0 (sum  630) | pi_b 0.192 0.555 0.321 0.000 | fitted T_b  2053   237   301   311 | sA 0.171 sI 0.000 | chi2 139.8 nll-dev vs M0 6.0
+  11-02 W11 rec_act  M2 sC,sA per block cancellers    346    100    100     26 (sum  572) | pi_b 0.167 0.411 0.335 0.091 | fitted T_b  2077   243   300   283 | sA 0.179 0.238 0.166 0.141 sI 0.000 | chi2 135.9 nll-dev vs M0 13.4
+  11-02 W11 beh      M0 common sC       cancellers    468    136    110     32 (sum  746) | pi_b 0.225 0.560 0.368 0.112 | fitted T_b  2038   231   306   328 | sA 0.162 sI 0.000 | chi2 123.3 nll-dev vs M0 0.0
+  11-02 W11 beh      M1 sC per block    cancellers    429    146     97      0 (sum  672) | pi_b 0.206 0.602 0.322 0.000 | fitted T_b  2053   244   299   306 | sA 0.168 sI 0.000 | chi2 116.0 nll-dev vs M0 7.3
+  11-02 W11 beh      M2 sC,sA per block cancellers    374    183     91     22 (sum  670) | pi_b 0.180 0.753 0.302 0.079 | fitted T_b  2077   243   300   283 | sA 0.176 0.103 0.174 0.143 sI 0.000 | chi2 113.4 nll-dev vs M0 11.4
+  11-02 W11 sess     M0 common sC       cancellers    458    134    101     31 (sum  725) | pi_b 0.221 0.552 0.338 0.109 | fitted T_b  2049   229   297   328 | sA 0.165 sI 0.000 | chi2 122.5 nll-dev vs M0 0.0
+  11-02 W11 sess     M1 sC per block    cancellers    410    148     89      0 (sum  647) | pi_b 0.197 0.608 0.297 0.000 | fitted T_b  2058   246   292   308 | sA 0.171 sI 0.000 | chi2 115.4 nll-dev vs M0 8.4
+  11-02 W11 sess     M2 sC,sA per block cancellers    369    211     58     13 (sum  650) | pi_b 0.178 0.867 0.194 0.044 | fitted T_b  2077   243   300   283 | sA 0.177 0.057 0.204 0.150 sI 0.000 | chi2 110.1 nll-dev vs M0 14.8
+  10-29 W11 coarse   M0 common sC       cancellers    521    158    133     38 (sum  850) | pi_b 0.251 0.649 0.442 0.136 | fitted T_b  2014   248   318   324 | sA 0.150 sI 0.000 | chi2 23.9 nll-dev vs M0 0.0
+  10-29 W11 coarse   M1 sC per block    cancellers    542    152    114      0 (sum  809) | pi_b 0.261 0.625 0.381 0.000 | fitted T_b  2065   244   303   291 | sA 0.153 sI 0.000 | chi2 17.9 nll-dev vs M0 6.8
+  10-29 W11 coarse   M2 sC,sA per block cancellers    495    172    151     60 (sum  878) | pi_b 0.238 0.706 0.502 0.212 | fitted T_b  2077   243   300   283 | sA 0.159 0.119 0.121 0.117 sI 0.000 | chi2 16.9 nll-dev vs M0 9.3
+  10-29 W11 lead     M0 common sC       cancellers    524    155    130     38 (sum  847) | pi_b 0.252 0.636 0.432 0.136 | fitted T_b  2020   245   315   324 | sA 0.150 sI 0.000 | chi2 50.5 nll-dev vs M0 0.0
+  10-29 W11 lead     M1 sC per block    cancellers    529    152    114      0 (sum  795) | pi_b 0.255 0.627 0.379 0.000 | fitted T_b  2062   245   303   293 | sA 0.154 sI 0.000 | chi2 44.9 nll-dev vs M0 6.5
+  10-29 W11 lead     M2 sC,sA per block cancellers    489    193    135     27 (sum  845) | pi_b 0.236 0.796 0.449 0.096 | fitted T_b  2077   243   300   283 | sA 0.160 0.083 0.135 0.135 sI 0.000 | chi2 43.6 nll-dev vs M0 9.2
+  10-29 W11 rec_act  M0 common sC       cancellers    463    137    122     34 (sum  755) | pi_b 0.223 0.562 0.405 0.120 | fitted T_b  2022   233   317   332 | sA 0.157 sI 0.000 | chi2 146.4 nll-dev vs M0 0.0
+  10-29 W11 rec_act  M1 sC per block    cancellers    487    137    104      3 (sum  730) | pi_b 0.234 0.564 0.346 0.010 | fitted T_b  2063   234   301   304 | sA 0.159 sI 0.000 | chi2 142.6 nll-dev vs M0 5.8
+  10-29 W11 rec_act  M2 sC,sA per block cancellers    454     86    108     41 (sum  690) | pi_b 0.219 0.356 0.360 0.144 | fitted T_b  2077   243   300   283 | sA 0.164 0.257 0.154 0.128 sI 0.000 | chi2 133.5 nll-dev vs M0 15.8
+  10-29 W11 beh      M0 common sC       cancellers    507    138    130     37 (sum  811) | pi_b 0.244 0.568 0.433 0.129 | fitted T_b  2026   230   319   327 | sA 0.153 sI 0.000 | chi2 126.5 nll-dev vs M0 0.0
+  10-29 W11 beh      M1 sC per block    cancellers    496    146    109      1 (sum  752) | pi_b 0.239 0.600 0.364 0.005 | fitted T_b  2057   241   304   301 | sA 0.158 sI 0.000 | chi2 119.4 nll-dev vs M0 6.6
+  10-29 W11 beh      M2 sC,sA per block cancellers    450    115    130     29 (sum  725) | pi_b 0.216 0.475 0.434 0.104 | fitted T_b  2077   243   300   283 | sA 0.164 0.211 0.137 0.134 sI 0.000 | chi2 116.9 nll-dev vs M0 11.4
+  10-29 W11 sess     M0 common sC       cancellers    515    147    123     36 (sum  821) | pi_b 0.248 0.604 0.411 0.127 | fitted T_b  2029   238   311   325 | sA 0.153 sI 0.000 | chi2 133.3 nll-dev vs M0 0.0
+  10-29 W11 sess     M1 sC per block    cancellers    519    149    104      7 (sum  779) | pi_b 0.250 0.612 0.347 0.023 | fitted T_b  2064   241   296   302 | sA 0.156 sI 0.000 | chi2 131.7 nll-dev vs M0 4.6
+  10-29 W11 sess     M2 sC,sA per block cancellers    488    111     80     45 (sum  724) | pi_b 0.235 0.455 0.268 0.158 | fitted T_b  2077   243   300   283 | sA 0.160 0.222 0.179 0.126 sI 0.000 | chi2 127.3 nll-dev vs M0 10.1
+
+(B2) profile likelihood of the number of test cancellers per block under M1 (quasi-Poisson scaled)
+  11-09 lead     block 0: disp 1.65 | 95% range of cancellers 325-600 -> pi 0.156-0.289 | dev 300:4.1 325:2.8 350:1.8 375:1.0 400:0.4 425:0.1 450:0.0 475:0.1 500:0.4 525:0.9 550:1.6 575:2.5 600:3.6 625:4.9 650:6.3 675:7.9 700:9.6
+  11-09 lead     block 1: disp 1.65 | 95% range of cancellers 110-180 -> pi 0.453-0.741 | dev 60:21.1 70:15.8 80:11.4 90:7.8 100:5.0 110:2.8 120:1.3 130:0.4 140:0.0 150:0.1 160:0.7 170:1.6 180:3.0 190:4.7 200:6.8 210:9.1 220:11.8
+<项目目录>/r5_skeptic_lib.py:54: RuntimeWarning: overflow encountered in exp
+  s[i] = np.exp(p[j])
+<项目目录>/r5_skeptic_lib.py:64: RuntimeWarning: invalid value encountered in multiply
+  return float((lam - T * np.log(lam)).sum())
+<项目目录>/r5_skeptic_lib.py:64: RuntimeWarning: invalid value encountered in subtract
+  return float((lam - T * np.log(lam)).sum())
+  11-09 lead     block 2: disp 1.65 | 95% range of cancellers 70-140 -> pi 0.233-0.467 | dev 40:9.0 50:6.1 60:3.9 70:2.2 80:1.0 90:0.3 100:0.0 110:0.1 120:0.6 130:1.5 140:2.7 150:4.1 160:5.9 170:8.0 180:10.3 190:12.8 200:15.6
+  11-09 lead     block 3: disp 1.65 | 95% range of cancellers 0-40 -> pi 0.000-0.141 | dev 0:0.0 4:0.0 8:0.1 12:0.3 16:0.6 20:0.9 24:1.3 28:1.8 32:2.3 36:2.9 40:3.6 44:4.3 48:5.0 52:5.9 56:6.7 60:7.6
+  11-09 rec_act  block 0: disp 1.06 | 95% range of cancellers 375-575 -> pi 0.181-0.277 | dev 300:8.6 325:6.2 350:4.2 375:2.6 400:1.4 425:0.5 450:0.1 475:0.0 500:0.3 525:0.9 550:1.9 575:3.2 600:4.7 625:6.6 650:8.9 675:11.4 700:14.2
+  11-09 rec_act  block 1: disp 1.06 | 95% range of cancellers 120-170 -> pi 0.494-0.700 | dev 60:34.0 70:25.4 80:18.3 90:12.6 100:8.0 110:4.6 120:2.2 130:0.7 140:0.0 150:0.2 160:1.0 170:2.6 180:4.7 190:7.5 200:10.7 210:14.5 220:18.8
+  11-09 rec_act  block 2: disp 1.06 | 95% range of cancellers 70-130 -> pi 0.233-0.433 | dev 40:14.4 50:9.8 60:6.2 70:3.5 80:1.6 90:0.4 100:0.0 110:0.2 120:1.1 130:2.5 140:4.4 150:6.9 160:9.8 170:13.1 180:16.9 190:21.1 200:25.6
+  11-09 rec_act  block 3: disp 1.06 | 95% range of cancellers 0-28 -> pi 0.000-0.099 | dev 0:0.0 4:0.1 8:0.4 12:0.7 16:1.2 20:1.8 24:2.5 28:3.3 32:4.2 36:5.2 40:6.3 44:7.5 48:8.8 52:10.1 56:11.6 60:13.1
+  11-06 lead     block 0: disp 1.37 | 95% range of cancellers 400-675 -> pi 0.193-0.325 | dev 300:10.6 325:8.4 350:6.4 375:4.7 400:3.3 425:2.2 450:1.3 475:0.7 500:0.2 525:0.0 550:0.0 575:0.3 600:0.7 625:1.4 650:2.3 675:3.3 700:4.6
+  11-06 lead     block 1: disp 1.37 | 95% range of cancellers 120-190 -> pi 0.494-0.782 | dev 60:33.4 70:25.8 80:19.4 90:14.1 100:9.7 110:6.3 120:3.7 130:1.8 140:0.6 150:0.1 160:0.1 170:0.7 180:1.8 190:3.4 200:5.4 210:7.8 220:10.7
+  11-06 lead     block 2: disp 1.37 | 95% range of cancellers 80-150 -> pi 0.267-0.500 | dev 40:14.2 50:10.1 60:6.8 70:4.2 80:2.3 90:1.0 100:0.3 110:0.0 120:0.2 130:0.9 140:2.0 150:3.4 160:5.3 170:7.4 180:9.9 190:12.8 200:15.9
+  11-06 lead     block 3: disp 1.37 | 95% range of cancellers 0-52 -> pi 0.000-0.184 | dev 0:0.5 4:0.2 8:0.1 12:0.0 16:0.0 20:0.1 24:0.3 28:0.5 32:0.8 36:1.2 40:1.6 44:2.1 48:2.7 52:3.3 56:4.0 60:4.8
+  11-06 rec_act  block 0: disp 1.06 | 95% range of cancellers 350-575 -> pi 0.169-0.277 | dev 300:7.7 325:5.4 350:3.6 375:2.1 400:1.1 425:0.4 450:0.1 475:0.0 500:0.3 525:1.0 550:2.0 575:3.3 600:4.9 625:6.8 650:9.0 675:11.6 700:14.4
+  11-06 rec_act  block 1: disp 1.06 | 95% range of cancellers 120-180 -> pi 0.494-0.741 | dev 60:40.4 70:30.8 80:22.7 90:16.2 100:10.9 110:6.8 120:3.7 130:1.6 140:0.4 150:0.0 160:0.4 170:1.4 180:3.1 190:5.4 200:8.3 210:11.7 220:15.6
+  11-06 rec_act  block 2: disp 1.06 | 95% range of cancellers 80-130 -> pi 0.267-0.433 | dev 40:16.2 50:11.2 60:7.2 70:4.1 80:2.0 90:0.6 100:0.0 110:0.1 120:0.9 130:2.2 140:4.1 150:6.5 160:9.4 170:12.7 180:16.5 190:20.7 200:25.3
+  11-06 rec_act  block 3: disp 1.06 | 95% range of cancellers 0-44 -> pi 0.000-0.155 | dev 0:0.3 4:0.1 8:0.0 12:0.0 16:0.2 20:0.4 24:0.7 28:1.2 32:1.7 36:2.3 40:3.0 44:3.8 48:4.7 52:5.7 56:6.7 60:7.9
+
+(C) backtest: projected vs actual active non-cancellers (D+A) per block, 11-day windows
+  lead     10-18 -> 10-29: active non-canc proj/actual 10234/10242 (-0.1%) 739/760 (-2.7%) 1410/1389 (+1.5%) 1843/1864 (-1.1%) | cancellers proj/actual 470/510 (-8%) 217/206 (+5%) 127/146 (-13%) 25/37 (-33%)
+  lead     10-22 -> 11-02: active non-canc proj/actual 10429/10045 (+3.8%) 744/714 (+4.3%) 1386/1341 (+3.4%) 1895/1812 (+4.6%) | cancellers proj/actual 533/459 (+16%) 207/169 (+22%) 149/122 (+22%) 28/29 (-4%)
+  lead     10-26 -> 11-06: active non-canc proj/actual 9934/10211 (-2.7%) 710/692 (+2.6%) 1308/1343 (-2.6%) 1811/1866 (-2.9%) | cancellers proj/actual 454/486 (-7%) 156/189 (-17%) 121/142 (-15%) 27/28 (-4%)
+  lead     10-29 -> 11-09: active non-canc proj/actual 10193/9896 (+3.0%) 675/659 (+2.4%) 1319/1278 (+3.2%) 1903/1838 (+3.5%) | cancellers proj/actual 524/430 (+22%) 177/145 (+22%) 141/129 (+9%) 38/21 (+79%)
+  lead     10-22 -> 11-09: active non-canc proj/actual 10326/9896 (+4.3%) 681/659 (+3.4%) 1334/1278 (+4.4%) 1910/1838 (+3.9%) | cancellers proj/actual 530/430 (+23%) 191/145 (+32%) 142/129 (+10%) 28/21 (+35%)
+  rec_act  10-18 -> 10-29: active non-canc proj/actual 10398/10242 (+1.5%) 762/760 (+0.3%) 1437/1389 (+3.4%) 1896/1864 (+1.7%) | cancellers proj/actual 501/510 (-2%) 215/206 (+4%) 134/146 (-8%) 25/37 (-32%)
+  rec_act  10-22 -> 11-02: active non-canc proj/actual 10493/10045 (+4.5%) 748/714 (+4.8%) 1408/1341 (+5.0%) 1912/1812 (+5.5%) | cancellers proj/actual 562/459 (+22%) 215/169 (+27%) 157/122 (+29%) 29/29 (-1%)
+  rec_act  10-26 -> 11-06: active non-canc proj/actual 9913/10211 (-2.9%) 724/692 (+4.7%) 1329/1343 (-1.0%) 1826/1866 (-2.2%) | cancellers proj/actual 455/486 (-6%) 161/189 (-15%) 128/142 (-10%) 31/28 (+10%)
+  rec_act  10-29 -> 11-09: active non-canc proj/actual 10163/9896 (+2.7%) 684/659 (+3.8%) 1330/1278 (+4.0%) 1892/1838 (+2.9%) | cancellers proj/actual 531/430 (+23%) 180/145 (+24%) 153/129 (+19%) 38/21 (+82%)
+  rec_act  10-22 -> 11-09: active non-canc proj/actual 10431/9896 (+5.4%) 689/659 (+4.6%) 1366/1278 (+6.9%) 1929/1838 (+4.9%) | cancellers proj/actual 566/430 (+32%) 191/145 (+32%) 151/129 (+17%) 28/21 (+36%)

@@ -1,0 +1,16 @@
+ref-nospan fold 0 done, train rows 447751 features 60 38s
+ref-nospan fold 1 done, train rows 449349 features 60 74s
+ref-nospan fold 2 done, train rows 447730 features 60 112s
+ref-nospan fold 3 done, train rows 445384 features 60 148s
+ref-nospan fold 4 done, train rows 448458 features 60 185s
+lgb ref-nospan 300 rounds          S3-11 eval: AUC 0.7719 bacc@.38 0.7083 best 0.7083 (q 0.38) | held-out: AUC 0.7683 bacc@.38 0.7042 best 0.7079 (q 0.44) | S3-14: AUC 0.7786 bacc@.38 0.7138 | 185s
+lgb ref-nospan 450 rounds          S3-11 eval: AUC 0.7712 bacc@.38 0.7060 best 0.7076 (q 0.39) | held-out: AUC 0.7665 bacc@.38 0.7051 best 0.7051 (q 0.38) | S3-14: AUC 0.7777 bacc@.38 0.7133 | 185s
+lgb ref-nospan 600 rounds          S3-11 eval: AUC 0.7705 bacc@.38 0.7076 best 0.7076 (q 0.38) | held-out: AUC 0.7643 bacc@.38 0.7039 best 0.7050 (q 0.40) | S3-14: AUC 0.7767 bacc@.38 0.7135 | 185s
+ym11-nospan fold 0 done, train rows 447751 features 60 223s
+ym11-nospan fold 1 done, train rows 449349 features 60 260s
+ym11-nospan fold 2 done, train rows 447730 features 60 297s
+ym11-nospan fold 3 done, train rows 445384 features 60 334s
+ym11-nospan fold 4 done, train rows 448458 features 60 371s
+lgb ym11-nospan 300 rounds         S3-11 eval: AUC 0.7726 bacc@.38 0.7079 best 0.7091 (q 0.39) | held-out: AUC 0.7692 bacc@.38 0.7040 best 0.7064 (q 0.41) | S3-14: AUC 0.7793 bacc@.38 0.7152 | 371s
+lgb ym11-nospan 450 rounds         S3-11 eval: AUC 0.7716 bacc@.38 0.7055 best 0.7063 (q 0.41) | held-out: AUC 0.7676 bacc@.38 0.7024 best 0.7050 (q 0.39) | S3-14: AUC 0.7782 bacc@.38 0.7110 | 371s
+lgb ym11-nospan 600 rounds         S3-11 eval: AUC 0.7706 bacc@.38 0.7033 best 0.7046 (q 0.42) | held-out: AUC 0.7656 bacc@.38 0.7013 best 0.7027 (q 0.40) | S3-14: AUC 0.7771 bacc@.38 0.7103 | 371s

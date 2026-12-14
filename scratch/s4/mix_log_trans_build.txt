@@ -1,0 +1,71 @@
+wide tables (205673, 104) (42302, 104) 4 s
+65 dims
+  up_p_song              base 0.05586 total 628779
+  down_p_song            base 0.01086 total 122272
+  playlist_p_song        base 0.02509 total 282478
+  friend_p_song          base 0.00994 total 111933
+  ad_p_song              base 0.00132 total 14878
+  home_p_song            base 0.02010 total 226242
+  logout_p_song          base 0.01003 total 112952
+  downgrade_p_song       base 0.00968 total 108982
+  settings_p_song        base 0.00501 total 56409
+  help_p_song            base 0.00501 total 56358
+  about_p_song           base 0.00200 total 22496
+  error_p_song           base 0.00100 total 11256
+  up_f_song              base 0.05215 total 155472
+  down_f_song            base 0.01432 total 42692
+  playlist_f_song        base 0.02522 total 75181
+  friend_f_song          base 0.01008 total 30051
+  ad_f_song              base 0.08783 total 261832
+  home_f_song            base 0.02011 total 59958
+  logout_f_song          base 0.02021 total 60236
+  upgrade_f_song         base 0.01013 total 30205
+  settings_f_song        base 0.00501 total 14940
+  help_f_song            base 0.00505 total 15051
+  about_f_song           base 0.00202 total 6011
+  error_f_song           base 0.00103 total 3060
+  friend_p_home          base 0.05246 total 22823
+  home_p_home            base 0.01041 total 4528
+  logout_p_home          base 0.01064 total 4627
+  downgrade_p_home       base 0.00505 total 2198
+  settings_p_home        base 0.02132 total 9275
+  help_p_home            base 0.00212 total 921
+  about_p_home           base 0.00217 total 946
+  error_p_home           base 0.00113 total 492
+  friend_f_home          base 0.05340 total 9510
+  home_f_home            base 0.01071 total 1907
+  logout_f_home          base 0.01023 total 1822
+  upgrade_f_home         base 0.00580 total 1032
+  settings_f_home        base 0.02092 total 3725
+  help_f_home            base 0.00212 total 378
+  about_f_home           base 0.00216 total 385
+  up_p_oth               base 0.00233 total 4221
+  playlist_p_oth         base 0.02441 total 44160
+  friend_p_oth           base 0.03635 total 65766
+  ad_p_oth               base 0.00018 total 332
+  home_p_oth             base 0.12559 total 227208
+  logout_p_oth           base 0.01121 total 20289
+  downgrade_p_oth        base 0.00722 total 13068
+  settings_p_oth         base 0.00518 total 9370
+  save_p_oth             base 0.00831 total 15029
+  help_p_oth             base 0.00604 total 10926
+  about_p_oth            base 0.00109 total 1978
+  error_p_oth            base 0.00082 total 1490
+  sub_down_p_oth         base 0.00245 total 4425
+  up_f_oth               base 0.00111 total 919
+  playlist_f_oth         base 0.00937 total 7787
+  friend_f_oth           base 0.02655 total 22064
+  ad_f_oth               base 0.00938 total 7795
+  home_f_oth             base 0.15092 total 125416
+  logout_f_oth           base 0.00574 total 4774
+  upgrade_f_oth          base 0.00777 total 6459
+  settings_f_oth         base 0.00899 total 7472
+  save_f_oth             base 0.00643 total 5341
+  help_f_oth             base 0.00650 total 5401
+  about_f_oth            base 0.00157 total 1301
+  error_f_oth            base 0.00094 total 778
+  sub_up_f_oth           base 0.01370 total 11381
+train rows 559668 nulls 0 6 s
+test nulls 0
+fit nulls 0
+saved 6 s

@@ -1,0 +1,6 @@
+$ python run_v1cols.py cv2.py
+old: active-only rows, y7          y7: AUC 0.7683 acc50 0.7024 | y14: AUC 0.7663 acc50 0.7040 | y21: AUC 0.7568 acc50 0.6949
+new: all alive rows, y7            y7: AUC 0.7774 acc50 0.7135 | y14: AUC 0.7779 acc50 0.7142 | y21: AUC 0.7672 acc50 0.7037
+new: all alive rows, y14           y7: AUC 0.7750 acc50 0.7103 | y14: AUC 0.7760 acc50 0.7093 | y21: AUC 0.7670 acc50 0.7060
+new: all alive rows, y21           y7: AUC 0.7734 acc50 0.7030 | y14: AUC 0.7753 acc50 0.7053 | y21: AUC 0.7670 acc50 0.7035
+794 s

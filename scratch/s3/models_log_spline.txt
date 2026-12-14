@@ -1,0 +1,9 @@
+spline30 C0.01 ym14                      AUC S3 0.7555 S1 0.7795 | acc S3 (pi=q=.35/.40/.45) 0.7120 0.7007 0.6945 mean 0.7024
+   + 0.5 base blend                      AUC S3 0.7581 S1 0.7820 | acc S3 (pi=q=.35/.40/.45) 0.7150 0.7029 0.6975 mean 0.7051
+                                         wins vs ref on 0/7 cuts | 195s
+spline45 C0.003 ym14 every 2nd cut       AUC S3 0.7558 S1 0.7796 | acc S3 (pi=q=.35/.40/.45) 0.7123 0.6994 0.6925 mean 0.7014
+   + 0.5 base blend                      AUC S3 0.7584 S1 0.7822 | acc S3 (pi=q=.35/.40/.45) 0.7149 0.7024 0.6980 mean 0.7051
+                                         wins vs ref on 0/7 cuts | 308s
+spline20 C0.01 ym14                      AUC S3 0.7564 S1 0.7802 | acc S3 (pi=q=.35/.40/.45) 0.7159 0.7051 0.6980 mean 0.7063
+   + 0.5 base blend                      AUC S3 0.7585 S1 0.7823 | acc S3 (pi=q=.35/.40/.45) 0.7147 0.7056 0.6995 mean 0.7066
+                                         wins vs ref on 0/7 cuts | 396s

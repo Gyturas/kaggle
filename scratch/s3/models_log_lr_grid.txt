@@ -1,0 +1,37 @@
+LR20 C0.003 ym14                         AUC S3 0.7565 S1 0.7789 | acc S3 (pi=q=.35/.40/.45) 0.7140 0.7029 0.6974 mean 0.7047
+   + 0.5 base blend                      AUC S3 0.7588 S1 0.7819 | acc S3 (pi=q=.35/.40/.45) 0.7151 0.7060 0.7005 mean 0.7072
+                                         wins vs ref on 0/7 cuts | 15s
+LR20 C0.01 ym14                          AUC S3 0.7567 S1 0.7790 | acc S3 (pi=q=.35/.40/.45) 0.7143 0.7029 0.6974 mean 0.7049
+   + 0.5 base blend                      AUC S3 0.7588 S1 0.7819 | acc S3 (pi=q=.35/.40/.45) 0.7153 0.7058 0.7005 mean 0.7072
+                                         wins vs ref on 0/7 cuts | 38s
+LR20 C0.03 ym14                          AUC S3 0.7567 S1 0.7790 | acc S3 (pi=q=.35/.40/.45) 0.7144 0.7025 0.6974 mean 0.7048
+   + 0.5 base blend                      AUC S3 0.7589 S1 0.7819 | acc S3 (pi=q=.35/.40/.45) 0.7153 0.7059 0.7006 mean 0.7072
+                                         wins vs ref on 0/7 cuts | 72s
+LR30 C0.003 ym14                         AUC S3 0.7558 S1 0.7788 | acc S3 (pi=q=.35/.40/.45) 0.7150 0.7023 0.6947 mean 0.7040
+   + 0.5 base blend                      AUC S3 0.7583 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7151 0.7057 0.6986 mean 0.7065
+                                         wins vs ref on 0/7 cuts | 121s
+LR30 C0.01 ym14                          AUC S3 0.7559 S1 0.7788 | acc S3 (pi=q=.35/.40/.45) 0.7143 0.7025 0.6949 mean 0.7039
+   + 0.5 base blend                      AUC S3 0.7583 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7154 0.7053 0.6984 mean 0.7064
+                                         wins vs ref on 0/7 cuts | 149s
+LR30 C0.03 ym14                          AUC S3 0.7559 S1 0.7788 | acc S3 (pi=q=.35/.40/.45) 0.7148 0.7024 0.6953 mean 0.7042
+   + 0.5 base blend                      AUC S3 0.7584 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7153 0.7054 0.6984 mean 0.7064
+                                         wins vs ref on 0/7 cuts | 180s
+LR45 C0.003 ym14                         AUC S3 0.7559 S1 0.7786 | acc S3 (pi=q=.35/.40/.45) 0.7154 0.7032 0.6953 mean 0.7047
+   + 0.5 base blend                      AUC S3 0.7584 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7174 0.7048 0.6988 mean 0.7070
+                                         wins vs ref on 0/7 cuts | 205s
+LR45 C0.01 ym14                          AUC S3 0.7558 S1 0.7784 | acc S3 (pi=q=.35/.40/.45) 0.7148 0.7030 0.6950 mean 0.7043
+   + 0.5 base blend                      AUC S3 0.7584 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7170 0.7043 0.6985 mean 0.7066
+                                         wins vs ref on 0/7 cuts | 231s
+LR45 C0.03 ym14                          AUC S3 0.7558 S1 0.7784 | acc S3 (pi=q=.35/.40/.45) 0.7143 0.7032 0.6950 mean 0.7041
+   + 0.5 base blend                      AUC S3 0.7584 S1 0.7816 | acc S3 (pi=q=.35/.40/.45) 0.7170 0.7043 0.6989 mean 0.7068
+                                         wins vs ref on 0/7 cuts | 281s
+LR60 C0.003 ym14                         AUC S3 0.7554 S1 0.7787 | acc S3 (pi=q=.35/.40/.45) 0.7132 0.7025 0.6978 mean 0.7045
+   + 0.5 base blend                      AUC S3 0.7581 S1 0.7817 | acc S3 (pi=q=.35/.40/.45) 0.7158 0.7047 0.7000 mean 0.7068
+                                         wins vs ref on 0/7 cuts | 344s
+LR60 C0.01 ym14                          AUC S3 0.7553 S1 0.7785 | acc S3 (pi=q=.35/.40/.45) 0.7132 0.7020 0.6981 mean 0.7044
+   + 0.5 base blend                      AUC S3 0.7581 S1 0.7816 | acc S3 (pi=q=.35/.40/.45) 0.7160 0.7043 0.6993 mean 0.7065
+                                         wins vs ref on 0/7 cuts | 386s
+LR60 C0.03 ym14                          AUC S3 0.7553 S1 0.7785 | acc S3 (pi=q=.35/.40/.45) 0.7134 0.7026 0.6978 mean 0.7046
+   + 0.5 base blend                      AUC S3 0.7581 S1 0.7816 | acc S3 (pi=q=.35/.40/.45) 0.7155 0.7047 0.6994 mean 0.7065
+                                         wins vs ref on 0/7 cuts | 441s
+best 20 0.03
